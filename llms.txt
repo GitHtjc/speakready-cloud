@@ -4238,3 +4238,316 @@ SpeakReady bridges this gap with:
   }
 ]
 ```
+
+
+## 2026-11-29 (auto)
+```json
+[
+  {
+    "id": "p99",
+    "category": "Workplace Communication Scenarios",
+    "title": "Navigating Hybrid Work Challenges",
+    "level": "Intermediate",
+    "scenario": "You're in a team meeting discussing the current hybrid work model. Your manager asks, 'What are the biggest communication challenges you've personally experienced with our hybrid setup, and what ideas do you have to improve team cohesion and information flow between in-office and remote colleagues?'",
+    "textbook": "How do you like working from home? Is it good or bad?",
+    "textbookCritique": "These questions are too simplistic for a workplace scenario. They don't encourage specific problem identification, collaborative problem-solving, or the use of professional, diplomatic language needed to discuss sensitive workplace issues.",
+    "natural": "That's a really important point, and something I've been thinking about quite a bit. From my perspective, one of the biggest challenges has been ensuring everyone feels equally informed, regardless of whether they're in the office or remote. Sometimes, spontaneous in-office conversations can lead to decisions or insights that remote team members might miss. To improve this, I think we could really benefit from standardizing how we share updates – perhaps a dedicated Slack channel for all informal decisions, or even brief daily stand-ups where everyone, regardless of location, shares their priorities and any key takeaways. Another idea is to intentionally schedule virtual 'water cooler' breaks to foster more casual connections, which can often be the glue for team cohesion.",
+    "chunks": [
+      "really important point",
+      "thinking about quite a bit",
+      "From my perspective",
+      "one of the biggest challenges has been",
+      "ensuring everyone feels equally informed",
+      "spontaneous in-office conversations",
+      "lead to decisions or insights that remote team members might miss",
+      "standardizing how we share updates",
+      "dedicated Slack channel for all informal decisions",
+      "brief daily stand-ups",
+      "shares their priorities and any key takeaways",
+      "intentionally schedule virtual 'water cooler' breaks",
+      "foster more casual connections",
+      "often be the glue for team cohesion"
+    ],
+    "connectedSpeech": "'That's a really important point' links 's' to 'ə', 'y' to 'ɪm' /ðæts ə ˈrɪli ɪmˈpɔːrtənt pɔɪnt/. 'And something I've been thinking about' links 'd' to 'sʌm', 'ŋ' to 'aɪv' /ænd ˈsʌmθɪŋ aɪv bɪn ˈθɪŋkɪŋ əˈbaʊt/. 'Quite a bit From my perspective' links 't' to 'ə', 't' to 'frɒm' /kwaɪt ə bɪt frɒm maɪ pərˈspɛktɪv/. 'One of the biggest challenges has been' links 'n' to 'əv', 's' to 'hæz' /wʌn əv ðə ˈbɪɡɪst ˈtʃælɪndʒɪz hæz bɪn/. 'Ensuring everyone feels equally informed' links 'ɡ' to 'ˈɛvriwʌn', 'z' to 'ˈiːkwəli' /ɪnˈʃʊrɪŋ ˈɛvriwʌn fiːlz ˈiːkwəli ɪnˈfɔːrmd/. 'Regardless of whether they're in the office' links 's' to 'əv', 'r' to 'ðɛər' /rɪˈɡɑːrdləs əv ˈwɛðər ðɛər ɪn ði ˈɒfɪs/. 'Or remote Sometimes spontaneous' links 'r' to 'səmˈtaɪmz', 's' to 'spɒnˈteɪniəs' /ɔːr rɪˈmoʊt səmˈtaɪmz spɒnˈteɪniəs/. 'In-office conversations can lead to' links 's' to 'kæn', 'd' to 'tuː' /ɪn ˈɒfɪs kɒnvərˈseɪʃənz kæn liːd tuː/. 'Decisions or insights that remote' links 'z' to 'ɔːr', 't' to 'ðæt' /dɪˈsɪʒənz ɔːr ˈɪnsaɪts ðæt rɪˈmoʊt/. 'Team members might miss To improve' links 's' to 'tə', 's' to 'ɪmˈpruːv' /tiːm ˈmɛmbərz maɪt mɪs tə ɪmˈpruːv/. 'This I think we could really benefit' links 's' to 'aɪ', 'k' to 'wiː' /ðɪs aɪ θɪŋk wiː kʊd ˈrɪli ˈbɛnɪfɪt/. 'From standardizing how we share updates' links 'm' to 'ˈstændərˌdaɪzɪŋ', 'r' to 'ˈʌpdeɪts' /frɒm ˈstændərˌdaɪzɪŋ haʊ wiː ʃɛər ˈʌpdeɪts/. 'Perhaps a dedicated Slack channel' links 's' to 'ə', 'd' to 'ˈdɛdɪkeɪtɪd' /pərˈhæps ə ˈdɛdɪkeɪtɪd slæk ˈtʃænl/. 'For all informal decisions or even' links 'r' to 'ɔːl', 'z' to 'ɔːr' /fɔːr ɔːl ɪnˈfɔːrməl dɪˈsɪʒənz ɔːr ˈiːvən/. 'Brief daily stand-ups where everyone' links 'f' to 'ˈdeɪli', 's' to 'wɛər' /briːf ˈdeɪli ˈstændˌʌps wɛər ˈɛvriwʌn/. 'Regardless of location shares their' links 's' to 'əv', 'n' to 'ʃɛərz' /rɪˈɡɑːrdləs əv loʊˈkeɪʃən ʃɛərz ðɛər/. 'Priorities and any key takeaways' links 'z' to 'ænd', 'y' to 'kiː' /praɪˈɒrətiz ænd ˈɛni kiː ˈteɪkəˌweɪz/. 'Another idea is to intentionally' links 'r' to 'aɪˈdiːə', 'z' to 'tə' /əˈnʌðər aɪˈdiːə ɪz tə ɪnˈtɛnʃənəli/. 'Schedule virtual water cooler breaks' links 'l' to 'ˈvɜːrtʃuəl', 'r' to 'ˈkuːlər' /ˈskɛdʒuːl ˈvɜːrtʃuəl ˈwɔːtər ˈkuːlər breɪks/. 'To foster more casual connections' links 'r' to 'kæʒuəl', 's' to 'kəˈnɛkʃənz' /tə ˈfɒstər mɔːr ˈkæʒuəl kəˈnɛkʃənz/. 'Which can often be the glue' links 'tʃ' to 'kæn', 'n' to 'biː' /wɪtʃ kæn ˈɒftən biː ðə ɡluː/. 'For team cohesion' links 'r' to 'koʊˈhiːʒən' /fɔːr tiːm koʊˈhiːʒən/.",
+    "listenText": "That's a really important point, and something I've been thinking about quite a bit. From my perspective, one of the biggest challenges has been ensuring everyone feels equally informed, regardless of whether they're in the office or remote. Sometimes, spontaneous in-office conversations can lead to decisions or insights that remote team members might miss. To improve this, I think we could really benefit from standardizing how we share updates – perhaps a dedicated Slack channel for all informal decisions, or even brief daily stand-ups where everyone, regardless of location, shares their priorities and any key takeaways. Another idea is to intentionally schedule virtual 'water cooler' breaks to foster more casual connections, which can often be the glue for team cohesion.",
+    "title_cn": "应对混合工作挑战",
+    "category_cn": "职场沟通情景",
+    "scenario_cn": "你正在参加一个团队会议，讨论当前的混合工作模式。你的经理问：“你个人在混合工作模式中遇到的最大沟通挑战是什么？你有什么想法可以改善办公室和远程同事之间的团队凝聚力和信息流动？”",
+    "textbookCritique_cn": "这些问题对于职场情景来说过于简单。它们未能鼓励具体问题识别、协作解决问题，或使用专业、得体的语言来讨论敏感的职场问题。",
+    "natural_cn": "这是一个非常重要的问题，我最近也一直在思考。从我的角度来看，最大的挑战之一是确保每个人都感到信息平等，无论他们是在办公室还是远程工作。有时，办公室里的自发对话可能会导致远程团队成员错过某些决定或见解。为了改进这一点，我认为我们可以从标准化信息共享方式中受益——也许可以设立一个专门的Slack频道，用于发布所有非正式决定，或者甚至可以进行简短的每日站会，让每个人，无论身在何处，都能分享他们的优先事项和任何关键收获。另一个想法是，有意安排虚拟的“饮水机”休息时间，以促进更随意的联系，这通常是团队凝聚力的关键。",
+    "chunks_cn": [
+      {
+        "en": "really important point",
+        "cn": "非常重要的问题"
+      },
+      {
+        "en": "thinking about quite a bit",
+        "cn": "一直在思考"
+      },
+      {
+        "en": "From my perspective",
+        "cn": "从我的角度来看"
+      },
+      {
+        "en": "one of the biggest challenges has been",
+        "cn": "最大的挑战之一是"
+      },
+      {
+        "en": "ensuring everyone feels equally informed",
+        "cn": "确保每个人都感到信息平等"
+      },
+      {
+        "en": "spontaneous in-office conversations",
+        "cn": "办公室里的自发对话"
+      },
+      {
+        "en": "lead to decisions or insights that remote team members might miss",
+        "cn": "可能导致远程团队成员错过某些决定或见解"
+      },
+      {
+        "en": "standardizing how we share updates",
+        "cn": "标准化信息共享方式"
+      },
+      {
+        "en": "dedicated Slack channel for all informal decisions",
+        "cn": "专门的Slack频道，用于发布所有非正式决定"
+      },
+      {
+        "en": "brief daily stand-ups",
+        "cn": "简短的每日站会"
+      },
+      {
+        "en": "shares their priorities and any key takeaways",
+        "cn": "分享他们的优先事项和任何关键收获"
+      },
+      {
+        "en": "intentionally schedule virtual 'water cooler' breaks",
+        "cn": "有意安排虚拟的“饮水机”休息时间"
+      },
+      {
+        "en": "foster more casual connections",
+        "cn": "促进更随意的联系"
+      },
+      {
+        "en": "often be the glue for team cohesion",
+        "cn": "通常是团队凝聚力的关键"
+      }
+    ],
+    "connectedSpeech_cn": "'That's a really important point' 中 's' 与 'ə' 连接，'y' 与 'ɪm' 连接 /ðæts ə ˈrɪli ɪmˈpɔːrtənt pɔɪnt/。 'And something I've been thinking about' 中 'd' 与 'sʌm' 连接，'ŋ' 与 'aɪv' 连接 /ænd ˈsʌmθɪŋ aɪv bɪn ˈθɪŋkɪŋ əˈbaʊt/。 'Quite a bit From my perspective' 中 't' 与 'ə' 连接，'t' 与 'frɒm' 连接 /kwaɪt ə bɪt frɒm maɪ pərˈspɛktɪv/。 'One of the biggest challenges has been' 中 'n' 与 'əv' 连接，'s' 与 'hæz' 连接 /wʌn əv ðə ˈbɪɡɪst ˈtʃælɪndʒɪz hæz bɪn/。 'Ensuring everyone feels equally informed' 中 'ɡ' 与 'ˈɛvriwʌn' 连接，'z' 与 'ˈiːkwəli' 连接 /ɪnˈʃʊrɪŋ ˈɛvriwʌn fiːlz ˈiːkwəli ɪnˈfɔːrmd/。 'Regardless of whether they're in the office' 中 's' 与 'əv' 连接，'r' 与 'ðɛər' 连接 /rɪˈɡɑːrdləs əv ˈwɛðər ðɛər ɪn ðɪ ˈɒfɪs/。 'Or remote Sometimes spontaneous' 中 'r' 与 'səmˈtaɪmz' 连接，'s' 与 'spɒnˈteɪniəs' 连接 /ɔːr rɪˈmoʊt səmˈtaɪmz spɒnˈteɪniəs/。 'In-office conversations can lead to' 中 's' 与 'kæn' 连接，'d' 与 'tuː' 连接 /ɪn ˈɒfɪs kɒnvərˈseɪʃənz kæn liːd tuː/。 'Decisions or insights that remote' 中 'z' 与 'ɔːr' 连接，'t' 与 'ðæt' 连接 /dɪˈsɪʒənz ɔːr ˈɪnsaɪts ðæt rɪˈmoʊt/。 'Team members might miss To improve' 中 's' 与 'tə' 连接，'s' 与 'ɪmˈpruːv' 连接 /tiːm ˈmɛmbərz maɪt mɪs tə ɪmˈpruːv/。 'This I think we could really benefit' 中 's' 与 'aɪ' 连接，'k' 与 'wiː' 连接 /ðɪs aɪ θɪŋk wiː kʊd ˈrɪli ˈbɛnɪfɪt/。 'From standardizing how we share updates' 中 'm' 与 'ˈstændərˌdaɪzɪŋ' 连接，'r' 与 'ˈʌpdeɪts' 连接 /frɒm ˈstændərˌdaɪzɪŋ haʊ wiː ʃɛər ˈʌpdeɪts/。 'Perhaps a dedicated Slack channel' 中 's' 与 'ə' 连接，'d' 与 'ˈdɛdɪkeɪtɪd' 连接 /pərˈhæps ə ˈdɛdɪkeɪtɪd slæk ˈtʃænl/。 'For all informal decisions or even' 中 'r' 与 'ɔːl' 连接，'z' 与 'ɔːr' 连接 /fɔːr ɔːl ɪnˈfɔːrməl dɪˈsɪʒənz ɔːr ˈiːvən/。 'Brief daily stand-ups where everyone' 中 'f' 与 'ˈdeɪli' 连接，'s' 与 'wɛər' 连接 /briːf ˈdeɪli ˈstændˌʌps wɛər ˈɛvriwʌn/。 'Regardless of location shares their' 中 's' 与 'əv' 连接，'n' 与 'ʃɛərz' 连接 /rɪˈɡɑːrdləs əv loʊˈkeɪʃən ʃɛərz ðɛər/. 'Priorities and any key takeaways' 中 'z' 与 'ænd' 连接，'y' 与 'kiː' 连接 /praɪˈɒrətiz ænd ˈɛni kiː ˈteɪkəˌweɪz/。 'Another idea is to intentionally' 中 'r' 与 'aɪˈdiːə' 连接，'z' 与 'tə' 连接 /əˈnʌðər aɪˈdiːə ɪz tə ɪnˈtɛnʃənəli/。 'Schedule virtual water cooler breaks' 中 'l' 与 'ˈvɜːrtʃuəl' 连接，'r' 与 'ˈkuːlər' 连接 /ˈskɛdʒuːl ˈvɜːrtʃuəl ˈwɔːtər ˈkuːlər breɪks/。 'To foster more casual connections' 中 'r' 与 'kæʒuəl' 连接，'s' 与 'kəˈnɛkʃənz' 连接 /tə ˈfɒstər mɔːr ˈkæʒuəl kəˈnɛkʃənz/。 'Which can often be the glue' 中 'tʃ' 与 'kæn' 连接，'n' 与 'biː' 连接 /wɪtʃ kæn ˈɒftən biː ðə ɡluː/. 'For team cohesion' 中 'r' 与 'koʊˈhiːʒən' 连接 /fɔːr tiːm koʊˈhiːʒən/。"
+  },
+  {
+    "id": "p100",
+    "category": "Everyday Small Talk Questions",
+    "title": "Discussing Personal AI Assistants",
+    "level": "Intermediate",
+    "scenario": "You're chatting with a friend over coffee. They ask, 'Have you tried any of those new personal AI assistants or chatbots for everyday tasks? What do you think about them – are they actually helpful, or more of a novelty?'",
+    "textbook": "Do you use AI? Is AI good?",
+    "textbookCritique": "These questions are too generic and don't invite a personal, descriptive response about practical use cases, individual experiences, or opinions on the real-world utility of AI assistants for everyday tasks, which is the core of small talk.",
+    "natural": "Oh, absolutely! I've been dabbling with a couple, mostly for things like organizing my schedule, getting quick recipe ideas, or even drafting short emails. Honestly, I'm pretty impressed. For instance, my calendar AI has been a lifesaver for scheduling appointments without the back-and-forth. It’s definitely more than just a novelty for me; it genuinely frees up mental bandwidth for other things. Of course, it's not perfect, and sometimes it gets things a bit wrong, but the potential is huge. I see them becoming indispensable for managing daily life more efficiently, especially as they get smarter and more integrated with our devices.",
+    "chunks": [
+      "dabbling with a couple",
+      "organizing my schedule",
+      "getting quick recipe ideas",
+      "drafting short emails",
+      "pretty impressed",
+      "calendar AI has been a lifesaver",
+      "scheduling appointments without the back-and-forth",
+      "definitely more than just a novelty",
+      "genuinely frees up mental bandwidth",
+      "not perfect",
+      "gets things a bit wrong",
+      "potential is huge",
+      "becoming indispensable",
+      "managing daily life more efficiently",
+      "get smarter and more integrated"
+    ],
+    "connectedSpeech": "'Oh absolutely I've been' links 'oʊ' to 'æb', 'y' to 'aɪv' /oʊ ˈæbsəluːtli aɪv bɪn/. 'Dabbling with a couple mostly' links 'g' to 'wɪð', 'l' to 'ˈmoʊstli' /ˈdæblɪŋ wɪð ə ˈkʌpl ˈmoʊstli/. 'For things like organizing my' links 's' to 'laɪk', 'z' to 'maɪ' /fɔːr θɪŋz laɪk ˈɔːrɡəˌnaɪzɪŋ maɪ/. 'Schedule getting quick recipe ideas' links 'l' to 'ˈɡɛtɪŋ', 'k' to 'rɛsəpi' /ˈskɛdʒuːl ˈɡɛtɪŋ kwɪk ˈrɛsəpi aɪˈdiːəz/. 'Or even drafting short emails' links 'r' to 'ˈiːvən', 'g' to 'ʃɔːrt' /ɔːr ˈiːvən ˈdræftɪŋ ʃɔːrt ˈiːmeɪlz/. 'Honestly I'm pretty impressed' links 'y' to 'aɪm', 't' to 'ɪmˈprɛst' /ˈɒnɪstli aɪm ˈprɪti ɪmˈprɛst/. 'For instance my calendar AI' links 't' to 'maɪ', 'r' to 'ˈkælɪndər' /fɔːr ˈɪnstəns maɪ ˈkælɪndər eɪ aɪ/. 'Has been a lifesaver for' links 'z' to 'ə', 'r' to 'fɔːr' /hæz bɪn ə ˈlaɪfˌseɪvər fɔːr/. 'Scheduling appointments without the back-and-forth' links 'g' to 'əˈpɔɪntmənts', 't' to 'ðə' /ˈskɛdʒuːlɪŋ əˈpɔɪntmənts wɪˈðaʊt ðə ˈbæk ænd fɔːrθ/. 'It's definitely more than just' links 's' to 'ˈdɛfɪnɪtli', 'r' to 'ðæn' /ɪts ˈdɛfɪnɪtli mɔːr ðæn dʒʌst/. 'A novelty for me it genuinely' links 'y' to 'fɔːr', 'miː' to 'ɪt' /ə ˈnɒvəlti fɔːr miː ɪt ˈdʒɛnjuɪnli/. 'Frees up mental bandwidth for' links 'z' to 'ʌp', 'l' to 'ˈbændˌwɪdθ' /friːz ʌp ˈmɛntl ˈbændˌwɪdθ fɔːr/. 'Other things Of course it's' links 's' to 'ɒv', 's' to 'ɪts' /ˈʌðər θɪŋz ɒv kɔːrs ɪts/. 'Not perfect and sometimes it' links 't' to 'pɜːrfɪkt', 't' to 'ænd' /nɒt ˈpɜːrfɪkt ænd ˈsʌmtaɪmz ɪt/. 'Gets things a bit wrong' links 's' to 'θɪŋz', 't' to 'rɒŋ' /ɡɛts θɪŋz ə bɪt rɒŋ/. 'But the potential is huge' links 't' to 'ðə', 'l' to 'ɪz' /bʌt ðə pəˈtɛnʃəl ɪz hjuːdʒ/. 'I see them becoming indispensable' links 'iː' to 'ðəm', 'g' to 'ˌɪndɪˈspɛnsəbl' /aɪ siː ðəm bɪˈkʌmɪŋ ˌɪndɪˈspɛnsəbl/. 'For managing daily life more' links 'g' to 'ˈdeɪli', 'f' to 'mɔːr' /fɔːr ˈmænɪdʒɪŋ ˈdeɪli laɪf mɔːr/. 'Efficiently especially as they get' links 'y' to 'ɪnˈspɛʃəli', 's' to 'ðeɪ' /ɪˈfɪʃntli ɪnˈspɛʃəli æz ðeɪ ɡɛt/. 'Smarter and more integrated with' links 'r' to 'ænd', 'd' to 'wɪð' /ˈsmɑːrtər ænd mɔːr ˈɪntɪˌɡreɪtɪd wɪð/. 'Our devices' /aʊər dɪˈvaɪsɪz/.",
+    "listenText": "Oh, absolutely! I've been dabbling with a couple, mostly for things like organizing my schedule, getting quick recipe ideas, or even drafting short emails. Honestly, I'm pretty impressed. For instance, my calendar AI has been a lifesaver for scheduling appointments without the back-and-forth. It’s definitely more than just a novelty for me; it genuinely frees up mental bandwidth for other things. Of course, it's not perfect, and sometimes it gets things a bit wrong, but the potential is huge. I see them becoming indispensable for managing daily life more efficiently, especially as they get smarter and more integrated with our devices.",
+    "title_cn": "讨论个人AI助手",
+    "category_cn": "日常小话题",
+    "scenario_cn": "你正在和朋友喝咖啡聊天。他们问：“你有没有尝试过那些新的个人AI助手或聊天机器人来处理日常任务？你觉得它们怎么样——真的有帮助吗，还是更多的是新奇玩意儿？”",
+    "textbookCritique_cn": "这些问题过于笼统，未能引导出关于实际用例、个人体验或AI助手在日常任务中的实际效用的具体、描述性回答，而这些正是小聊天的核心。",
+    "natural_cn": "哦，当然！我一直在试用几个，主要用于安排我的日程、获取快速食谱灵感，甚至起草简短的电子邮件。说实话，我印象非常深刻。例如，我的日历AI在安排约会时帮了大忙，省去了来回确认的麻烦。对我来说，它绝对不仅仅是新奇玩意儿；它确实为我节省了处理其他事情的脑力。当然，它并不完美，有时也会出错，但潜力巨大。我认为它们将变得不可或缺，能更高效地管理日常生活，尤其是在它们变得更智能并与我们的设备更紧密集成之后。",
+    "chunks_cn": [
+      {
+        "en": "dabbling with a couple",
+        "cn": "一直在试用几个"
+      },
+      {
+        "en": "organizing my schedule",
+        "cn": "安排我的日程"
+      },
+      {
+        "en": "getting quick recipe ideas",
+        "cn": "获取快速食谱灵感"
+      },
+      {
+        "en": "drafting short emails",
+        "cn": "起草简短的电子邮件"
+      },
+      {
+        "en": "pretty impressed",
+        "cn": "印象非常深刻"
+      },
+      {
+        "en": "calendar AI has been a lifesaver",
+        "cn": "日历AI帮了大忙"
+      },
+      {
+        "en": "scheduling appointments without the back-and-forth",
+        "cn": "安排约会时省去了来回确认的麻烦"
+      },
+      {
+        "en": "definitely more than just a novelty",
+        "cn": "绝对不仅仅是新奇玩意儿"
+      },
+      {
+        "en": "genuinely frees up mental bandwidth",
+        "cn": "确实为我节省了处理其他事情的脑力"
+      },
+      {
+        "en": "not perfect",
+        "cn": "并不完美"
+      },
+      {
+        "en": "gets things a bit wrong",
+        "cn": "有时也会出错"
+      },
+      {
+        "en": "potential is huge",
+        "cn": "潜力巨大"
+      },
+      {
+        "en": "becoming indispensable",
+        "cn": "将变得不可或缺"
+      },
+      {
+        "en": "managing daily life more efficiently",
+        "cn": "更高效地管理日常生活"
+      },
+      {
+        "en": "get smarter and more integrated",
+        "cn": "变得更智能并更紧密集成"
+      }
+    ],
+    "connectedSpeech_cn": "'Oh absolutely I've been' 中 'oʊ' 与 'æb' 连接，'y' 与 'aɪv' 连接 /oʊ ˈæbsəluːtli aɪv bɪn/。 'Dabbling with a couple mostly' 中 'g' 与 'wɪð' 连接，'l' 与 'ˈmoʊstli' 连接 /ˈdæblɪŋ wɪð ə ˈkʌpl ˈmoʊstli/。 'For things like organizing my' 中 's' 与 'laɪk' 连接，'z' 与 'maɪ' 连接 /fɔːr θɪŋz laɪk ˈɔːrɡəˌnaɪzɪŋ maɪ/。 'Schedule getting quick recipe ideas' 中 'l' 与 'ˈɡɛtɪŋ' 连接，'k' 与 'rɛsəpi' 连接 /ˈskɛdʒuːl ˈɡɛtɪŋ kwɪk ˈrɛsəpi aɪˈdiːəz/。 'Or even drafting short emails' 中 'r' 与 'ˈiːvən' 连接，'g' 与 'ʃɔːrt' 连接 /ɔːr ˈiːvən ˈdræftɪŋ ʃɔːrt ˈiːmeɪlz/。 'Honestly I'm pretty impressed' 中 'y' 与 'aɪm' 连接，'t' 与 'ɪmˈprɛst' 连接 /ˈɒnɪstli aɪm ˈprɪti ɪmˈprɛst/。 'For instance my calendar AI' 中 't' 与 'maɪ' 连接，'r' 与 'ˈkælɪndər' 连接 /fɔːr ˈɪnstəns maɪ ˈkælɪndər eɪ aɪ/。 'Has been a lifesaver for' 中 'z' 与 'ə' 连接，'r' 与 'fɔːr' 连接 /hæz bɪn ə ˈlaɪfˌseɪvər fɔːr/。 'Scheduling appointments without the back-and-forth' 中 'g' 与 'əˈpɔɪntmənts' 连接，'t' 与 'ðə' 连接 /ˈskɛdʒuːlɪŋ əˈpɔɪntmənts wɪˈðaʊt ðə ˈbæk ænd fɔːrθ/。 'It's definitely more than just' 中 's' 与 'ˈdɛfɪnɪtli' 连接，'r' 与 'ðæn' 连接 /ɪts ˈdɛfɪnɪtli mɔːr ðæn dʒʌst/。 'A novelty for me it genuinely' 中 'y' 与 'fɔːr' 连接，'miː' 与 'ɪt' 连接 /ə ˈnɒvəlti fɔːr miː ɪt ˈdʒɛnjuɪnli/。 'Frees up mental bandwidth for' 中 'z' 与 'ʌp' 连接，'l' 与 'ˈbændˌwɪdθ' 连接 /friːz ʌp ˈmɛntl ˈbændˌwɪdθ fɔːr/。 'Other things Of course it's' 中 's' 与 'ɒv' 连接，'s' 与 'ɪts' 连接 /ˈʌðər θɪŋz ɒv kɔːrs ɪts/。 'Not perfect and sometimes it' 中 't' 与 'pɜːrfɪkt' 连接，'t' 与 'ænd' 连接 /nɒt ˈpɜːrfɪkt ænd ˈsʌmtaɪmz ɪt/。 'Gets things a bit wrong' 中 's' 与 'θɪŋz' 连接，'t' 与 'rɒŋ' 连接 /ɡɛts θɪŋz ə bɪt rɒŋ/。 'But the potential is huge' 中 't' 与 'ðə' 连接，'l' 与 'ɪz' 连接 /bʌt ðə pəˈtɛnʃəl ɪz hjuːdʒ/。 'I see them becoming indispensable' 中 'iː' 与 'ðəm' 连接，'g' 与 'ˌɪndɪˈspɛnsəbl' 连接 /aɪ siː ðəm bɪˈkʌmɪŋ ˌɪndɪˈspɛnsəbl/。 'For managing daily life more' 中 'g' 与 'ˈdeɪli' 连接，'f' 与 'mɔːr' 连接 /fɔːr ˈmænɪdʒɪŋ ˈdeɪli laɪf mɔːr/。 'Efficiently especially as they get' 中 'y' 与 'ɪnˈspɛʃəli' 连接，'s' 与 'ðeɪ' 连接 /ɪˈfɪʃntli ɪnˈspɛʃəli æz ðeɪ ɡɛt/。 'Smarter and more integrated with' 中 'r' 与 'ænd' 连接，'d' 与 'wɪð' 连接 /ˈsmɑːrtər ænd mɔːr ˈɪntɪˌɡreɪtɪd wɪð/. 'Our devices' /aʊər dɪˈvaɪsɪz/。"
+  },
+  {
+    "id": "p101",
+    "category": "IELTS/TOEFL Speaking Topics",
+    "title": "The Ethical Implications of Deepfake Technology",
+    "level": "Advanced",
+    "scenario": "In an IELTS/TOEFL speaking test, the examiner asks: 'Deepfake technology is rapidly advancing, enabling highly realistic synthetic media. Discuss the significant ethical implications this technology poses for society, including concerns about misinformation, privacy, and personal reputation. What measures do you believe are crucial to address these challenges effectively?'",
+    "textbook": "What is deepfake? Is it dangerous?",
+    "textbookCritique": "These questions are rudimentary for an advanced exam. They only solicit basic definitions and a surface-level opinion without requiring the critical analysis, nuanced argumentation, and exploration of policy solutions essential for a high-scoring response on a complex socio-technological issue.",
+    "natural": "That's a profoundly relevant and increasingly complex issue. Deepfake technology truly presents a Pandora's Box of ethical dilemmas for modern society. The most immediate and alarming concern is certainly misinformation. The ability to create incredibly convincing fake videos or audio of public figures, or indeed anyone, can severely undermine public trust in media and democratic processes. Imagine the potential for manipulating elections or sparking social unrest. Beyond that, there's a huge privacy implication; individuals could have their likenesses used without consent, leading to reputational damage or even identity theft. Protecting personal reputation becomes incredibly challenging when anyone can be made to say or do things they never did. To address these challenges, a multi-pronged approach is crucial. We need stronger legal frameworks and regulations to prosecute malicious deepfake creators, alongside technological solutions like robust content authentication and detection tools. Furthermore, media literacy education is paramount to equip the public with the critical thinking skills needed to discern authentic from synthetic media. It's a race between creation and detection, but vigilance and a concerted effort across technology, law, and education are absolutely vital.",
+    "chunks": [
+      "profoundly relevant and increasingly complex issue",
+      "truly presents a Pandora's Box of ethical dilemmas",
+      "most immediate and alarming concern",
+      "severely undermine public trust in media and democratic processes",
+      "manipulating elections or sparking social unrest",
+      "huge privacy implication",
+      "likenesses used without consent",
+      "reputational damage or even identity theft",
+      "Protecting personal reputation becomes incredibly challenging",
+      "multi-pronged approach is crucial",
+      "stronger legal frameworks and regulations",
+      "prosecute malicious deepfake creators",
+      "robust content authentication and detection tools",
+      "media literacy education is paramount",
+      "equip the public with the critical thinking skills",
+      "discern authentic from synthetic media",
+      "race between creation and detection",
+      "vigilance and a concerted effort across technology, law, and education",
+      "absolutely vital"
+    ],
+    "connectedSpeech": "'That's a profoundly relevant and increasingly' links 's' to 'ə', 'd' to 'rɛlɪvənt' /ðæts ə prəˈfaʊndli ˈrɛlɪvənt ænd ɪnˈkriːsɪŋli/. 'Complex issue Deepfake technology truly' links 's' to 'ɪʃuː', 'k' to 'tɛkˈnɒlədʒi' /ˈkɒmplɛks ˈɪʃuː ˈdiːpfeɪk tɛkˈnɒlədʒi ˈtruːli/. 'Presents a Pandora's Box of ethical' links 's' to 'ə', 's' to 'ɒv' /prɪˈzɛnts ə pænˈdɔːrəz bɒks əv ˈɛθɪkl/. 'Dilemmas for modern society The' links 'z' to 'fɔːr', 'iː' to 'ðə' /dɪˈlɛməz fɔːr ˈmɒdərn səˈsaɪəti ðə/. 'Most immediate and alarming concern' links 't' to 'ɪˈmiːdiət', 'd' to 'ænd' /moʊst ɪˈmiːdiət ænd əˈlɑːrmɪŋ kənˈsɜːrn/. 'Is certainly misinformation The ability' links 's' to 'ˈsɜːrtnli', 'n' to 'ði' /ɪz ˈsɜːrtnli ˌmɪsɪnfərˈmeɪʃən ði əˈbɪləti/. 'To create incredibly convincing fake' links 't' to 'krɪˈeɪt', 'y' to 'kənˈvɪnsɪŋ' /tuː krɪˈeɪt ɪnˈkrɛdəbli kənˈvɪnsɪŋ feɪk/. 'Videos or audio of public' links 'z' to 'ɔːr', 'oʊ' to 'əv' /ˈvɪdioʊz ɔːr ˈɔːdioʊ əv ˈpʌblɪk/. 'Figures or indeed anyone can' links 'z' to 'ɔːr', 'd' to 'ɪnˈdiːd' /ˈfɪɡjərz ɔːr ɪnˈdiːd ˈɛniwʌn kæn/. 'Severely undermine public trust in' links 'y' to 'ˌʌndərˈmaɪn', 'k' to 'trʌst' /sɪˈvɪərli ˌʌndərˈmaɪn ˈpʌblɪk trʌst ɪn/. 'Media and democratic processes Imagine' links 'ə' to 'ænd', 'k' to 'prɒsɛsɪz' /ˈmiːdiə ænd ˌdɛməˈkrætɪk ˈprɒsɛsɪz ɪˈmædʒɪn/. 'The potential for manipulating elections' links 'l' to 'fɔːr', 'g' to 'ɪˈlɛkʃənz' /ðə pəˈtɛnʃəl fɔːr məˈnɪpjuˌleɪtɪŋ ɪˈlɛkʃənz/. 'Or sparking social unrest Beyond' links 'g' to 'ˈsoʊʃəl', 't' to 'bɪˈjɒnd' /ɔːr ˈspɑːrkɪŋ ˈsoʊʃəl ʌnˈrɛst bɪˈjɒnd/. 'That there's a huge privacy' links 't' to 'ðɛərz', 's' to 'ə' /ðæt ðɛərz ə hjuːdʒ ˈpraɪvəsi/. 'Implication individuals could have their' links 'n' to 'ˌɪndɪˈvɪdʒuəlz', 'd' to 'hæv' /ˌɪmplɪˈkeɪʃən ˌɪndɪˈvɪdʒuəlz kʊd hæv ðɛər/. 'Likenesses used without consent leading' links 's' to 'juːzd', 't' to 'liːdɪŋ' /ˈlaɪknɪsɪz juːzd wɪˈðaʊt kənˈsɛnt liːdɪŋ/. 'To reputational damage or even' links 'l' to 'ˈdæmɪdʒ', 'dʒ' to 'ɔːr' /tuː ˌrɛpjuˈteɪʃənl ˈdæmɪdʒ ɔːr ˈiːvən/. 'Identity theft Protecting personal' links 't' to 'θɛft', 'g' to 'ˈpɜːrsənəl' /aɪˈdɛntəti θɛft prəˈtɛktɪŋ ˈpɜːrsənəl/. 'Reputation becomes incredibly challenging when' links 'n' to 'bɪˈkʌmz', 'y' to 'ˈtʃælɪndʒɪŋ' /ˌrɛpjuˈteɪʃən bɪˈkʌmz ɪnˈkrɛdəbli ˈtʃælɪndʒɪŋ wɛn/. 'Anyone can be made to' links 'n' to 'kæn', 'd' to 'tuː' /ˈɛniwʌn kæn biː meɪd tuː/. 'Say or do things they' links 'y' to 'ɔːr', 's' to 'ðeɪ' /seɪ ɔːr duː θɪŋz ðeɪ/. 'Never did To address these' links 'r' to 'dɪd', 's' to 'ðiːz' /ˈnɛvər dɪd tuː əˈdrɛs ðiːz/. 'Challenges a multi-pronged approach is' links 's' to 'ə', 'd' to 'əˈproʊtʃ' /ˈtʃælɪndʒɪz ə ˈmʌltiˌprɒŋd əˈproʊtʃ ɪz/. 'Crucial We need stronger legal' links 'l' to 'wiː', 'd' to 'ˈlɛɡəl' /ˈkruːʃəl wiː niːd ˈstrɔːŋər ˈlɛɡəl/. 'Frameworks and regulations to prosecute' links 's' to 'ænd', 'z' to 'tuː' /ˈfreɪmwɜːrks ænd ˌrɛɡjuˈleɪʃənz tuː ˈprɒsɪˌkjuːt/. 'Malicious deepfake creators alongside technological' links 's' to 'ˈdiːpfeɪk', 's' to 'əˈlɒŋˌsaɪd' /məˈlɪʃəs ˈdiːpfeɪk kriˈeɪtərz əˈlɒŋˌsaɪd ˌtɛknəˈlɒdʒɪkl/. 'Solutions like robust content authentication' links 's' to 'laɪk', 't' to 'ˈkɒntɛnt' /səˈluːʃənz laɪk roʊˈbʌst ˈkɒntɛnt ɔːˌθɛntɪˈkeɪʃən/. 'And detection tools Furthermore media' links 'd' to 'dɪˈtɛkʃən', 'z' to 'ˈfɜːrðərˌmɔːr' /ænd dɪˈtɛkʃən tuːlz ˈfɜːrðərˌmɔːr ˈmiːdiə/. 'Literacy education is paramount to' links 'y' to 'ˌɛdʒuˈkeɪʃən', 'n' to 'tə' /ˈlɪtərəsi ˌɛdʒuˈkeɪʃən ɪz ˈpærəˌmaʊnt tə/. 'Equip the public with the' links 'p' to 'ðə', 'k' to 'wɪð' /ɪˈkwɪp ðə ˈpʌblɪk wɪð ðə/. 'Critical thinking skills needed to' links 'l' to 'ˈθɪŋkɪŋ', 'z' to 'ˈniːdɪd' /ˈkrɪtɪkl ˈθɪŋkɪŋ skɪlz ˈniːdɪd tuː/. 'Discern authentic from synthetic media' links 'n' to 'ɔːˈθɛntɪk', 'k' to 'frɒm' /dɪˈsɜːrn ɔːˈθɛntɪk frɒm sɪnˈθɛtɪk ˈmiːdiə/. 'It's a race between creation' links 's' to 'ə', 's' to 'bɪˈtwiːn' /ɪts ə reɪs bɪˈtwiːn kriˈeɪʃən/. 'And detection but vigilance and' links 'n' to 'bʌt', 's' to 'ænd' /ænd dɪˈtɛkʃən bʌt ˈvɪdʒɪləns ænd/. 'A concerted effort across technology' links 't' to 'ˈɛfərt', 't' to 'əˈkrɒs' /ə kənˈsɜːrtɪd ˈɛfərt əˈkrɒs tɛkˈnɒlədʒi/. 'Law and education are absolutely' links 'w' to 'ænd', 'n' to 'ɑːr' /lɔː ænd ˌɛdʒuˈkeɪʃən ɑːr ˈæbsəluːtli/. 'Vital' /ˈvaɪtl/.",
+    "listenText": "That's a profoundly relevant and increasingly complex issue. Deepfake technology truly presents a Pandora's Box of ethical dilemmas for modern society. The most immediate and alarming concern is certainly misinformation. The ability to create incredibly convincing fake videos or audio of public figures, or indeed anyone, can severely undermine public trust in media and democratic processes. Imagine the potential for manipulating elections or sparking social unrest. Beyond that, there's a huge privacy implication; individuals could have their likenesses used without consent, leading to reputational damage or even identity theft. Protecting personal reputation becomes incredibly challenging when anyone can be made to say or do things they never did. To address these challenges, a multi-pronged approach is crucial. We need stronger legal frameworks and regulations to prosecute malicious deepfake creators, alongside technological solutions like robust content authentication and detection tools. Furthermore, media literacy education is paramount to equip the public with the critical thinking skills needed to discern authentic from synthetic media. It's a race between creation and detection, but vigilance and a concerted effort across technology, law, and education are absolutely vital.",
+    "title_cn": "深度伪造技术的伦理影响",
+    "category_cn": "雅思/托福口语话题",
+    "scenario_cn": "在雅思/托福口语考试中，考官问你：“深度伪造技术正在迅速发展，使得高度逼真的合成媒体成为可能。讨论这项技术对社会造成的重大伦理影响，包括对错误信息、隐私和个人声誉的担忧。你认为哪些措施对于有效应对这些挑战至关重要？”",
+    "textbookCritique_cn": "这些问题对于高级考试来说过于初步。它们只要求基本的定义和肤浅的观点，而没有要求对复杂社会技术问题进行批判性分析、细致的论证以及探索政策解决方案，而这些对于高分回答至关重要。",
+    "natural_cn": "这是一个极其相关且日益复杂的问题。深度伪造技术确实给现代社会带来了潘多拉魔盒般的伦理困境。最直接和最令人担忧的问题无疑是错误信息。制造令人难以置信的逼真虚假视频或音频（无论是公众人物还是普通人）的能力，可能会严重破坏公众对媒体和民主进程的信任。想象一下操纵选举或引发社会动荡的可能性。除此之外，还存在巨大的隐私问题；个人肖像可能未经同意被使用，导致声誉受损甚至身份盗窃。当任何人都可以被“制造”出说或做他们从未做过的事情时，保护个人声誉变得异常具有挑战性。为了应对这些挑战，多管齐下的方法至关重要。我们需要更强大的法律框架和法规来起诉恶意深度伪造者，同时需要像强大的内容认证和检测工具这样的技术解决方案。此外，媒体素养教育至关重要，它能让公众具备辨别真实与合成媒体所需的批判性思维能力。这是一场创造与检测之间的赛跑，但警惕以及技术、法律和教育领域的协同努力绝对至关重要。",
+    "chunks_cn": [
+      {
+        "en": "profoundly relevant and increasingly complex issue",
+        "cn": "极其相关且日益复杂的问题"
+      },
+      {
+        "en": "truly presents a Pandora's Box of ethical dilemmas",
+        "cn": "确实给现代社会带来了潘多拉魔盒般的伦理困境"
+      },
+      {
+        "en": "most immediate and alarming concern",
+        "cn": "最直接和最令人担忧的问题"
+      },
+      {
+        "en": "severely undermine public trust in media and democratic processes",
+        "cn": "严重破坏公众对媒体和民主进程的信任"
+      },
+      {
+        "en": "manipulating elections or sparking social unrest",
+        "cn": "操纵选举或引发社会动荡"
+      },
+      {
+        "en": "huge privacy implication",
+        "cn": "巨大的隐私问题"
+      },
+      {
+        "en": "likenesses used without consent",
+        "cn": "肖像可能未经同意被使用"
+      },
+      {
+        "en": "reputational damage or even identity theft",
+        "cn": "声誉受损甚至身份盗窃"
+      },
+      {
+        "en": "Protecting personal reputation becomes incredibly challenging",
+        "cn": "保护个人声誉变得异常具有挑战性"
+      },
+      {
+        "en": "multi-pronged approach is crucial",
+        "cn": "多管齐下的方法至关重要"
+      },
+      {
+        "en": "stronger legal frameworks and regulations",
+        "cn": "更强大的法律框架和法规"
+      },
+      {
+        "en": "prosecute malicious deepfake creators",
+        "cn": "起诉恶意深度伪造者"
+      },
+      {
+        "en": "robust content authentication and detection tools",
+        "cn": "强大的内容认证和检测工具"
+      },
+      {
+        "en": "media literacy education is paramount",
+        "cn": "媒体素养教育至关重要"
+      },
+      {
+        "en": "equip the public with the critical thinking skills",
+        "cn": "让公众具备批判性思维能力"
+      },
+      {
+        "en": "discern authentic from synthetic media",
+        "cn": "辨别真实与合成媒体"
+      },
+      {
+        "en": "race between creation and detection",
+        "cn": "创造与检测之间的赛跑"
+      },
+      {
+        "en": "vigilance and a concerted effort across technology, law, and education",
+        "cn": "警惕以及技术、法律和教育领域的协同努力"
+      },
+      {
+        "en": "absolutely vital",
+        "cn": "绝对至关重要"
+      }
+    ],
+    "connectedSpeech_cn": "'That's a profoundly relevant and increasingly' 中 's' 与 'ə' 连接，'d' 与 'rɛlɪvənt' 连接 /ðæts ə prəˈfaʊndli ˈrɛlɪvənt ænd ɪnˈkriːsɪŋli/。 'Complex issue Deepfake technology truly' 中 's' 与 'ɪʃuː' 连接，'k' 与 'tɛkˈnɒlədʒi' 连接 /ˈkɒmplɛks ˈɪʃuː ˈdiːpfeɪk tɛkˈnɒlədʒi ˈtruːli/。 'Presents a Pandora's Box of ethical' 中 's' 与 'ə' 连接，'s' 与 'ɒv' 连接 /prɪˈzɛnts ə pænˈdɔːrəz bɒks əv ˈɛθɪkl/。 'Dilemmas for modern society The' 中 'z' 与 'fɔːr' 连接，'iː' 与 'ðə' 连接 /dɪˈlɛməz fɔːr ˈmɒdərn səˈsaɪəti ðə/。 'Most immediate and alarming concern' 中 't' 与 'ɪˈmiːdiət' 连接，'d' 与 'ænd' 连接 /moʊst ɪˈmiːdiət ænd əˈlɑːrmɪŋ kənˈsɜːrn/。 'Is certainly misinformation The ability' 中 's' 与 'ˈsɜːrtnli' 连接，'n' 与 'ði' 连接 /ɪz ˈsɜːrtnli ˌmɪsɪnfərˈmeɪʃən ði əˈbɪləti/。 'To create incredibly convincing fake' 中 't' 与 'krɪˈeɪt' 连接，'y' 与 'kənˈvɪnsɪŋ' 连接 /tuː krɪˈeɪt ɪnˈkrɛdəbli kənˈvɪnsɪŋ feɪk/。 'Videos or audio of public' 中 'z' 与 'ɔːr' 连接，'oʊ' 与 'əv' 连接 /ˈvɪdioʊz ɔːr ˈɔːdioʊ əv ˈpʌblɪk/。 'Figures or indeed anyone can' 中 'z' 与 'ɔːr' 连接，'d' 与 'ɪnˈdiːd' 连接 /ˈfɪɡjərz ɔːr ɪnˈdiːd ˈɛniwʌn kæn/。 'Severely undermine public trust in' 中 'y' 与 'ˌʌndərˈmaɪn' 连接，'k' 与 'trʌst' 连接 /sɪˈvɪərli ˌʌndərˈmaɪn ˈpʌblɪk trʌst ɪn/。 'Media and democratic processes Imagine' 中 'ə' 与 'ænd' 连接，'k' 与 'prɒsɛsɪz' 连接 /ˈmiːdiə ænd ˌdɛməˈkrætɪk ˈprɒsɛsɪz ɪˈmædʒɪn/。 'The potential for manipulating elections' 中 'l' 与 'fɔːr' 连接，'g' 与 'ɪˈlɛkʃənz' 连接 /ðə pəˈtɛnʃəl fɔːr məˈnɪpjuˌleɪtɪŋ ɪˈlɛkʃənz/。 'Or sparking social unrest Beyond' 中 'g' 与 'ˈsoʊʃəl' 连接，'t' 与 'bɪˈjɒnd' 连接 /ɔːr ˈspɑːrkɪŋ ˈsoʊʃəl ʌnˈrɛst bɪˈjɒnd/。 'That there's a huge privacy' 中 't' 与 'ðɛərz' 连接，'s' 与 'ə' 连接 /ðæt ðɛərz ə hjuːdʒ ˈpraɪvəsi/。 'Implication individuals could have their' 中 'n' 与 'ˌɪndɪˈvɪdʒuəlz' 连接，'d' 与 'hæv' 连接 /ˌɪmplɪˈkeɪʃən ˌɪndɪˈvɪdʒuəlz kʊd hæv ðɛər/. 'Likenesses used without consent leading' 中 's' 与 'juːzd' 连接，'t' 与 'liːdɪŋ' 连接 /ˈlaɪknɪsɪz juːzd wɪˈðaʊt kənˈsɛnt liːdɪŋ/。 'To reputational damage or even' 中 'l' 与 'ˈdæmɪdʒ' 连接，'dʒ' 与 'ɔːr' 连接 /tuː ˌrɛpjuˈteɪʃənl ˈdæmɪdʒ ɔːr ˈiːvən/。 'Identity theft Protecting personal' 中 't' 与 'θɛft' 连接，'g' 与 'ˈpɜːrsənəl' 连接 /aɪˈdɛntəti θɛft prəˈtɛktɪŋ ˈpɜːrsənəl/. 'Reputation becomes incredibly challenging when' 中 'n' 与 'bɪˈkʌmz' 连接，'y' 与 'ˈtʃælɪndʒɪŋ' 连接 /ˌrɛpjuˈteɪʃən bɪˈkʌmz ɪnˈkrɛdəbli ˈtʃælɪndʒɪŋ wɛn/. 'Anyone can be made to' 中 'n' 与 'kæn' 连接，'d' 与 'tuː' 连接 /ˈɛniwʌn kæn biː meɪd tuː/. 'Say or do things they' 中 'y' 与 'ɔːr' 连接，'s' 与 'ðeɪ' 连接 /seɪ ɔːr duː θɪŋz ðeɪ/. 'Never did To address these' 中 'r' 与 'dɪd' 连接，'s' 与 'ðiːz' 连接 /ˈnɛvər dɪd tuː əˈdrɛs ðiːz/. 'Challenges a multi-pronged approach is' 中 's' 与 'ə' 连接，'d' 与 'əˈproʊtʃ' 连接 /ˈtʃælɪndʒɪz ə ˈmʌltiˌprɒŋd əˈproʊtʃ ɪz/. 'Crucial We need stronger legal' 中 'l' 与 'wiː' 连接，'d' 与 'ˈlɛɡəl' 连接 /ˈkruːʃəl wiː niːd ˈstrɔːŋər ˈlɛɡəl/. 'Frameworks and regulations to prosecute' 中 's' 与 'ænd' 连接，'z' 与 'tuː' 连接 /ˈfreɪmwɜːrks ænd ˌrɛɡjuˈleɪʃənz tuː ˈprɒsɪˌkjuːt/. 'Malicious deepfake creators alongside technological' 中 's' 与 'ˈdiːpfeɪk' 连接，'s' 与 'əˈlɒŋˌsaɪd' 连接 /məˈlɪʃəs ˈdiːpfeɪk kriˈeɪtərz əˈlɒŋˌsaɪd ˌtɛknəˈlɒdʒɪkl/. 'Solutions like robust content authentication' 中 's' 与 'laɪk' 连接，'t' 与 'ˈkɒntɛnt' 连接 /səˈluːʃənz laɪk roʊˈbʌst ˈkɒntɛnt ɔːˌθɛntɪˈkeɪʃən/. 'And detection tools Furthermore media' 中 'd' 与 'dɪˈtɛkʃən' 连接，'z' 与 'ˈfɜːrðərˌmɔːr' 连接 /ænd dɪˈtɛkʃən tuːlz ˈfɜːrðərˌmɔːr ˈmiːdiə/. 'Literacy education is paramount to' 中 'y' 与 'ˌɛdʒuˈkeɪʃən' 连接，'n' 与 'tə' 连接 /ˈlɪtərəsi ˌɛdʒuˈkeɪʃən ɪz ˈpærəˌmaʊnt tə/. 'Equip the public with the' 中 'p' 与 'ðə' 连接，'k' 与 'wɪð' 连接 /ɪˈkwɪp ðə ˈpʌblɪk wɪð ðə/. 'Critical thinking skills needed to' 中 'l' 与 'ˈθɪŋkɪŋ' 连接，'z' 与 'ˈniːdɪd' 连接 /ˈkrɪtɪkl ˈθɪŋkɪŋ skɪlz ˈniːdɪd tuː/. 'Discern authentic from synthetic media' 中 'n' 与 'ɔːˈθɛntɪk' 连接，'k' 与 'frɒm' 连接 /dɪˈsɜːrn ɔːˈθɛntɪk frɒm sɪnˈθɛtɪk ˈmiːdiə/. 'It's a race between creation' 中 's' 与 'ə' 连接，'s' 与 'bɪˈtwiːn' 连接 /ɪts ə reɪs bɪˈtwiːn kriˈeɪʃən/. 'And detection but vigilance and' 中 'n' 与 'bʌt' 连接，'s' 与 'ænd' 连接 /ænd dɪˈtɛkʃən bʌt ˈvɪdʒɪləns ænd/. 'A concerted effort across technology' 中 't' 与 'ˈɛfərt' 连接，'t' 与 'əˈkrɒs' 连接 /ə kənˈsɜːrtɪd ˈɛfərt əˈkrɒs tɛkˈnɒlədʒi/. 'Law and education are absolutely' 中 'w' 与 'ænd' 连接，'n' 与 'ɑːr' 连接 /lɔː ænd ˌɛdʒuˈkeɪʃən ɑːr ˈæbsəluːtli/. 'Vital' /ˈvaɪtl/。"
+  }
+]
+```
