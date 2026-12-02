@@ -5437,3 +5437,186 @@ SpeakReady bridges this gap with:
   }
 ]
 ```
+
+
+## 2026-12-03 (auto)
+```json
+[
+  {
+    "id": "p108",
+    "category": "Everyday Small Talk",
+    "title": "Catching Up After a Long Weekend",
+    "level": "Intermediate",
+    "scenario": "You run into a colleague by the coffee machine on Tuesday morning, and they ask you how you spent your long weekend.",
+    "textbook": "How was your weekend? Did you do anything good?",
+    "textbookCritique": "These textbook questions are flat and elicit one-word answers like 'good' or 'not much,' completely missing the conversational rhythm and warmth expected in modern workplace small talk.",
+    "natural": "It was fantastic, thanks for asking! I actually used the extra time to completely unplug and catch up on some much-needed sleep. How about you? Did you manage to get away or just keep things low-key?",
+    "chunks": [
+      "fantastic, thanks for asking",
+      "completely unplug",
+      "much-needed sleep",
+      "manage to get away",
+      "keep things low-key"
+    ],
+    "connectedSpeech": "'It was fantastic thanks for asking' links 't' to 'wɒz', 's' to 'fɔːr' /ɪt wɒz fænˈtæstɪk θæŋks fɔːr ˈɑːskɪŋ/. 'Catch up on some' links 'p' to 'ɒn', 'n' to 'sʌm' /kætʃ ʌp ɒn sʌm/. 'Get away or just' links 't' to 'əˈweɪ', 'y' to 'ɔːr' /ɡɛt əˈweɪ ɔːr dʒʌst/.",
+    "listenText": "It was fantastic, thanks for asking! I actually used the extra time to completely unplug and catch up on some much-needed sleep. How about you? Did you manage to get away or just keep things low-key?",
+    "title_cn": "长周末后的闲聊",
+    "category_cn": "日常闲聊",
+    "scenario_cn": "星期二早上你在茶水间碰到了同事，对方问你长周末是怎么过的。",
+    "textbookCritique_cn": "这些教科书式的问题比较生硬，通常只能得到“很好”或“没干嘛”这类单字回答，完全缺乏现代职场小聊中应有的互动节奏和温度。",
+    "natural_cn": "棒极了，谢谢关心！我其实利用这段额外的时间彻底放松了一下，补了补觉。你呢？是出去玩了还是就随便休息放松？",
+    "chunks_cn": [
+      {
+        "en": "fantastic, thanks for asking",
+        "cn": "棒极了，谢谢关心"
+      },
+      {
+        "en": "completely unplug",
+        "cn": "彻底放松（不被打扰）"
+      },
+      {
+        "en": "much-needed sleep",
+        "cn": "非常需要的睡眠"
+      },
+      {
+        "en": "manage to get away",
+        "cn": "抽空出去度假"
+      },
+      {
+        "en": "keep things low-key",
+        "cn": "保持低调/简单放松"
+      }
+    ],
+    "connectedSpeech_cn": "'It was fantastic thanks for asking' 中 't' 与 'wɒz' 连接，'s' 与 'fɔːr' 连接 /ɪt wɒz fænˈtæstɪk θæŋks fɔːr ˈɑːskɪŋ/。 'Catch up on some' 中 'p' 与 'ɒn' 连接，'n' 与 'sʌm' 连接 /kætʃ ʌp ɒn sʌm/。 'Get away or just' 中 't' 与 'əˈweɪ' 连接，'y' 与 'ɔːr' 连接 /ɡɛt əˈweɪ ɔːr dʒʌst/。"
+  },
+  {
+    "id": "p109",
+    "category": "Remote Job Interview Prompts",
+    "title": "Addressing Remote Work Productivity and Focus",
+    "level": "Upper-Intermediate",
+    "scenario": "During a remote job interview for a software engineering position, the hiring manager asks: 'Working remotely requires a high degree of self-discipline. Can you share how you structure your day to maintain high productivity and avoid burnout?'",
+    "textbook": "How do you work at home? Are you disciplined?",
+    "textbookCritique": "These prompt questions are too blunt and interrogative. They fail to test professional time-management strategies, psychological boundary-setting, or the nuanced communication methods required in modern distributed teams.",
+    "natural": "Maintaining momentum in a remote setting really comes down to intentional routines and clear boundaries. I structure my day using time-blocking, dedicating uninterrupted chunks of focus time for deep work in the morning when my energy peaks, and leaving afternoons for collaborative syncs and administrative tasks. Just as importantly, I have a dedicated workspace that I physically step away from at the end of the day to ensure I actually switch off and prevent burnout.",
+    "chunks": [
+      "intentional routines and clear boundaries",
+      "time-blocking",
+      "uninterrupted chunks of focus time",
+      "deep work",
+      "energy peaks",
+      "collaborative syncs",
+      "dedicated workspace",
+      "physically step away from",
+      "switch off and prevent burnout"
+    ],
+    "connectedSpeech": "'Maintaining momentum in a remote' links 'g' to 'ɪn', 'n' to 'ə' /meɪnˈtɪnɪŋ ˈmoʊmɛntəm ɪn ə rɪˈmoʊt/. 'Setting really comes down' links 'ɡ' to 'ˈriːəli', 'y' to 'kʌmz' /ˈsɛtɪŋ ˈriːəli kʌmz daʊn/. 'Focus time for deep work' links 's' to 'tɑɪm', 'n' to 'fɔːr' /ˈfoʊkəs taɪm fɔːr diːp wɜːrk/.",
+    "listenText": "Maintaining momentum in a remote setting really comes down to intentional routines and clear boundaries. I structure my day using time-blocking, dedicating uninterrupted chunks of focus time for deep work in the morning when my energy peaks, and leaving afternoons for collaborative syncs and administrative tasks. Just as importantly, I have a dedicated workspace that I physically step away from at the end of the day to ensure I actually switch off and prevent burnout.",
+    "title_cn": "远程工作中的生产力与专注度应对",
+    "category_cn": "远程面试提示",
+    "scenario_cn": "在一场软件工程师职位的远程视频面试中，面试官问：“远程工作需要高度的自律。你能分享一下你是如何规划一天以保持高生产力并避免职业倦怠的吗？”",
+    "textbookCritique_cn": "这些问题过于生硬和质问化。它们无法测试专业的时间管理策略、心理边界的设定，也无法考察现代分布式团队所需的细致沟通方法。",
+    "natural_cn": "在远程环境中保持工作势头，关键在于刻意的日常规律和清晰的边界。我通过时间块（time-blocking）来规划我的日程，在早晨精力最充沛的时候留出不被打扰的深度工作时间，下午则留给协同对接和行政任务。同样重要的是，我有一个专门的工作区，每天结束时我会从那里物理撤离，以确保自己真正能够下班放松，防止职业倦怠。",
+    "chunks_cn": [
+      {
+        "en": "intentional routines and clear boundaries",
+        "cn": "刻意的日常规律和清晰的边界"
+      },
+      {
+        "en": "time-blocking",
+        "cn": "时间块管理法"
+      },
+      {
+        "en": "uninterrupted chunks of focus time",
+        "cn": "不被打扰的集中时间块"
+      },
+      {
+        "en": "deep work",
+        "cn": "深度工作"
+      },
+      {
+        "en": "energy peaks",
+        "cn": "精力高峰"
+      },
+      {
+        "en": "collaborative syncs",
+        "cn": "协同对接/会议"
+      },
+      {
+        "en": "dedicated workspace",
+        "cn": "专门的工作空间"
+      },
+      {
+        "en": "physically step away from",
+        "cn": "物理上离开/抽离"
+      },
+      {
+        "en": "switch off and prevent burnout",
+        "cn": "彻底放松并防止职业倦怠"
+      }
+    ],
+    "connectedSpeech_cn": "'Maintaining momentum in a remote' 中 'g' 与 'ɪn' 连接，'n' 与 'ə' 连接 /meɪnˈtɪnɪŋ ˈmoʊmɛntəm ɪn ə rɪˈmoʊt/。 'Setting really comes down' 中 'ɡ' 与 'ˈriːəli' 连接，'y' 与 'kʌmz' 连接 /ˈsɛtɪŋ ˈriːəli kʌmz daʊn/。 'Focus time for deep work' 中 's' 与 'tɑɪm' 连接，'n' 与 'fɔːr' 连接 /ˈfoʊkəs taɪm fɔːr diːp wɜːrk/。"
+  },
+  {
+    "id": "p110",
+    "category": "Workplace Communication Scenarios",
+    "title": "Pushing Back on an Unrealistic Deadline",
+    "level": "Advanced",
+    "scenario": "Your project manager assigns a major feature update and expects it to be ready by Friday, which is clearly unrealistic given current constraints. You need to push back professionally during a sprint planning meeting.",
+    "textbook": "I can't do this work by Friday. It's too fast.",
+    "textbookCritique": "This textbook response sounds combative, defensive, and unprofessional. It damages collaborative relationships and lacks the diplomatic framing, risk transparency, and solution-oriented negotiation required in senior workplace communications.",
+    "natural": "I want to be realistic about what we can deliver by Friday without compromising quality or burning out the team. Given our current bandwidth and the dependencies on the QA team, trying to ship this full update this week carries a high risk of technical debt. What if we phase the rollout—delivering the core user authentication module by Friday and pushing the secondary dashboards to early next week? That way, we maintain momentum safely.",
+    "chunks": [
+      "realistic about what we can deliver",
+      "without compromising quality",
+      "current bandwidth",
+      "dependencies on the QA team",
+      "carries a high risk of technical debt",
+      "phase the rollout",
+      "core user authentication module",
+      "maintain momentum safely"
+    ],
+    "connectedSpeech": "'I want to be realistic about' links 't' to 'uː', 'c' to 'əˈbaʊt' /aɪ wɒnt tuː biː riːˈælɪstɪk əˈbaʊt/. 'Without compromising quality or burning' links 't' to 'kɒmprəmaɪzɪŋ', 'y' to 'ɔːr' /wɪðˈaʊt ˈkɒmprəmaɪzɪŋ ˈkwɒlɪti ɔːr ˈbɜːrnɪŋ/. 'High risk of technical debt' links 'gh' to 'rɪsk', 'k' to 'ɒv' /haɪ rɪsk ɒv ˈtɛknɪkl dɛt/.",
+    "listenText": "I want to be realistic about what we can deliver by Friday without compromising quality or burning out the team. Given our current bandwidth and the dependencies on the QA team, trying to ship this full update this week carries a high risk of technical debt. What if we phase the rollout—delivering the core user authentication module by Friday and pushing the secondary dashboards to early next week? That way, we maintain momentum safely.",
+    "title_cn": "拒绝不切实际的截止日期",
+    "category_cn": "职场沟通场景",
+    "scenario_cn": "项目经理交给你一项重大功能更新，并期望在周五前完成。考虑到目前的实际限制，这显然是不切实际的。你需要在冲刺规划会议上进行专业的推脱与协商。",
+    "textbookCritique_cn": "这种教科书式的回答听起来充满攻击性、防备心且不够专业。它会损害合作关系，并且缺乏高级职场沟通所需的委婉措辞、风险透明度以及以解决方案为导向的谈判技巧。",
+    "natural_cn": "我想对我们在周五前能交付的内容保持务实，同时不妥协质量或让团队精疲力竭。考虑到我们目前的带宽以及对测试（QA）团队的依赖，本周赶着上线这个完整更新带有很高的技术债风险。如果我们分阶段推出呢——周五交付核心的用户认证模块，将次要的仪表盘推迟到下周初？这样一来，我们能稳健地保持进度。",
+    "chunks_cn": [
+      {
+        "en": "realistic about what we can deliver",
+        "cn": "对我们能交付的内容保持务实"
+      },
+      {
+        "en": "without compromising quality",
+        "cn": "不妥协质量"
+      },
+      {
+        "en": "current bandwidth",
+        "cn": "当前的工作负荷/人手带宽"
+      },
+      {
+        "en": "dependencies on the QA team",
+        "cn": "对测试团队的依赖"
+      },
+      {
+        "en": "carries a high risk of technical debt",
+        "cn": "带有很高的技术债务风险"
+      },
+      {
+        "en": "phase the rollout",
+        "cn": "分阶段推出/发布"
+      },
+      {
+        "en": "core user authentication module",
+        "cn": "核心用户认证模块"
+      },
+      {
+        "en": "maintain momentum safely",
+        "cn": "安全地保持进度"
+      }
+    ],
+    "connectedSpeech_cn": "'I want to be realistic about' 中 't' 与 'uː' 连接，'c' 与 'əˈbaʊt' 连接 /aɪ wɒnt tuː biː riːˈælɪstɪk əˈbaʊt/。 'Without compromising quality or burning' 中 't' 与 'kɒmprəmaɪzɪŋ' 连接，'y' 与 'ɔːr' 连接 /wɪðˈaʊt ˈkɒmprəmaɪzɪŋ ˈkwɒlɪti ɔːr ˈbɜːrnɪŋ/。 'High risk of technical debt' 中 'gh' 与 'rɪsk' 连接，'k' 与 'ɒv' 连接 /haɪ rɪsk ɒv ˈtɛknɪkl dɛt/。"
+  }
+]
+```
