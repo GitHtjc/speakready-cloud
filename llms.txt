@@ -5620,3 +5620,148 @@ SpeakReady bridges this gap with:
   }
 ]
 ```
+
+
+## 2026-12-04 (auto)
+```json
+[
+  {
+    "id": "p111",
+    "category": "Workplace Communication Scenarios",
+    "title": "Interrupting Politely in a Virtual Meeting",
+    "level": "Intermediate",
+    "scenario": "During a Microsoft Teams project update meeting, a colleague keeps dominating the conversation and going off-topic, preventing others from sharing important updates.",
+    "textbook": "Stop talking. It's my turn now.",
+    "textbookCritique": "This textbook phrase is far too blunt and confrontational. It will immediately put your colleague on the defensive and create unnecessary friction in a professional team setting.",
+    "natural": "If I can just jump in for a quick second, I'd love to build on that point and share how this impacts our timeline for next week.",
+    "chunks": [
+      "jump in for a quick second",
+      "build on that point",
+      "impacts our timeline"
+    ],
+    "connectedSpeech": "'jump in for' links 'p' to 'i' and 'n' to 'f' /dʒʌmp ɪn fər/. 'quick second' links 'k' to 's' /kwɪk ˈsɛkənd/.",
+    "listenText": "If I can just jump in for a quick second, I'd love to build on that point and share how this impacts our timeline for next week.",
+    "title_cn": "在视频会议中礼貌插话",
+    "category_cn": "职场沟通场景",
+    "scenario_cn": "在微软团队（Teams）的项目更新会议上，一位同事一直在主导对话并偏离主题，导致其他人无法分享重要进展。",
+    "textbookCritique_cn": "这个教科书短语过于生硬和充满对抗性。它会立即让同事产生防备心理，并在专业的团队环境中产生不必要的摩擦。",
+    "natural_cn": "如果我能简单插话一下的话，我很想基于这一点继续展开，并分享一下这会对我们下周的时间表产生什么影响。",
+    "chunks_cn": [
+      {
+        "en": "jump in for a quick second",
+        "en_cn": "简单插话一下",
+        "cn": "简单插话一下"
+      },
+      {
+        "en": "build on that point",
+        "en_cn": "基于这一点继续展开",
+        "cn": "基于这一点继续展开"
+      },
+      {
+        "en": "impacts our timeline",
+        "en_cn": "影响我们的时间表",
+        "cn": "影响我们的时间表"
+      }
+    ],
+    "connectedSpeech_cn": "'jump in for' 中 'p' 与 'i' 以及 'n' 与 'f' 连读 /dʒʌmp ɪn fər/。'quick second' 中 'k' 与 's' 连读 /kwɪk ˈsɛkənd/。"
+  },
+  {
+    "id": "p112",
+    "category": "Remote Job Interview Prompts",
+    "title": "Answering 'Tell Me About a Time You Failed'",
+    "level": "Advanced",
+    "scenario": "An interviewer on a Zoom call asks you a behavioral question about a past professional failure, testing your accountability, emotional intelligence, and resilience.",
+    "textbook": "I made a big mistake on a project once, but it wasn't really my fault because my manager didn't help me.",
+    "textbookCritique": "Blaming others in an interview is a major red flag. It shows a lack of accountability and poor emotional maturity, which will immediately disqualify you from competitive remote roles.",
+    "natural": "Early in my career, I misjudged the scope of a client integration and missed a key milestone. Instead of hiding the delay, I took immediate ownership, looped in stakeholders transparently, and restructured our sprint goals. We ultimately delivered the project successfully, and that experience completely transformed how I handle risk assessment and client communication.",
+    "chunks": [
+      "misjudged the scope",
+      "took immediate ownership",
+      "looped in stakeholders transparently",
+      "transformed how I handle risk assessment"
+    ],
+    "connectedSpeech": "'misjudged the scope' links 'd' to 'th' /mɪsˈdʌdʒd ðə skoʊp/. 'took immediate' links 'k' to 'i' /tʊk ɪˈmiːdiət/.",
+    "listenText": "Early in my career, I misjudged the scope of a client integration and missed a key milestone. Instead of hiding the delay, I took immediate ownership, looped in stakeholders transparently, and restructured our sprint goals. We ultimately delivered the project successfully, and that experience completely transformed how I handle risk assessment and client communication.",
+    "title_cn": "回答“讲讲你曾经失败的一次经历”",
+    "category_cn": "远程职位面试提示",
+    "scenario_cn": "远程视频面试中，面试官向你询问关于过去职场失利的行为什么问题，以此考察你的责任感、情商和抗压能力。",
+    "textbookCritique_cn": "在面试中责怪他人是个严重的负面信号。这显示出缺乏责任感和较低的情绪成熟度，会立即让你在激烈的远程岗位竞争中出局。",
+    "natural_cn": "在我职业生涯的早期，我误判了客户集成项目的范围，错过了一个关键里程碑。我没有隐瞒延误，而是立即承担起责任，透明地通知了各利益相关方，并重组了我们的冲刺目标。我们最终成功交付了项目，这段经历彻底改变了我处理风险评估和客户沟通的方式。",
+    "chunks_cn": [
+      {
+        "en": "misjudged the scope",
+        "en_cn": "误判了范围",
+        "cn": "误判了范围"
+      },
+      {
+        "en": "took immediate ownership",
+        "en_cn": "立即承担起责任",
+        "cn": "立即承担起责任"
+      },
+      {
+        "en": "looped in stakeholders transparently",
+        "en_cn": "透明地通知各利益相关方",
+        "cn": "透明地通知各利益相关方"
+      },
+      {
+        "en": "transformed how I handle risk assessment",
+        "en_cn": "改变了我处理风险评估的方式",
+        "cn": "改变了我处理风险评估的方式"
+      }
+    ],
+    "connectedSpeech_cn": "'misjudged the scope' 中 'd' 与 'th' 连读 /mɪsˈdʌdʒd ðə skoʊp/。'took immediate' 中 'k' 与 'i' 连读 /tʊk ɪˈmiːdiət/。"
+  },
+  {
+    "id": "p113",
+    "category": "IELTS/TOEFL Speaking Topics",
+    "title": "Describing a Skill You Learned Recently",
+    "level": "Upper-Intermediate",
+    "scenario": "In IELTS Speaking Part 2, you are asked to describe a new skill you picked up recently, explaining why you learned it and how it has helped you.",
+    "textbook": "I learned to cook last month. It was very easy and useful.",
+    "textbookCritique": "This response uses overly basic vocabulary ('very easy and useful') and lacks descriptive detail, which will trap your score at Band 5.5 due to limited lexical resource.",
+    "natural": "Recently, I decided to pick up data visualization using Tableau to elevate my presentation skills. What started as a casual curiosity quickly turned into a deep dive. Being able to translate complex numerical datasets into intuitive, compelling visual charts has completely revolutionized how I pitch ideas to my team.",
+    "chunks": [
+      "pick up data visualization",
+      "elevate my presentation skills",
+      "casual curiosity",
+      "translate complex numerical datasets",
+      "revolutionized how I pitch ideas"
+    ],
+    "connectedSpeech": "'pick up' links 'k' to 'u' /pɪk ʌp/. 'deep dive' links 'p' to 'd' /diːp daɪv/.",
+    "listenText": "Recently, I decided to pick up data visualization using Tableau to elevate my presentation skills. What started as a casual curiosity quickly turned into a deep dive. Being able to translate complex numerical datasets into intuitive, compelling visual charts has completely revolutionized how I pitch ideas to my team.",
+    "title_cn": "描述你最近学会的一项技能",
+    "category_cn": "雅思/托福口语话题",
+    "scenario_cn": "在雅思口语第二部分中，你需要描述最近掌握的一项新技能，解释你为什么学它以及它如何帮助了你。",
+    "textbookCritique_cn": "这个回答使用了过于基础的词汇（“very easy and useful”），并且缺乏描述性细节，由于词汇资源有限，你的分数会被困在5.5分。",
+    "natural_cn": "最近，我决定学习使用Tableau进行数据可视化，以提升我的演示技能。最初只是随意的好奇，很快就演变成了一次深入钻研。能够将复杂数字数据集转化为直观、引人入胜的视觉图表，彻底革新了我向团队阐述创意的方式。",
+    "chunks_cn": [
+      {
+        "en": "pick up data visualization",
+        "en_cn": "学习/掌握数据可视化",
+        "cn": "学习/掌握数据可视化"
+      },
+      {
+        "en": "elevate my presentation skills",
+        "en_cn": "提升我的演示技能",
+        "cn": "提升我的演示技能"
+      },
+      {
+        "en": "casual curiosity",
+        "en_cn": "随意的好奇",
+        "cn": "随意的好奇"
+      },
+      {
+        "en": "translate complex numerical datasets",
+        "en_cn": "将复杂数字数据集转化",
+        "cn": "将复杂数字数据集转化"
+      },
+      {
+        "en": "revolutionized how I pitch ideas",
+        "en_cn": "彻底革新了我阐述创意的方式",
+        "cn": "彻底革新了我阐述创意的方式"
+      }
+    ],
+    "connectedSpeech_cn": "'pick up' 中 'k' 与 'u' 连读 /pɪk ʌp/。'deep dive' 中 'p' 与 'd' 连读 /diːp daɪv/。"
+  }
+]
+```
