@@ -5765,3 +5765,166 @@ SpeakReady bridges this gap with:
   }
 ]
 ```
+
+
+## 2026-12-05 (auto)
+```json
+[
+  {
+    "id": "p114",
+    "category": "Remote Job Interview Prompts",
+    "title": "Answering 'Tell Me About a Time You Faced a Tight Deadline'",
+    "level": "Advanced",
+    "scenario": "During a remote job interview for a project management role, the hiring manager asks how you handle high-pressure situations when deliverables are due in a very short window.",
+    "textbook": "I had a project last week. It was due very soon, so I worked hard every day and finished it on time.",
+    "textbookCritique": "This response sounds robotic and lacks the professional structure (STAR method) and advanced vocabulary expected in modern remote tech or corporate interviews.",
+    "natural": "A couple of months ago, our primary stakeholder unexpectedly pulled the product launch window forward by two weeks. To hit the ground running, I immediately re-prioritized our sprint backlog, delegated critical tasks across time zones, and instituted a daily 15-minute sync to clear any roadblocks. By streamlining our workflow, we managed to ship the MVP seamlessly without burning out the team.",
+    "chunks": [
+      "pull the product launch window forward",
+      "hit the ground running",
+      "re-prioritized our sprint backlog",
+      "delegated critical tasks across time zones",
+      "cleared any roadblocks"
+    ],
+    "connectedSpeech": "'hit the ground' links words smoothly /hɪt ðə ɡraʊnd/. 'clear any roadblocks' links 'r' and 'e' sounds /klɪr ˈeni ˈroʊdˌblæks/.",
+    "listenText": "A couple of months ago, our primary stakeholder unexpectedly pulled the product launch window forward by two weeks. To hit the ground running, I immediately re-prioritized our sprint backlog, delegated critical tasks across time zones, and instituted a daily 15-minute sync to clear any roadblocks. By streamlining our workflow, we managed to ship the MVP seamlessly without burning out the team.",
+    "title_cn": "回答“请谈谈你面对紧迫截止日期的经历”",
+    "category_cn": "远程工作面试提示",
+    "scenario_cn": "在针对项目管理职位的远程面试中，招聘经理询问你在交付期限非常短时如何处理高压情况。",
+    "textbookCritique_cn": "这个回答显得机械，缺乏现代远程科技或企业面试中期望的专业结构（STAR方法）和高级词汇。",
+    "natural_cn": "几个月前，我们的核心利益相关者出乎意料地将产品发布窗口提前了两周。为了迅速进入状态，我立即重新排列了冲刺待办事项的优先级，跨时区委派了关键任务，并建立了每日15分钟的同步会来扫清任何障碍。通过优化工作流程，我们在没有让团队精疲力竭的情况下，顺利发布了最小可行性产品（MVP）。",
+    "chunks_cn": [
+      {
+        "en": "pull the product launch window forward",
+        "en_cn": "将产品发布窗口提前",
+        "cn": "将产品发布窗口提前"
+      },
+      {
+        "en": "hit the ground running",
+        "en_cn": "迅速进入状态，干练地开始",
+        "cn": "迅速进入状态，干练地开始"
+      },
+      {
+        "en": "re-prioritized our sprint backlog",
+        "en_cn": "重新排列冲刺待办事项优先级",
+        "cn": "重新排列冲刺待办事项优先级"
+      },
+      {
+        "en": "delegated critical tasks across time zones",
+        "en_cn": "跨时区委派关键任务",
+        "cn": "跨时区委派关键任务"
+      },
+      {
+        "en": "cleared any roadblocks",
+        "en_cn": "扫清障碍",
+        "cn": "扫清障碍"
+      }
+    ],
+    "connectedSpeech_cn": "'hit the ground' 连读 /hɪt ðə ɡraʊnd/。'clear any roadblocks' 中 'r' 与 'e' 音顺畅过渡 /klɪr ˈeni ˈroʊdˌblæks/。"
+  },
+  {
+    "id": "p115",
+    "category": "Everyday Small Talk Questions",
+    "title": "Talking About Your Weekend Plans",
+    "level": "Intermediate",
+    "scenario": "A colleague at your co-working space or office asks you on Friday afternoon what you are planning to do over the weekend.",
+    "textbook": "I will stay at home and watch TV on Saturday. On Sunday, I will meet my friends for coffee.",
+    "textbookCritique": "While grammatically correct, this sounds stiff and lacks the conversational idioms native speakers use to express excitement about leisure time.",
+    "natural": "I am hoping to completely unplug this weekend and catch up on some reading. If the weather holds up, I might head out to the trails for a long hike on Saturday morning, and then just keep things low-key for the rest of the time.",
+    "chunks": [
+      "completely unplug",
+      "catch up on some reading",
+      "if the weather holds up",
+      "head out to the trails",
+      "keep things low-key"
+    ],
+    "connectedSpeech": "'catch up on' links 'h' and 'p' smoothly /kætʃ ʌp ɒn/. 'hold up' links 'd' to 'u' /hoʊld ʌp/.",
+    "listenText": "I am hoping to completely unplug this weekend and catch up on some reading. If the weather holds up, I might head out to the trails for a long hike on Saturday morning, and then just keep things low-key for the rest of the time.",
+    "title_cn": "谈论你的周末计划",
+    "category_cn": "日常闲聊问题",
+    "scenario_cn": "周五下午，联合办公空间或办公室的同事问你周末有什么打算。",
+    "textbookCritique_cn": "虽然语法正确，但听起来很生硬，缺乏母语者用来表达对闲暇时光兴奋之情的口语习语。",
+    "natural_cn": "我希望这个周末彻底断网休息，读点书。如果天气好的话，我周六早上可能会去小径徒步，其余时间就保持低调放松。",
+    "chunks_cn": [
+      {
+        "en": "completely unplug",
+        "en_cn": "彻底断网/远离电子设备休息",
+        "cn": "彻底断网/远离电子设备休息"
+      },
+      {
+        "en": "catch up on some reading",
+        "en_cn": "补读一些书",
+        "cn": "补读一些书"
+      },
+      {
+        "en": "if the weather holds up",
+        "en_cn": "如果天气保持晴好",
+        "cn": "如果天气保持晴好"
+      },
+      {
+        "en": "head out to the trails",
+        "en_cn": "出发去徒步小径",
+        "cn": "出发去徒步小径"
+      },
+      {
+        "en": "keep things low-key",
+        "en_cn": "保持低调放松，不搞大动静",
+        "cn": "保持低调放松，不搞大动静"
+      }
+    ],
+    "connectedSpeech_cn": "'catch up on' 连读为 /kætʃ ʌp ɒn/。'hold up' 中 'd' 与 'u' 连读 /hoʊld ʌp/。"
+  },
+  {
+    "id": "p116",
+    "category": "Workplace Communication Scenarios",
+    "title": "Pushing Back on an Unrealistic Request",
+    "level": "Upper-Intermediate",
+    "scenario": "A manager asks you to take on an extra report by the end of the day when your plate is already full, and you need to negotiate scope professionally.",
+    "textbook": "I am too busy today. I cannot do this report right now.",
+    "textbookCritique": "This is too blunt and confrontational for professional communication, which can damage your working relationship with management.",
+    "natural": "I would love to help get this report sorted out, but looking at my current deliverables for today, taking this on right now would jeopardize our primary deadline. If we can push the delivery to Tuesday, I can give it the full attention it deserves.",
+    "chunks": [
+      "get this report sorted out",
+      "looking at my current deliverables",
+      "take this on right now",
+      "jeopardize our primary deadline",
+      "give it the full attention it deserves"
+    ],
+    "connectedSpeech": "'sorted out' links 'd' to 'o' /sɔːrtɪd aʊt/. 'give it' links 'v' to 'i' /ɡɪv ɪt/.",
+    "listenText": "I would love to help get this report sorted out, but looking at my current deliverables for today, taking this on right now would jeopardize our primary deadline. If we can push the delivery to Tuesday, I can give it the full attention it deserves.",
+    "title_cn": "拒绝不切实际的要求",
+    "category_cn": "职场沟通场景",
+    "scenario_cn": "当你的工作日程已经排满时，经理要求你在今天结束前额外完成一份报告，你需要专业地协商工作范围。",
+    "textbookCritique_cn": "这对于职场沟通来说过于生硬和具有对抗性，可能会损害你与管理层的合作关系。",
+    "natural_cn": "我很想帮忙把这份报告弄好，但看看我今天手头的交付物，现在接下这个任务会危及我们的主要截止日期。如果我们能把交付时间推迟到周二，我就能给予它应有的全神贯注。",
+    "chunks_cn": [
+      {
+        "en": "get this report sorted out",
+        "en_cn": "把这份报告理清/做好",
+        "cn": "把这份报告理清/做好"
+      },
+      {
+        "en": "looking at my current deliverables",
+        "en_cn": "看看我目前的交付成果/工作量",
+        "cn": "看看我目前的交付成果/工作量"
+      },
+      {
+        "en": "take this on right now",
+        "en_cn": "现在承接这项任务",
+        "cn": "现在承接这项任务"
+      },
+      {
+        "en": "jeopardize our primary deadline",
+        "en_cn": "危及我们的核心截止日期",
+        "cn": "危及我们的核心截止日期"
+      },
+      {
+        "en": "give it the full attention it deserves",
+        "en_cn": "给予其应有的充分关注",
+        "cn": "给予其应有的充分关注"
+      }
+    ],
+    "connectedSpeech_cn": "'sorted out' 中 'd' 与 'o' 连读 /sɔːrtɪd aʊt/。'give it' 中 'v' 与 'i' 连读 /ɡɪv ɪt/。"
+  }
+]
+```
