@@ -5928,3 +5928,142 @@ SpeakReady bridges this gap with:
   }
 ]
 ```
+
+
+## 2026-12-06 (auto)
+```json
+[
+  {
+    "id": "p117",
+    "category": "Everyday Small Talk Questions",
+    "title": "Sharing Weekend Plans Accurately",
+    "level": "Intermediate",
+    "scenario": "A colleague asks you what you are doing this weekend during a casual water cooler chat.",
+    "textbook": "I will go to a restaurant and sleep at home.",
+    "textbookCritique": "This sounds overly rigid due to 'will' and lacks the casual, natural flow of daily conversation.",
+    "natural": "I am hoping to check out that new Italian place downtown on Saturday, and honestly, Sunday is going to be entirely dedicated to catching up on sleep.",
+    "chunks": [
+      "check out that new Italian place",
+      "entirely dedicated to",
+      "catching up on sleep"
+    ],
+    "connectedSpeech": "'check out' links 'k' to 'a' /tʃɛk aʊt/. 'catching up' links 'g' to 'u' /kætʃɪŋ ʌp/.",
+    "listenText": "I am hoping to check out that new Italian place downtown on Saturday, and honestly, Sunday is going to be entirely dedicated to catching up on sleep.",
+    "title_cn": "准确分享周末计划",
+    "category_cn": "日常闲聊问题",
+    "scenario_cn": "在茶水间闲聊时，同事问你这周末有什么安排。",
+    "textbookCritique_cn": "使用 'will' 显得过于死板，缺乏日常对话中自然、随意的语流。",
+    "natural_cn": "我周六打算去市中心那家新开的意大利餐厅看看，说实话，周日我打算一整天都用来补觉。",
+    "chunks_cn": [
+      {
+        "en": "check out that new Italian place",
+        "en_cn": "去看看那家新的意大利餐厅",
+        "cn": "去看看那家新的意大利餐厅"
+      },
+      {
+        "en": "entirely dedicated to",
+        "en_cn": "完全奉献于/专门用于",
+        "cn": "完全奉献于/专门用于"
+      },
+      {
+        "en": "catching up on sleep",
+        "en_cn": "补觉",
+        "cn": "补觉"
+      }
+    ],
+    "connectedSpeech_cn": "'check out' 中 'k' 与 'a' 连读 /tʃɛk aʊt/。'catching up' 中 'g' 与 'u' 连读 /kætʃɪŋ ʌp/。"
+  },
+  {
+    "id": "p118",
+    "category": "Remote Job Interview Prompts",
+    "title": "Answering 'Tell Me About Yourself'",
+    "level": "Upper-Intermediate",
+    "scenario": "A hiring manager opens a remote video interview by asking you to give a brief professional introduction.",
+    "textbook": "My name is Tom. I am a software engineer for five years. I like coding.",
+    "textbookCritique": "This uses basic grammar structures and lacks a compelling narrative arc that highlights your career value.",
+    "natural": "For the past five years, I have been specializing in scalable backend architecture, and recently I have been leading a team focused on migrating our core services to the cloud.",
+    "chunks": [
+      "for the past five years",
+      "specializing in",
+      "scalable backend architecture",
+      "migrating our core services"
+    ],
+    "connectedSpeech": "'specialize in' links 'z' to 'i' /spɛʃəlaɪz ɪn/. 'focused on' links 'd' to 'o' /foʊkəst ɒn/.",
+    "listenText": "For the past five years, I have been specializing in scalable backend architecture, and recently I have been leading a team focused on migrating our core services to the cloud.",
+    "title_cn": "回答“请做一下自我介绍”",
+    "category_cn": "远程工作面试提示",
+    "scenario_cn": "在远程视频面试开始时，招聘经理让你做一个简短的职业介绍。",
+    "textbookCritique_cn": "这里使用的语法结构过于基础，且缺乏能够凸显你职业价值的引人入胜的叙事主线。",
+    "natural_cn": "在过去五年里，我一直专注于可扩展的后端架构，最近我一直在领导一个团队，专注于将我们的核心服务迁移到云端。",
+    "chunks_cn": [
+      {
+        "en": "for the past five years",
+        "en_cn": "在过去的五年里",
+        "cn": "在过去的五年里"
+      },
+      {
+        "en": "specializing in",
+        "en_cn": "专攻/专注于",
+        "cn": "专攻/专注于"
+      },
+      {
+        "en": "scalable backend architecture",
+        "en_cn": "可扩展的后端架构",
+        "cn": "可扩展的后端架构"
+      },
+      {
+        "en": "migrating our core services",
+        "en_cn": "迁移我们的核心服务",
+        "cn": "迁移我们的核心服务"
+      }
+    ],
+    "connectedSpeech_cn": "'specialize in' 中 'z' 与 'i' 连读 /spɛʃəlaɪz ɪn/。'focused on' 中 'd' 与 'o' 连读 /foʊkəst ɒn/。"
+  },
+  {
+    "id": "p119",
+    "category": "IELTS Speaking Topics",
+    "title": "Describing a Habit You Want to Change (Part 2)",
+    "level": "Advanced",
+    "scenario": "The IELTS examiner asks you to describe a habit you would like to improve or break.",
+    "textbook": "I want to stop checking my phone too much because it is bad.",
+    "textbookCritique": "Too simplistic for a Band 7+ response; it relies on elementary vocabulary and lacks descriptive flair.",
+    "natural": "I have developed a bit of a compulsion to constantly scroll through news feeds, which really chips away at my daily productivity and mental clarity.",
+    "chunks": [
+      "developed a bit of a compulsion",
+      "scroll through news feeds",
+      "chips away at",
+      "mental clarity"
+    ],
+    "connectedSpeech": "'chips away' links 's' to 'a' /tʃɪps əweɪ/. 'out of' links 't' to 'o' /aʊt ɒv/.",
+    "listenText": "I have developed a bit of a compulsion to constantly scroll through news feeds, which really chips away at my daily productivity and mental clarity.",
+    "title_cn": "描述一个你想改变的习惯（第二部分）",
+    "category_cn": "雅思口语话题",
+    "scenario_cn": "雅思考官要求你描述一个你想改掉或改善的习惯。",
+    "textbookCritique_cn": "对于7分以上的回答来说过于简单，词汇过于初级且缺乏描述性的亮点。",
+    "natural_cn": "我不知不觉养了一种不断刷新闻的强迫症，这真的很蚕食我日常的工作效率和思维清晰度。",
+    "chunks_cn": [
+      {
+        "en": "developed a bit of a compulsion",
+        "en_cn": "养成了点强迫症/忍不住想做某事",
+        "cn": "养成了点强迫症/忍不住想做某事"
+      },
+      {
+        "en": "scroll through news feeds",
+        "en_cn": "浏览新闻动态",
+        "cn": "浏览新闻动态"
+      },
+      {
+        "en": "chips away at",
+        "en_cn": "一点点侵蚀/削弱",
+        "cn": "一点点侵蚀/削弱"
+      },
+      {
+        "en": "mental clarity",
+        "en_cn": "思维清晰度",
+        "cn": "思维清晰度"
+      }
+    ],
+    "connectedSpeech_cn": "'chips away' 中 's' 与 'a' 连读 /tʃɪps əweɪ/。"
+  }
+]
+```
