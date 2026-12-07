@@ -6067,3 +6067,136 @@ SpeakReady bridges this gap with:
   }
 ]
 ```
+
+
+## 2026-12-07 (auto)
+```json
+[
+  {
+    "id": "p120",
+    "category": "Remote Job Interview Prompts",
+    "title": "Explaining a Employment Gap (The Muse Style)",
+    "level": "Intermediate",
+    "scenario": "During a remote job interview, the hiring manager asks about a six-month gap on your resume.",
+    "textbook": "I was not working for six months because I was resting and traveling.",
+    "textbookCritique": "Too blunt and lacks professional framing; sounds unmotivated to recruiters.",
+    "natural": "I deliberately hit pause on my career for a few months to care for a family member while also upskilling in agile project management.",
+    "chunks": [
+      "hit pause on my career",
+      "care for a family member",
+      "upskilling in"
+    ],
+    "connectedSpeech": "'hit pause' links 't' to 'p' /hɪt pɔːz/. 'care for' links 'r' to 'f' /keər fɔːr/.",
+    "listenText": "I deliberately hit pause on my career for a few months to care for a family member while also upskilling in agile project management.",
+    "title_cn": "解释职业空白期（求职网站风格）",
+    "category_cn": "远程面试提示",
+    "scenario_cn": "在远程视频面试中，招聘经理问及你简历上的六个月空白期。",
+    "textbookCritique_cn": "过于生硬且缺乏职业化话术包装，容易让招聘方觉得缺乏动力。",
+    "natural_cn": "我刻意让自己的职业生涯暂停了几个月，用来照顾家庭成员，同时也提升了敏捷项目管理的技能。",
+    "chunks_cn": [
+      {
+        "en": "hit pause on my career",
+        "en_cn": "暂停职业生涯",
+        "cn": "暂停职业生涯"
+      },
+      {
+        "en": "care for a family member",
+        "en_cn": "照顾家庭成员",
+        "cn": "照顾家庭成员"
+      },
+      {
+        "en": "upskilling in",
+        "en_cn": "提升...技能",
+        "cn": "提升...技能"
+      }
+    ],
+    "connectedSpeech_cn": "'hit pause' 中 't' 与 'p' 连读 /hɪt pɔːz/。"
+  },
+  {
+    "id": "p121",
+    "category": "Workplace Communication Scenarios",
+    "title": "Pushing Back on an Unrealistic Deadline",
+    "level": "Advanced",
+    "scenario": "Your product manager gives you an impossible deadline for a new feature launch.",
+    "textbook": "I cannot finish this task by Friday because it is too fast.",
+    "textbookCritique": "Too confrontational and lacks the collaborative tone required in corporate communication.",
+    "natural": "If we want to maintain our standard of quality, we might need to recalibrate our timeline or trim the scope for Friday's release.",
+    "chunks": [
+      "maintain our standard of quality",
+      "recalibrate our timeline",
+      "trim the scope"
+    ],
+    "connectedSpeech": "'trim the' links 'm' to 'th' /trɪm ðə/. 'might need' drops the 't' in 'might' /maɪ niːd/.",
+    "listenText": "If we want to maintain our standard of quality, we might need to recalibrate our timeline or trim the scope for Friday's release.",
+    "title_cn": "拒绝不切实际的截止日期",
+    "category_cn": "职场沟通场景",
+    "scenario_cn": "你的产品经理为一个新功能发布给出了一个不可能完成的截止时间。",
+    "textbookCritique_cn": "对抗性太强，缺乏企业沟通中应有的协作语调。",
+    "natural_cn": "如果我们想保持质量标准，可能需要重新调整时间表，或者精简周五发布的功能范围。",
+    "chunks_cn": [
+      {
+        "en": "maintain our standard of quality",
+        "en_cn": "保持质量标准",
+        "cn": "保持质量标准"
+      },
+      {
+        "en": "recalibrate our timeline",
+        "en_cn": "重新调整时间表",
+        "cn": "重新调整时间表"
+      },
+      {
+        "en": "trim the scope",
+        "en_cn": "精简范围",
+        "cn": "精简范围"
+      }
+    ],
+    "connectedSpeech_cn": "'might need' 中 'might' 的 't' 往往弱化不发音 /maɪ niːd/。"
+  },
+  {
+    "id": "p122",
+    "category": "Everyday Small Talk Questions",
+    "title": "Talking About Weekend Plans",
+    "level": "Upper-Intermediate",
+    "scenario": "A colleague asks you what you are going to do over the weekend.",
+    "textbook": "I will stay at home and sleep because I am very tired.",
+    "textbookCritique": "A bit repetitive and boring; misses the chance to sound conversational and engaging.",
+    "natural": "I'm planning to just keep things low-key and catch up on some much-needed rest after a hectic week.",
+    "chunks": [
+      "keep things low-key",
+      "catch up on",
+      "much-needed rest",
+      "hectic week"
+    ],
+    "connectedSpeech": "'catch up on' links 'tch' and 'up' with 'on' /kætʃ ʌp ɒn/.",
+    "listenText": "I'm planning to just keep things low-key and catch up on some much-needed rest after a hectic week.",
+    "title_cn": "谈论周末计划",
+    "category_cn": "日常闲聊问题",
+    "scenario_cn": "同事问你周末打算做些什么。",
+    "textbookCritique_cn": "有些重复且无趣，错失了听起来更地道、更有吸引力的机会。",
+    "natural_cn": "我打算保持低调，在经历忙碌的一周后补一补久违的休息。",
+    "chunks_cn": [
+      {
+        "en": "keep things low-key",
+        "en_cn": "保持低调/放松休息",
+        "cn": "保持低调/放松休息"
+      },
+      {
+        "en": "catch up on",
+        "en_cn": "赶上/补上（睡眠、工作等）",
+        "cn": "赶上/补上（睡眠、工作等）"
+      },
+      {
+        "en": "much-needed rest",
+        "en_cn": "久违的/非常需要的休息",
+        "cn": "久违的/非常需要的休息"
+      },
+      {
+        "en": "hectic week",
+        "en_cn": "忙碌的一周",
+        "cn": "忙碌的一周"
+      }
+    ],
+    "connectedSpeech_cn": "'catch up on' 连读为 /kætʃ ʌp ɒn/。"
+  }
+]
+```
