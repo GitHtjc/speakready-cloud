@@ -7825,5 +7825,143 @@
       }
     ],
     "connectedSpeech_cn": "'catch up on' 连读为 /kætʃ ʌp ɒn/。"
+  },
+  {
+    "id": "p123",
+    "category": "Everyday Small Talk Questions",
+    "title": "Discussing Hobbies and Free Time",
+    "level": "Intermediate",
+    "scenario": "A new acquaintance asks you what you usually do when you're not working.",
+    "textbook": "I like reading books and watching movies in my free time.",
+    "textbookCritique": "Too basic and mechanical; lacks personality and conversational flow.",
+    "natural": "I'm a big fan of diving into sci-fi novels and unwinding with indie films whenever I get some downtime.",
+    "chunks": [
+      "a big fan of",
+      "diving into",
+      "unwinding with",
+      "downtime"
+    ],
+    "connectedSpeech": "'diving into' blends 'g' and 'i' smoothly as /daɪvɪŋ ˈɪntuː/.",
+    "listenText": "I'm a big fan of diving into sci-fi novels and unwinding with indie films whenever I get some downtime.",
+    "title_cn": "讨论爱好与闲暇时间",
+    "category_cn": "日常闲聊问题",
+    "scenario_cn": "新认识的朋友问你平时不工作时喜欢做些什么。",
+    "textbookCritique_cn": "过于基础和机械，缺乏个性和对话的流畅感。",
+    "natural_cn": "我特别喜欢钻研科幻小说，只要一有空闲时间，就通过独立电影来放松身心。",
+    "chunks_cn": [
+      {
+        "en": "a big fan of",
+        "en_cn": "……的超级粉丝/非常喜欢",
+        "cn": "……的超级粉丝/非常喜欢"
+      },
+      {
+        "en": "diving into",
+        "en_cn": "投入于/深入研究",
+        "cn": "投入于/深入研究"
+      },
+      {
+        "en": "unwinding with",
+        "en_cn": "通过……放松身心",
+        "cn": "通过……放松身心"
+      },
+      {
+        "en": "downtime",
+        "en_cn": "闲暇时间/休息时间",
+        "cn": "闲暇时间/休息时间"
+      }
+    ],
+    "connectedSpeech_cn": "'diving into' 中的连读发音为 /daɪvɪŋ ˈɪntuː/。"
+  },
+  {
+    "id": "p124",
+    "category": "Remote Job Interview Prompts",
+    "title": "Answering 'Tell Me About a Challenge'",
+    "level": "Advanced",
+    "scenario": "An interviewer asks you to describe a difficult situation at work and how you handled it.",
+    "textbook": "I had a big problem with a project last year, but I fixed it successfully.",
+    "textbookCritique": "Vague and unconvincing; lacks the professional narrative structure expected in interviews.",
+    "natural": "We hit a major roadblock with a tight deadline last quarter, but I stepped up to reorganize our workflow and we managed to pull it off.",
+    "chunks": [
+      "hit a major roadblock",
+      "tight deadline",
+      "stepped up",
+      "pull it off"
+    ],
+    "connectedSpeech": "'pull it off' links words together fluidly as /pʊl ɪt ɒf/.",
+    "listenText": "We hit a major roadblock with a tight deadline last quarter, but I stepped up to reorganize our workflow and we managed to pull it off.",
+    "title_cn": "回答“讲讲你遇到的挑战”",
+    "category_cn": "远程工作面试提示",
+    "scenario_cn": "面试官让你描述工作中遇到的一个困难情况以及你是如何处理的。",
+    "textbookCritique_cn": "含糊且缺乏说服力，缺乏面试中期待的专业叙事结构。",
+    "natural_cn": "上个季度我们在紧迫的截止日期前遇到了重大阻碍，但我挺身而出重新调整了工作流程，最终我们成功完成了任务。",
+    "chunks_cn": [
+      {
+        "en": "hit a major roadblock",
+        "en_cn": "遇到重大阻碍",
+        "cn": "遇到重大阻碍"
+      },
+      {
+        "en": "tight deadline",
+        "en_cn": "紧张的截止日期",
+        "cn": "紧张的截止日期"
+      },
+      {
+        "en": "stepped up",
+        "en_cn": "挺身而出/承担责任",
+        "cn": "挺身而出/承担责任"
+      },
+      {
+        "en": "pull it off",
+        "en_cn": "成功完成/搞定",
+        "cn": "成功完成/搞定"
+      }
+    ],
+    "connectedSpeech_cn": "'pull it off' 连读发音为 /pʊl ɪt ɒf/。"
+  },
+  {
+    "id": "p125",
+    "category": "Workplace Communication Scenarios",
+    "title": "Requesting an Extension on a Task",
+    "level": "Upper-Intermediate",
+    "scenario": "You need to ask your manager for more time to finish a report without sounding irresponsible.",
+    "textbook": "I cannot finish this report on time. Please give me more days.",
+    "textbookCritique": "Too blunt and demanding; fails to demonstrate professional communication etiquette.",
+    "natural": "Given the extra data we need to process, would it be possible to push the deadline to Thursday so I can ensure top quality?",
+    "chunks": [
+      "Given the extra data",
+      "would it be possible to",
+      "push the deadline",
+      "ensure top quality"
+    ],
+    "connectedSpeech": "'push the deadline' reduces the 'sh' and 'th' sounds for smooth pacing.",
+    "listenText": "Given the extra data we need to process, would it be possible to push the deadline to Thursday so I can ensure top quality?",
+    "title_cn": "请求延长任务期限",
+    "category_cn": "职场沟通场景",
+    "scenario_cn": "你需要向经理申请更多时间来完成报告，同时避免显得不负责任。",
+    "textbookCritique_cn": "过于生硬和命令式，未能展现出专业的沟通礼仪。",
+    "natural_cn": "鉴于我们需要处理额外的数据，是否有可能把截止日期推迟到周四，以便我能保证最高的质量？",
+    "chunks_cn": [
+      {
+        "en": "Given the extra data",
+        "en_cn": "鉴于额外的数据",
+        "cn": "鉴于额外的数据"
+      },
+      {
+        "en": "would it be possible to",
+        "en_cn": "是否有可能……",
+        "cn": "是否有可能……"
+      },
+      {
+        "en": "push the deadline",
+        "en_cn": "推迟截止日期",
+        "cn": "推迟截止日期"
+      },
+      {
+        "en": "ensure top quality",
+        "en_cn": "确保一流质量",
+        "cn": "确保一流质量"
+      }
+    ],
+    "connectedSpeech_cn": "'push the deadline' 中的连读使节奏更加平稳自然。"
   }
 ]
