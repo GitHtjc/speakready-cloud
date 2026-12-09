@@ -7963,5 +7963,131 @@
       }
     ],
     "connectedSpeech_cn": "'push the deadline' 中的连读使节奏更加平稳自然。"
+  },
+  {
+    "id": "p126",
+    "category": "Everyday Small Talk Questions",
+    "title": "Bouncing Back from a Busy Week",
+    "level": "Intermediate",
+    "scenario": "A colleague asks how your weekend was after an extremely exhausting week.",
+    "textbook": "My week was very busy, so I just slept all weekend.",
+    "textbookCritique": "Grammatically correct, but sounds monotonous and lacks conversational warmth.",
+    "natural": "After such a hectic week, I decided to take it easy and literally just recharge my batteries.",
+    "chunks": [
+      "such a hectic week",
+      "take it easy",
+      "recharge my batteries"
+    ],
+    "connectedSpeech": "In 'recharge my batteries', the 'h' in 'my' is often dropped in casual speech for fluidity.",
+    "listenText": "After such a hectic week, I decided to take it easy and literally just recharge my batteries.",
+    "title_cn": "从忙碌的一周中恢复过来",
+    "category_cn": "日常闲聊问题",
+    "scenario_cn": "经历了一个极其劳累的一周后，同事问你周末过得怎么样。",
+    "textbookCritique_cn": "语法正确，但听起来很单调，缺乏对话的温度。",
+    "natural_cn": "经历了一个这么忙碌的星期后，我决定放轻松，彻底充电休息一下。",
+    "chunks_cn": [
+      {
+        "en": "such a hectic week",
+        "en_cn": "如此忙碌的一周",
+        "cn": "如此忙碌的一周"
+      },
+      {
+        "en": "take it easy",
+        "en_cn": "放轻松，别太累",
+        "cn": "放轻松，别太累"
+      },
+      {
+        "en": "recharge my batteries",
+        "en_cn": "充电，恢复精力",
+        "cn": "充电，恢复精力"
+      }
+    ],
+    "connectedSpeech_cn": "在 'recharge my batteries' 中，日常口语常省略 'my' 中的 'h' 音，使连读更流畅。"
+  },
+  {
+    "id": "p127",
+    "category": "Remote Job Interview Prompts",
+    "title": "Handling Ambiguity in Projects",
+    "level": "Advanced",
+    "scenario": "An interviewer asks how you handle situations where project requirements are unclear.",
+    "textbook": "I wait until the boss tells me what to do.",
+    "textbookCritique": "Shows a lack of proactiveness and critical problem-solving skills, which employers dislike.",
+    "natural": "I thrive in ambiguous environments by proactively aligning stakeholders and breaking down vague goals into actionable milestones.",
+    "chunks": [
+      "thrive in ambiguous environments",
+      "proactively aligning stakeholders",
+      "actionable milestones"
+    ],
+    "connectedSpeech": "In 'breaking down vague goals', linking the final consonant of 'breaking' into 'down' creates a smooth transition.",
+    "listenText": "I thrive in ambiguous environments by proactively aligning stakeholders and breaking down vague goals into actionable milestones.",
+    "title_cn": "处理项目中的不确定性",
+    "category_cn": "远程面试提示",
+    "scenario_cn": "面试官询问你在项目要求不明确时如何处理。",
+    "textbookCritique_cn": "表现出缺乏积极性和关键的问题解决能力，这是雇主所忌讳的。",
+    "natural_cn": "我在充满不确定性的环境中游刃有余，能够通过主动与各方利益相关者达成共识，并将模糊的目标分解为可执行的里程碑。",
+    "chunks_cn": [
+      {
+        "en": "thrive in ambiguous environments",
+        "en_cn": "在充满不确定性的环境中蓬勃发展",
+        "cn": "在充满不确定性的环境中蓬勃发展"
+      },
+      {
+        "en": "proactively aligning stakeholders",
+        "en_cn": "主动与利益相关者协调对齐",
+        "cn": "主动与利益相关者协调对齐"
+      },
+      {
+        "en": "actionable milestones",
+        "en_cn": "可执行的里程碑",
+        "cn": "可执行的里程碑"
+      }
+    ],
+    "connectedSpeech_cn": "在 'breaking down' 中，前一个词的辅音与后面的元音相连，使过渡非常平滑。"
+  },
+  {
+    "id": "p128",
+    "category": "IELTS Speaking Topics",
+    "title": "Describing a Memorable Journey",
+    "level": "Upper-Intermediate",
+    "scenario": "Answering Part 2: Describe a long journey you went on that you will never forget.",
+    "textbook": "I went to a mountain by train last year and it was very nice.",
+    "textbookCritique": "Too simple; uses basic vocabulary ('very nice') which limits your IELTS score band.",
+    "natural": "Embarking on that cross-country train journey was truly an eye-opening experience that completely shifted my perspective on slow travel.",
+    "chunks": [
+      "Embarking on",
+      "cross-country train journey",
+      "eye-opening experience",
+      "shifted my perspective"
+    ],
+    "connectedSpeech": "Notice how 'eye-opening' links the vowel sound at the end of 'eye' to the 'o' in 'opening' with a slight glide.",
+    "listenText": "Embarking on that cross-country train journey was truly an eye-opening experience that completely shifted my perspective on slow travel.",
+    "title_cn": "描述一次难忘的旅程",
+    "category_cn": "雅思口语话题",
+    "scenario_cn": "回答第二部分：描述一次你经历过的、永生难忘的长途旅行。",
+    "textbookCritique_cn": "过于简单，使用了基础词汇（'very nice'），会限制你的雅思评分档次。",
+    "natural_cn": "开启那次跨国列车之旅真是一次开阔眼界的经历，它彻底改变了我对慢旅游的看法。",
+    "chunks_cn": [
+      {
+        "en": "Embarking on",
+        "en_cn": "着手，开始",
+        "cn": "着手，开始"
+      },
+      {
+        "en": "cross-country train journey",
+        "en_cn": "越野火车旅行",
+        "cn": "越野火车旅行"
+      },
+      {
+        "en": "eye-opening experience",
+        "en_cn": "开阔眼界的经历",
+        "cn": "开阔眼界的经历"
+      },
+      {
+        "en": "shifted my perspective",
+        "en_cn": "转变了我的视角",
+        "cn": "转变了我的视角"
+      }
+    ],
+    "connectedSpeech_cn": "注意 'eye-opening' 中 'eye' 结尾的元音与 'opening' 的 'o' 是如何通过轻微滑音连接起来的。"
   }
 ]
