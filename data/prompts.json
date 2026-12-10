@@ -8089,5 +8089,143 @@
       }
     ],
     "connectedSpeech_cn": "注意 'eye-opening' 中 'eye' 结尾的元音与 'opening' 的 'o' 是如何通过轻微滑音连接起来的。"
+  },
+  {
+    "id": "p129",
+    "category": "Remote Job Interview Prompts",
+    "title": "Handling Tight Deadlines",
+    "level": "Upper-Intermediate",
+    "scenario": "Answering: 'Tell me about a time when you had to meet a tight deadline under pressure.'",
+    "textbook": "I worked very fast last week to finish the project on time.",
+    "textbookCritique": "Too plain and generic. It fails to highlight your strategic prioritization and problem-solving skills under pressure.",
+    "natural": "When we faced that compressed timeline, I immediately prioritized core deliverables and streamlined our workflow to ensure everything went live without a hitch.",
+    "chunks": [
+      "compressed timeline",
+      "prioritized core deliverables",
+      "streamlined our workflow",
+      "without a hitch"
+    ],
+    "connectedSpeech": "Notice how the 't' in 'compressed' blends smoothly into the 't' in 'timeline', and 'without a hitch' links together as 'with-out-a-hitch'.",
+    "listenText": "When we faced that compressed timeline, I immediately prioritized core deliverables and streamlined our workflow to ensure everything went live without a hitch.",
+    "title_cn": "应对紧迫的截止日期",
+    "category_cn": "远程工作面试提示",
+    "scenario_cn": "回答：‘请讲讲你如何在压力下赶在紧迫的截止日期前完成任务。’",
+    "textbookCritique_cn": "过于平淡和普通，未能突出你在压力下的战略优先级排序和解决问题能力。",
+    "natural_cn": "当面对那个压缩的时间表时，我立即优先处理核心交付物并简化了工作流程，以确保一切顺利上线。",
+    "chunks_cn": [
+      {
+        "en": "compressed timeline",
+        "en_cn": "压缩的时间表",
+        "cn": "压缩的时间表"
+      },
+      {
+        "en": "prioritized core deliverables",
+        "en_cn": "优先处理核心交付物",
+        "cn": "优先处理核心交付物"
+      },
+      {
+        "en": "streamlined our workflow",
+        "en_cn": "简化工作流程",
+        "cn": "简化工作流程"
+      },
+      {
+        "en": "without a hitch",
+        "en_cn": "顺利地，不出差错地",
+        "cn": "顺利地，不出差错地"
+      }
+    ],
+    "connectedSpeech_cn": "注意 'compressed' 中的 't' 如何平滑融入 'timeline' 的 't'，以及 'without a hitch' 连读成 'with-out-a-hitch'。"
+  },
+  {
+    "id": "p130",
+    "category": "Everyday Small Talk Questions",
+    "title": "Talking About Weekend Plans",
+    "level": "Intermediate",
+    "scenario": "Answering a colleague asking: 'Got any fun plans for the weekend?'",
+    "textbook": "I will stay at home and watch TV on Saturday.",
+    "textbookCritique": "Too basic and rigid; native speakers use more casual phrasing to express relaxing plans.",
+    "natural": "I'm planning to just lay low and binge-watch a new series since I've had a pretty hectic week.",
+    "chunks": [
+      "lay low",
+      "binge-watch",
+      "new series",
+      "pretty hectic week"
+    ],
+    "connectedSpeech": "Notice how the 'g' in 'binge-watch' is often dropped in fast speech, making it sound like 'bing-watch'.",
+    "listenText": "I'm planning to just lay low and binge-watch a new series since I've had a pretty hectic week.",
+    "title_cn": "谈论周末计划",
+    "category_cn": "日常闲聊问题",
+    "scenario_cn": "回答同事的提问：‘周末有什么好玩的安排吗？’",
+    "textbookCritique_cn": "过于基础且死板；母语者通常使用更随意的表达来形容放松的计划。",
+    "natural_cn": "我打算低调呆着，狂追一部新剧，因为这周过得挺忙碌的。",
+    "chunks_cn": [
+      {
+        "en": "lay low",
+        "en_cn": "低调放松，待在家里休息",
+        "cn": "低调放松，待在家里休息"
+      },
+      {
+        "en": "binge-watch",
+        "en_cn": "刷剧，狂看",
+        "cn": "刷剧，狂看"
+      },
+      {
+        "en": "new series",
+        "en_cn": "新剧集",
+        "cn": "新剧集"
+      },
+      {
+        "en": "pretty hectic week",
+        "en_cn": "相当忙碌的一周",
+        "cn": "相当忙碌的一周"
+      }
+    ],
+    "connectedSpeech_cn": "注意 'binge-watch' 中的 'g' 在快速说话时经常会被省读，听起来像 'bing-watch'。"
+  },
+  {
+    "id": "p131",
+    "category": "Workplace Communication Scenarios",
+    "title": "Proposing a New Idea in a Meeting",
+    "level": "Upper-Intermediate",
+    "scenario": "Sharing a suggestion during a team brainstorming session.",
+    "textbook": "I think we should change our method because it is better.",
+    "textbookCritique": "Lacks professional polish and persuasive power. 'Because it is better' is too subjective.",
+    "natural": "If I could jump in here, I'd love to propose an alternative approach that could significantly boost our team's efficiency.",
+    "chunks": [
+      "jump in here",
+      "propose an alternative approach",
+      "significantly boost",
+      "team's efficiency"
+    ],
+    "connectedSpeech": "Notice the linking in 'propose an alternative', where the 'e' at the end of 'propose' connects directly to 'an'.",
+    "listenText": "If I could jump in here, I'd love to propose an alternative approach that could significantly boost our team's efficiency.",
+    "title_cn": "在会议中提出新想法",
+    "category_cn": "职场沟通场景",
+    "scenario_cn": "在团队头脑风暴会议中提出建议。",
+    "textbookCritique_cn": "缺乏职业专业度与说服力。'因为这样更好'显得过于主观。",
+    "natural_cn": "如果我可以插话的话，我想提出一种替代方案，这可以显著提升我们团队的效率。",
+    "chunks_cn": [
+      {
+        "en": "jump in here",
+        "en_cn": "插话，加入讨论",
+        "cn": "插话，加入讨论"
+      },
+      {
+        "en": "propose an alternative approach",
+        "en_cn": "提出替代方案",
+        "cn": "提出替代方案"
+      },
+      {
+        "en": "significantly boost",
+        "en_cn": "显著提升",
+        "cn": "显著提升"
+      },
+      {
+        "en": "team's efficiency",
+        "en_cn": "团队效率",
+        "cn": "团队效率"
+      }
+    ],
+    "connectedSpeech_cn": "注意 'propose an alternative' 中的连读，'propose' 结尾的 'e' 直接与 'an' 相连。"
   }
 ]
