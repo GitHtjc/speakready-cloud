@@ -6623,3 +6623,148 @@ SpeakReady bridges this gap with:
   }
 ]
 ```
+
+
+## 2026-12-13 (auto)
+```json
+[
+  {
+    "id": "p132",
+    "category": "Workplace Communication Scenarios",
+    "title": "Pushing Back on an Unrealistic Deadline",
+    "level": "Upper-Intermediate",
+    "scenario": "Politely telling your manager that a project timeline is too tight.",
+    "textbook": "I cannot finish this by Friday because it is too much work.",
+    "textbookCritique": "Too blunt and confrontational. It sounds like complaining rather than professional negotiation.",
+    "natural": "Given our current bandwidth, aiming for Friday might stretch us too thin. Can we look at pushing the milestone to early next week?",
+    "chunks": [
+      "current bandwidth",
+      "stretch us too thin",
+      "pushing the milestone",
+      "early next week"
+    ],
+    "connectedSpeech": "Notice the reduction of 'to' in 'look at pushing the milestone to early', and the linking between 'stretch' and 'us'.",
+    "listenText": "Given our current bandwidth, aiming for Friday might stretch us too thin. Can we look at pushing the milestone to early next week?",
+    "title_cn": "拒绝不切实际的截止日期",
+    "category_cn": "职场沟通场景",
+    "scenario_cn": "礼貌地向经理说明项目时间表过于紧凑。",
+    "textbookCritique_cn": "过于生硬和具有对抗性。听起来像是在抱怨，而不是进行专业的谈判。",
+    "natural_cn": "考虑到我们目前的资源和工作量，定在周五可能会让我们分身乏术。我们能不能把这个里程碑推迟到下周初？",
+    "chunks_cn": [
+      {
+        "en": "current bandwidth",
+        "en_cn": "当前的工作负载/承载能力",
+        "cn": "当前的工作负载/承载能力"
+      },
+      {
+        "en": "stretch us too thin",
+        "en_cn": "让我们应接不暇/人手分配过度",
+        "cn": "让我们应接不暇/人手分配过度"
+      },
+      {
+        "en": "pushing the milestone",
+        "en_cn": "推迟里程碑/节点",
+        "cn": "推迟里程碑/节点"
+      },
+      {
+        "en": "early next week",
+        "en_cn": "下周初",
+        "cn": "下周初"
+      }
+    ],
+    "connectedSpeech_cn": "注意 'look at pushing' 中 'at' 的弱读，以及 'stretch' 和 'us' 之间的连读。"
+  },
+  {
+    "id": "p133",
+    "category": "Remote Job Interview Prompts",
+    "title": "Answering 'Tell Me About a Time You Failed'",
+    "level": "Advanced",
+    "scenario": "Addressing a behavioral interview question with a growth mindset.",
+    "textbook": "I made a big mistake last year because I didn't work carefully, but I fixed it.",
+    "textbookCritique": "Too self-deprecating. Admitting carelessness harms your professional image; focus on strategy and learning instead.",
+    "natural": "Early in my last role, we launched a campaign that underperformed due to misaligned targeting. That experience completely reshaped how I approach pre-launch data validation.",
+    "chunks": [
+      "underperformed",
+      "misaligned targeting",
+      "completely reshaped",
+      "data validation"
+    ],
+    "connectedSpeech": "Note how 'completely reshaped' flows smoothly without a pause, and the emphasis falls on 'reshaped'.",
+    "listenText": "Early in my last role, we launched a campaign that underperformed due to misaligned targeting. That experience completely reshaped how I approach pre-launch data validation.",
+    "title_cn": "回答“讲讲你的一次失败经历”",
+    "category_cn": "远程面试提示",
+    "scenario_cn": "用成长型思维回答行为面试问题。",
+    "textbookCritique_cn": "过于自我贬低。承认粗心会损害你的职业形象；应该把重点放在策略和吸取教训上。",
+    "natural_cn": "在我上一个岗位的初期，我们推出了一项由于定位偏差而表现不佳的活动。那次经历彻底重塑了我进行上线前数据验证的方法。",
+    "chunks_cn": [
+      {
+        "en": "underperformed",
+        "en_cn": "表现不佳，未达预期",
+        "cn": "表现不佳，未达预期"
+      },
+      {
+        "en": "misaligned targeting",
+        "en_cn": "目标受众定位偏差",
+        "cn": "目标受众定位偏差"
+      },
+      {
+        "en": "completely reshaped",
+        "en_cn": "彻底重塑了",
+        "cn": "彻底重塑了"
+      },
+      {
+        "en": "data validation",
+        "en_cn": "数据验证",
+        "cn": "数据验证"
+      }
+    ],
+    "connectedSpeech_cn": "注意 'completely reshaped' 的连贯发音，中间没有停顿，重音落在 'reshaped' 上。"
+  },
+  {
+    "id": "p134",
+    "category": "IELTS/TOEFL Speaking Topics",
+    "title": "Describing a Skill You Learned Recently",
+    "level": "Upper-Intermediate",
+    "scenario": "Part 2 long-turn response about picking up a new hobby or professional skill.",
+    "textbook": "I learned cooking last month. It was very useful and I like it.",
+    "textbookCritique": "Too simple and repetitive. Uses basic vocabulary ('useful', 'like') instead of descriptive, high-band language.",
+    "natural": "Recently, I decided to pick up basic video editing. It’s been quite a steep learning curve, but it’s immensely rewarding to watch a rough clip turn into a polished story.",
+    "chunks": [
+      "pick up",
+      "steep learning curve",
+      "immensely rewarding",
+      "polished story"
+    ],
+    "connectedSpeech": "Pay attention to the linking in 'steep learning', where the final 'p' transitions cleanly into the 'l' sound.",
+    "listenText": "Recently, I decided to pick up basic video editing. It’s been quite a steep learning curve, but it’s immensely rewarding to watch a rough clip turn into a polished story.",
+    "title_cn": "描述你最近学会的一项技能",
+    "category_cn": "雅思/托福口语话题",
+    "scenario_cn": "第二部分长篇独白，谈论学习新爱好或专业技能。",
+    "textbookCritique_cn": "过于简单且重复。使用了基础词汇（'useful', 'like'），缺乏描述性和高分段词汇。",
+    "natural_cn": "最近，我决定学习基础视频剪辑。这经历了一段相当陡峭的学习曲线，但看着一段粗糙的片段变成一个精致的故事，非常有成就感。",
+    "chunks_cn": [
+      {
+        "en": "pick up",
+        "en_cn": "开始学习，学会",
+        "cn": "开始学习，学会"
+      },
+      {
+        "en": "steep learning curve",
+        "en_cn": "陡峭的学习曲线（上手难）",
+        "cn": "陡峭的学习曲线（上手难）"
+      },
+      {
+        "en": "immensely rewarding",
+        "en_cn": "非常有益的，极具成就感的",
+        "cn": "非常有益的井极具成就感的"
+      },
+      {
+        "en": "polished story",
+        "en_cn": "精雕细琢的故事/成品",
+        "cn": "精雕细琢的故事/成品"
+      }
+    ],
+    "connectedSpeech_cn": "注意 'steep learning' 中的连读，结尾的 'p' 自然过渡到 'l' 音。"
+  }
+]
+```
