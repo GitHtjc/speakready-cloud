@@ -8365,5 +8365,143 @@
       }
     ],
     "connectedSpeech_cn": "注意 'steep learning' 中的连读，结尾的 'p' 自然过渡到 'l' 音。"
+  },
+  {
+    "id": "p135",
+    "category": "Everyday Small Talk Questions",
+    "title": "Sharing Weekend Plans",
+    "level": "Intermediate",
+    "scenario": "Chatting with a coworker or neighbor on a Friday afternoon about what you are doing over the weekend.",
+    "textbook": "I will go to the park and watch a movie on Saturday. On Sunday I will stay at home.",
+    "textbookCritique": "Grammatically correct but sounds mechanical. Native speakers usually use present continuous or modal phrases for future plans.",
+    "natural": "I'm planning to catch up on some reading and maybe hit a local café if the weather holds up. Nothing too crazy!",
+    "chunks": [
+      "catch up on",
+      "hit a local café",
+      "if the weather holds up",
+      "nothing too crazy"
+    ],
+    "connectedSpeech": "Notice the reduction in 'going to' or how 'catch up on' links closely together without pausing.",
+    "listenText": "I'm planning to catch up on some reading and maybe hit a local café if the weather holds up. Nothing too crazy!",
+    "title_cn": "分享周末计划",
+    "category_cn": "日常闲聊问题",
+    "scenario_cn": "周五下午与同事或邻居闲聊周末安排。",
+    "textbookCritique_cn": "语法正确但听起来很死板。母语者通常使用现在进行时或情态动词短语来表达未来计划。",
+    "natural_cn": "我打算补补阅读，如果天气好的话可能会去当地的咖啡馆坐坐。没什么特别疯狂的安排！",
+    "chunks_cn": [
+      {
+        "en": "catch up on",
+        "en_cn": "补上（落下的功课、阅读等）",
+        "cn": "补上（落下的功课、阅读等）"
+      },
+      {
+        "en": "hit a local café",
+        "en_cn": "去当地的咖啡馆",
+        "cn": "去当地的咖啡馆"
+      },
+      {
+        "en": "if the weather holds up",
+        "en_cn": "如果天气好的话",
+        "cn": "如果天气好的话"
+      },
+      {
+        "en": "nothing too crazy",
+        "en_cn": "没什么特别的安排",
+        "cn": "没什么特别的安排"
+      }
+    ],
+    "connectedSpeech_cn": "注意 'catch up on' 之间的紧密连读，中间不要停顿。"
+  },
+  {
+    "id": "p136",
+    "category": "Remote Job Interview Prompts",
+    "title": "Describing Remote Collaboration",
+    "level": "Upper-Intermediate",
+    "scenario": "Answering an interviewer's question about how you stay organized and communicate effectively in a remote work environment.",
+    "textbook": "I use Slack and Zoom every day to talk with my team members so everything is clear.",
+    "textbookCritique": "Too basic and fails to highlight professional project management habits or soft skills valued by remote employers.",
+    "natural": "I make it a point to over-communicate key updates and rely on asynchronous tools to keep cross-functional teams aligned across different time zones.",
+    "chunks": [
+      "make it a point to",
+      "over-communicate",
+      "asynchronous tools",
+      "keep aligned"
+    ],
+    "connectedSpeech": "Notice the emphasis on 'over' in 'over-communicate' to highlight its importance in remote settings.",
+    "listenText": "I make it a point to over-communicate key updates and rely on asynchronous tools to keep cross-functional teams aligned across different time zones.",
+    "title_cn": "描述远程协作能力",
+    "category_cn": "远程工作面试提示",
+    "scenario_cn": "回答面试官关于如何在远程工作环境中保持条理和高效沟通的问题。",
+    "textbookCritique_cn": "过于基础，未能突显远程雇主看重的专业项目管理习惯或软实力。",
+    "natural_cn": "我一定会过度沟通关键更新，并依靠异步工具来保持跨职能团队在不同时区内步调一致。",
+    "chunks_cn": [
+      {
+        "en": "make it a point to",
+        "en_cn": "特意做到，务必",
+        "cn": "特意做到，务必"
+      },
+      {
+        "en": "over-communicate",
+        "en_cn": "过度沟通（确保信息完全透明）",
+        "cn": "过度沟通（确保信息完全透明）"
+      },
+      {
+        "en": "asynchronous tools",
+        "en_cn": "异步工具（如邮件、留言板等）",
+        "cn": "异步工具（如邮件、留言板等）"
+      },
+      {
+        "en": "keep aligned",
+        "en_cn": "保持意见/步调一致",
+        "cn": "保持意见/步调一致"
+      }
+    ],
+    "connectedSpeech_cn": "注意 'over-communicate' 中 'over' 的重读，以突显其在远程环境中的重要性。"
+  },
+  {
+    "id": "p137",
+    "category": "Workplace Communication Scenarios",
+    "title": "Pushing Back on a Tight Deadline",
+    "level": "Advanced",
+    "scenario": "Politely telling a manager that a newly assigned deadline is unrealistic without sounding uncooperative.",
+    "textbook": "I cannot finish this task by tomorrow because it is too fast. Give me more time.",
+    "textbookCritique": "Too blunt and confrontational. It sounds like complaining rather than professional negotiation.",
+    "natural": "Given our current bandwidth and the scope of quality assurance needed, pushing the deadline to Thursday would ensure we deliver a rock-solid result.",
+    "chunks": [
+      "current bandwidth",
+      "scope of quality assurance",
+      "pushing the deadline",
+      "rock-solid result"
+    ],
+    "connectedSpeech": "Pay attention to the natural pause after 'quality assurance needed' to let the professional reasoning sink in.",
+    "listenText": "Given our current bandwidth and the scope of quality assurance needed, pushing the deadline to Thursday would ensure we deliver a rock-solid result.",
+    "title_cn": "推迟紧迫的截止日期",
+    "category_cn": "职场沟通场景",
+    "scenario_cn": "礼貌地向经理说明新分配的截止日期不切实际，同时不显得不配合。",
+    "textbookCritique_cn": "过于生硬和具有对立情绪。听起来像是在抱怨，而不是进行专业的谈判。",
+    "natural_cn": "考虑到我们目前的工作负载和所需的质量保证范围，将截止日期推迟到周四将确保我们交付无可挑剔的成果。",
+    "chunks_cn": [
+      {
+        "en": "current bandwidth",
+        "en_cn": "当前的工作负荷/处理能力",
+        "cn": "当前的工作负荷/处理能力"
+      },
+      {
+        "en": "scope of quality assurance",
+        "en_cn": "质量保证的范围",
+        "cn": "质量保证的范围"
+      },
+      {
+        "en": "pushing the deadline",
+        "en_cn": "推迟截止日期",
+        "cn": "推迟截止日期"
+      },
+      {
+        "en": "rock-solid result",
+        "en_cn": "坚实可靠的成果",
+        "cn": "坚实可靠的成果"
+      }
+    ],
+    "connectedSpeech_cn": "注意 'quality assurance needed' 之后的自然停顿，以便让专业理由更好地被对方接受。"
   }
 ]
