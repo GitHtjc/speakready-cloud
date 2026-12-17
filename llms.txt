@@ -6913,3 +6913,130 @@ SpeakReady bridges this gap with:
   }
 ]
 ```
+
+
+## 2026-12-17 (auto)
+```json
+[
+  {
+    "id": "p138",
+    "category": "Everyday Small Talk Questions",
+    "title": "Sharing Weekend Plans When You Just Want to Rest",
+    "level": "Intermediate",
+    "scenario": "A colleague asks what you're doing this weekend, and you plan to do absolutely nothing to recharge.",
+    "textbook": "I will stay at home and sleep all weekend because I am tired.",
+    "textbookCritique": "Grammatically correct, but sounds overly literal and slightly dreary. Native speakers use cozy idioms for resting.",
+    "natural": "I'm planning to keep things super low-key and just catch up on some much-needed rest.",
+    "chunks": [
+      "keep things super low-key",
+      "catch up on",
+      "much-needed rest"
+    ],
+    "connectedSpeech": "Notice how 'keep things' blends together as 'keep_things', and 'low-key' carries a relaxed downward intonation.",
+    "listenText": "I'm planning to keep things super low-key and just catch up on some much-needed rest.",
+    "title_cn": "分享只想宅家休息的周末计划",
+    "category_cn": "日常闲聊问题",
+    "scenario_cn": "同事问你周末打算做什么，而你计划彻底放松、充充电。",
+    "textbookCritique_cn": "语法正确，但听起来过于直白且有些沉闷。母语者在表达休息时通常会使用更地道的习惯用语。",
+    "natural_cn": "我打算过得极其低调放松，顺便补一补急需的睡眠。",
+    "chunks_cn": [
+      {
+        "en": "keep things super low-key",
+        "en_cn": "保持极其低调/轻松的状态",
+        "cn": "保持极其低调/轻松的状态"
+      },
+      {
+        "en": "catch up on",
+        "en_cn": "补上（落下的功课、睡眠等）",
+        "cn": "补上（落下的功课、睡眠等）"
+      },
+      {
+        "en": "much-needed rest",
+        "en_cn": "急需的休息",
+        "cn": "急需的休息"
+      }
+    ],
+    "connectedSpeech_cn": "注意 'keep things' 连读为 'keep_things'，'low-key' 带有放松的降调。"
+  },
+  {
+    "id": "p139",
+    "category": "Remote Job Interview Prompts",
+    "title": "Explaining Why You Thriving in Remote Work",
+    "level": "Advanced",
+    "scenario": "An interviewer asks how you stay productive and organized while working from home.",
+    "textbook": "I am a self-motivated person so I work well at home without boss watching me.",
+    "textbookCritique": "A bit clunky and sounds defensive. It lacks professional polish regarding asynchronous workflows and time management.",
+    "natural": "I thrive in remote environments because I excel at asynchronous communication and structuring deep-work blocks.",
+    "chunks": [
+      "thrive in remote environments",
+      "asynchronous communication",
+      "deep-work blocks"
+    ],
+    "connectedSpeech": "Link the final 's' of 'environments' into 'because' ('environments because'), and emphasize 'deep-work'.",
+    "listenText": "I thrive in remote environments because I excel at asynchronous communication and structuring deep-work blocks.",
+    "title_cn": "解释为什么你非常适合远程办公",
+    "category_cn": "远程面试提示",
+    "scenario_cn": "面试官询问你在家办公时如何保持高效和井井有条。",
+    "textbookCritique_cn": "表达有些生硬，听起来带有一点防御性。缺乏关于异步工作流和时间管理的职业专业度。",
+    "natural_cn": "我在远程环境中游刃有余，因为我擅长异步沟通并能合理规划深度工作的时段。",
+    "chunks_cn": [
+      {
+        "en": "thrive in remote environments",
+        "en_cn": "在远程环境中蓬勃发展/游刃有余",
+        "cn": "在远程环境中蓬勃发展/游刃有余"
+      },
+      {
+        "en": "asynchronous communication",
+        "en_cn": "异步沟通",
+        "cn": "异步沟通"
+      },
+      {
+        "en": "deep-work blocks",
+        "en_cn": "深度工作时间块",
+        "cn": "深度工作时间块"
+      }
+    ],
+    "connectedSpeech_cn": "将 'environments' 最后的 's' 与 'because' 连读为 'environments because'，并重读 'deep-work'。"
+  },
+  {
+    "id": "p140",
+    "category": "IELTS / TOEFL Speaking Topics",
+    "title": "Describing a Memorable Skill You Learned Online",
+    "level": "Upper-Intermediate",
+    "scenario": "Answering an IELTS Part 2 cue card about a useful skill you picked up through the internet.",
+    "textbook": "I learned cooking on YouTube. It was very useful and saved my time.",
+    "textbookCritique": "Too simple and repetitive. It lacks descriptive adjectives and idiomatic flair expected in Band 7+ responses.",
+    "natural": "I decided to take the plunge and master cooking through online masterclasses, which completely revolutionized my daily routine.",
+    "chunks": [
+      "take the plunge",
+      "online masterclasses",
+      "revolutionized my daily routine"
+    ],
+    "connectedSpeech": "Elide the 't' in 'take the' so it sounds like 'take_the', and pause slightly after 'masterclasses' for dramatic effect.",
+    "listenText": "I decided to take the plunge and master cooking through online masterclasses, which completely revolutionized my daily routine.",
+    "title_cn": "描述一项你在网上学到的难忘技能",
+    "category_cn": "雅思/托福口语话题",
+    "scenario_cn": "回答雅思第二部分卡片题，关于你通过互联网掌握的一项有用技能。",
+    "textbookCritique_cn": "过于简单且重复。缺乏 7 分以上回答所期望的描述性形容词和地道表达。",
+    "natural_cn": "我决定下定决心通过在线大师课精通烹饪，这彻底革新了我的日常生活。",
+    "chunks_cn": [
+      {
+        "en": "take the plunge",
+        "en_cn": "果断决定/跨出勇敢的一步",
+        "cn": "果断决定/跨出勇敢的一步"
+      },
+      {
+        "en": "online masterclasses",
+        "en_cn": "在线大师课",
+        "cn": "在线大师课"
+      },
+      {
+        "en": "revolutionized my daily routine",
+        "en_cn": "彻底革新了我的日常生活",
+        "cn": "彻底革新了我的日常生活"
+      }
+    ],
+    "connectedSpeech_cn": "弱化 'take the' 中的 't'，听起来像 'take_the'，并在 'masterclasses' 之后稍微停顿以达到戏剧效果。"
+  }
+]
+```
