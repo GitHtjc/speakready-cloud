@@ -7040,3 +7040,130 @@ SpeakReady bridges this gap with:
   }
 ]
 ```
+
+
+## 2026-12-18 (auto)
+```json
+[
+  {
+    "id": "p141",
+    "category": "Everyday Small Talk Questions",
+    "title": "Sharing Weekend Plans and Unwinding",
+    "level": "Intermediate",
+    "scenario": "Chatting with a coworker by the coffee machine on a Friday morning about how you plan to relax.",
+    "textbook": "I will stay at home and watch TV on the weekend.",
+    "textbookCritique": "Grammatically correct but sounds robotic and lacks the conversational warmth native speakers use for casual banter.",
+    "natural": "I'm hoping to just kick back, catch up on my favorite shows, and completely unplug from work.",
+    "chunks": [
+      "kick back",
+      "catch up on",
+      "unplug from work"
+    ],
+    "connectedSpeech": "Blend 'kick back' into 'kick_back' and link 'catch up on' as 'catch_up_on' for a smooth rhythm.",
+    "listenText": "I'm hoping to just kick back, catch up on my favorite shows, and completely unplug from work.",
+    "title_cn": "分享周末计划与放松方式",
+    "category_cn": "日常闲聊问题",
+    "scenario_cn": "周五早上在咖啡机旁与同事闲聊你打算如何放松。",
+    "textbookCritique_cn": "语法正确，但听起来像机器人，缺乏母语者在日常闲聊中使用的对话温度。",
+    "natural_cn": "我希望能彻底放松一下，追一下我最喜欢的剧，并且完全从工作中抽离出来。",
+    "chunks_cn": [
+      {
+        "en": "kick back",
+        "en_cn": "放松/歇一会儿",
+        "cn": "放松/歇一会儿"
+      },
+      {
+        "en": "catch up on",
+        "en_cn": "赶上进度/补看",
+        "cn": "赶上进度/补看"
+      },
+      {
+        "en": "unplug from work",
+        "en_cn": "切断与工作的联系/断网休息",
+        "cn": "切断与工作的联系/断网休息"
+      }
+    ],
+    "connectedSpeech_cn": "将 'kick back' 连读为 'kick_back'，并将 'catch up on' 连读为 'catch_up_on' 以保持流畅的节奏。"
+  },
+  {
+    "id": "p142",
+    "category": "Remote Job Interview Prompts",
+    "title": "Addressing a Gap in Your Resume",
+    "level": "Upper-Intermediate",
+    "scenario": "Answering a hiring manager's question during a video interview about a career break.",
+    "textbook": "I did not work last year because I was taking care of my family.",
+    "textbookCritique": "A bit too blunt and defensive. It misses the opportunity to frame the time off as a period of personal growth.",
+    "textbookCritique_cn": "过于生硬和防备，错失了将这段空闲期包装为个人成长阶段的机会。",
+    "natural": "I took a purposeful career break to tend to family responsibilities while also upskilling in digital project management.",
+    "chunks": [
+      "purposeful career break",
+      "tend to",
+      "upskilling"
+    ],
+    "connectedSpeech": "Link the 'k' in 'break' to 'to' in 'to tend', and emphasize 'upskilling' to show confidence.",
+    "listenText": "I took a purposeful career break to tend to family responsibilities while also upskilling in digital project management.",
+    "title_cn": "在面试中解释简历空白期",
+    "category_cn": "远程工作面试提示",
+    "scenario_cn": "在视频面试中回答招聘经理关于职业空档期的问题。",
+    "natural_cn": "我有目的地进行了职业暂停，以照顾家庭责任，同时也提升了数字项目管理的技能。",
+    "chunks_cn": [
+      {
+        "en": "purposeful career break",
+        "en_cn": "有目的的职业暂停",
+        "cn": "有目的的职业暂停"
+      },
+      {
+        "en": "tend to",
+        "en_cn": "照顾/处理",
+        "cn": "照顾/处理"
+      },
+      {
+        "en": "upskilling",
+        "en_cn": "提升技能",
+        "cn": "提升技能"
+      }
+    ],
+    "connectedSpeech_cn": "将 'break' 的尾音与 'to tend' 连读，并重读 'upskilling' 以表现出自信。"
+  },
+  {
+    "id": "p143",
+    "category": "Workplace Communication Scenarios",
+    "title": "Politely Interrupting During a Virtual Meeting",
+    "level": "Advanced",
+    "scenario": "Jumping into a fast-paced Zoom meeting to add a crucial point without sounding rude.",
+    "textbook": "Wait, I want to say something now.",
+    "textbookCritique": "Extremely abrasive and unprofessional in a corporate setting. It sounds like an abrupt interruption.",
+    "textbookCritique_cn": "在企业环境中显得极具攻击且不专业，听起来像粗暴的打断。",
+    "natural": "If I could just jump in here for a second, I’d love to add a quick perspective on that point.",
+    "chunks": [
+      "jump in here",
+      "for a second",
+      "add a quick perspective"
+    ],
+    "connectedSpeech": "Elide the 't' in 'just' before 'jump' ('jus_jump in here'), keeping your tone soft and collaborative.",
+    "listenText": "If I could just jump in here for a second, I’d love to add a quick perspective on that point.",
+    "title_cn": "在视频会议中礼貌插话",
+    "category_cn": "职场沟通场景",
+    "scenario_cn": "在节奏快的 Zoom 会议中插话补充一个关键观点，同时不显得粗鲁。",
+    "natural_cn": "如果我能在这里插话一下的话，我很想针对那个观点补充一点简单的看法。",
+    "chunks_cn": [
+      {
+        "en": "jump in here",
+        "en_cn": "插话/加入讨论",
+        "cn": "插话/加入讨论"
+      },
+      {
+        "en": "for a second",
+        "en_cn": "一下/一会儿",
+        "cn": "一下/一会儿"
+      },
+      {
+        "en": "add a quick perspective",
+        "en_cn": "补充一个简短的视角",
+        "cn": "补充一个简短的视角"
+      }
+    ],
+    "connectedSpeech_cn": "弱化 'just' 在 'jump' 前面的 't'（读作 'jus_jump in here'），语气要保持温和且具有协作性。"
+  }
+]
+```
