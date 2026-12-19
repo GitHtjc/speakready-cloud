@@ -7167,3 +7167,130 @@ SpeakReady bridges this gap with:
   }
 ]
 ```
+
+
+## 2026-12-19 (auto)
+```json
+[
+  {
+    "id": "p144",
+    "category": "Everyday Small Talk",
+    "title": "Making Plans for the Weekend",
+    "level": "Intermediate",
+    "scenario": "A casual Friday chat with a colleague or acquaintance about upcoming weekend activities.",
+    "textbook": "Do you have plans for the weekend?",
+    "textbookCritique": "Grammatically correct, but a bit rigid and textbook-sounding for relaxed, everyday conversations.",
+    "textbookCritique_cn": "语法正确，但用于日常轻松对话时显得有些生硬、书面化。",
+    "natural": "Got anything fun lined up for the weekend?",
+    "chunks": [
+      "got anything fun",
+      "lined up",
+      "for the weekend"
+    ],
+    "connectedSpeech": "Blend 'Got anything' into 'Got_anything', and drop the 'g' in 'lined up' to sound more conversational.",
+    "listenText": "Got anything fun lined up for the weekend?",
+    "title_cn": "制定周末计划",
+    "category_cn": "日常闲聊",
+    "scenario_cn": "周五与同事或熟人轻松闲聊接下来的周末安排。",
+    "natural_cn": "这周末有什么好玩的安排吗？",
+    "chunks_cn": [
+      {
+        "en": "got anything fun",
+        "en_cn": "有什么好玩的",
+        "cn": "有什么好玩的"
+      },
+      {
+        "en": "lined up",
+        "en_cn": "安排好的、筹划好的",
+        "cn": "安排好的、筹划好的"
+      },
+      {
+        "en": "for the weekend",
+        "en_cn": "在周末",
+        "cn": "在周末"
+      }
+    ],
+    "connectedSpeech_cn": "将 'Got anything' 连读为 'Got_anything'，并略读 'lined up' 中 'd' 的爆破音，使语气更自然。"
+  },
+  {
+    "id": "p145",
+    "category": "Remote Job Interview Prompts",
+    "title": "Describing a Past Challenge",
+    "level": "Advanced",
+    "scenario": "Answering the classic interview question 'Tell me about a time you handled a difficult situation.'",
+    "textbook": "I had a big problem in my last job, but I solved it successfully.",
+    "textbookCritique": "Too simplistic and lacks the professional storytelling structure expected in modern remote interviews.",
+    "textbookCritique_cn": "过于简单，缺乏现代远程面试中所期望的专业职场故事叙述结构。",
+    "natural": "One of the trickiest hurdles I ran into recently was a major client misalignment, which we managed to turn around by...",
+    "chunks": [
+      "trickiest hurdles",
+      "ran into",
+      "turn around"
+    ],
+    "connectedSpeech": "Link the 's' in 'trickiest' with 'hurdles', and pause slightly after 'misalignment' to emphasize impact.",
+    "listenText": "One of the trickiest hurdles I ran into recently was a major client misalignment, which we managed to turn around by...",
+    "title_cn": "描述过去的挑战",
+    "category_cn": "远程面试提示",
+    "scenario_cn": "回答经典的面试问题“请讲讲你处理棘手情况的一次经历”。",
+    "natural_cn": "我最近遇到的最棘手障碍之一是主要的客户意见不一致，我们通过……成功扭转了局面。",
+    "chunks_cn": [
+      {
+        "en": "trickiest hurdles",
+        "en_cn": "最棘手的障碍",
+        "cn": "最棘手的障碍"
+      },
+      {
+        "en": "ran into",
+        "en_cn": "遇到、碰上",
+        "cn": "遇到、碰上"
+      },
+      {
+        "en": "turn around",
+        "en_cn": "扭转局面",
+        "cn": "扭转局面"
+      }
+    ],
+    "connectedSpeech_cn": "将 'trickiest' 中的 's' 与 'hurdles' 连读，并在 'misalignment' 后面稍作停顿以强调影响。"
+  },
+  {
+    "id": "p146",
+    "category": "IELTS Speaking Topics",
+    "title": "Talking About a Memorable Journey",
+    "level": "Upper-Intermediate",
+    "scenario": "Answering Part 2 of the IELTS Speaking exam when asked to describe a long journey you remember.",
+    "textbook": "I went to a nice place by train last year and it took many hours.",
+    "textbookCritique": "Too basic for a high band score; it lacks descriptive vocabulary and natural pacing.",
+    "textbookCritique_cn": "对于高分段来说过于基础，缺乏描述性词汇和自然的语速节奏。",
+    "natural": "I vividly remember a grueling 12-hour train ride up north, which ended up being an eye-opening experience.",
+    "chunks": [
+      "vividly remember",
+      "grueling 12-hour train ride",
+      "eye-opening experience"
+    ],
+    "connectedSpeech": "Emphasize 'vividly' and 'grueling', linking 'train ride' smoothly with natural sentence stress.",
+    "listenText": "I vividly remember a grueling 12-hour train ride up north, which ended up being an eye-opening experience.",
+    "title_cn": "谈论难忘的旅程",
+    "category_cn": "雅思口语话题",
+    "scenario_cn": "在雅思口语第二部分回答关于描述一次难忘的长途旅行。",
+    "natural_cn": "我清晰地记得一次去北方的漫长且煎熬的12小时火车之旅，结果这成为了一次开阔眼界的经历。",
+    "chunks_cn": [
+      {
+        "en": "vividly remember",
+        "en_cn": "清晰地记得",
+        "cn": "清晰地记得"
+      },
+      {
+        "en": "grueling 12-hour train ride",
+        "en_cn": "令人疲惫的12小时火车之旅",
+        "cn": "令人疲惫的12小时火车之旅"
+      },
+      {
+        "en": "eye-opening experience",
+        "en_cn": "开阔眼界的经历",
+        "cn": "开阔眼界的经历"
+      }
+    ],
+    "connectedSpeech_cn": "重读 'vividly' 和 'grueling'，将 'train ride' 自然连读并注意句式重音。"
+  }
+]
+```
