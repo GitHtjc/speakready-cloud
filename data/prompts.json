@@ -8863,5 +8863,131 @@
       }
     ],
     "connectedSpeech_cn": "重读 'vividly' 和 'grueling'，将 'train ride' 自然连读并注意句式重音。"
+  },
+  {
+    "id": "p147",
+    "category": "Everyday Small Talk",
+    "title": "Making Plans for the Weekend",
+    "level": "Intermediate",
+    "scenario": "Chatting with a colleague on Friday afternoon about upcoming weekend plans.",
+    "textbook": "What are you going to do this weekend? I will stay at home and watch TV.",
+    "textbookCritique": "Grammatically correct, but sounds robotic and lacks the casual rhythm of native speakers.",
+    "textbookCritique_cn": "语法正确，但听起来像机器人，缺乏母语者的日常节奏感。",
+    "natural": "Got any big plans for the weekend? I'm mostly just planning to kick back and catch up on some shows.",
+    "chunks": [
+      "Got any big plans",
+      "kick back",
+      "catch up on"
+    ],
+    "connectedSpeech": "Reduce 'Got any' to 'Gotta' or 'Got 'any', and link 'catch up on' together smoothly.",
+    "listenText": "Got any big plans for the weekend? I'm mostly just planning to kick back and catch up on some shows.",
+    "title_cn": "计划周末活动",
+    "category_cn": "日常闲聊",
+    "scenario_cn": "周五下午与同事闲聊即将到来的周末安排。",
+    "natural_cn": "周末有什么大计划吗？我主要打算放松一下，补看几部剧。",
+    "chunks_cn": [
+      {
+        "en": "Got any big plans",
+        "en_cn": "有什么大计划吗",
+        "cn": "有什么大计划吗"
+      },
+      {
+        "en": "kick back",
+        "en_cn": "放松休息",
+        "cn": "放松休息"
+      },
+      {
+        "en": "catch up on",
+        "en_cn": "补上、赶上（进度/剧集）",
+        "cn": "补上、赶上（进度/剧集）"
+      }
+    ],
+    "connectedSpeech_cn": "将 'Got any' 弱读，并将 'catch up on' 连读在一起。"
+  },
+  {
+    "id": "p148",
+    "category": "Remote Job Interview Prompts",
+    "title": "Describing How You Handle Remote Pressure",
+    "level": "Advanced",
+    "scenario": "Answering a hiring manager's question in a remote job interview about managing high-pressure situations.",
+    "textbook": "When I am busy, I work hard and finish my tasks on time.",
+    "textbookCritique": "Too simplistic for a professional interview setting; lacks executive presence and precise vocabulary.",
+    "textbookCritique_cn": "对于职场面试环境来说过于简单，缺乏高管气质和精确的词汇。",
+    "natural": "When things pile up remotely, I rely heavily on async communication and strict prioritization to stay on top of deliverables.",
+    "chunks": [
+      "pile up remotely",
+      "rely heavily on",
+      "strict prioritization",
+      "stay on top of"
+    ],
+    "connectedSpeech": "Stress 'remotely', 'heavily', and 'strict prioritization' to highlight key professional strategies.",
+    "listenText": "When things pile up remotely, I rely heavily on async communication and strict prioritization to stay on top of deliverables.",
+    "title_cn": "描述如何应对远程工作压力",
+    "category_cn": "远程求职面试",
+    "scenario_cn": "在远程工作面试中回答招聘经理关于如何管理高压情况的问题。",
+    "natural_cn": "当远程工作堆积如山时，我主要依靠异步沟通和严格的优先级排序来确保按时完成交付物。",
+    "chunks_cn": [
+      {
+        "en": "pile up remotely",
+        "en_cn": "远程工作堆积",
+        "cn": "远程工作堆积"
+      },
+      {
+        "en": "rely heavily on",
+        "en_cn": "严重依赖于",
+        "cn": "严重依赖于"
+      },
+      {
+        "en": "strict prioritization",
+        "en_cn": "严格的优先级排序",
+        "cn": "严格的优先级排序"
+      },
+      {
+        "en": "stay on top of",
+        "en_cn": "掌握、不落下",
+        "cn": "掌握、不落下"
+      }
+    ],
+    "connectedSpeech_cn": "重读 'remotely'、'heavily' 和 'strict prioritization' 以突出核心专业策略。"
+  },
+  {
+    "id": "p149",
+    "category": "Workplace Communication Scenarios",
+    "title": "Politely Interrupting in a Virtual Meeting",
+    "level": "Upper-Intermediate",
+    "scenario": "Breaking into a fast-paced Zoom meeting to add a point without sounding aggressive.",
+    "textbook": "Wait, I want to say something now.",
+    "textbookCritique": "Far too blunt and impolite for corporate communication; it sounds like a demand rather than a contribution.",
+    "textbookCritique_cn": "用于企业沟通显得过于生硬和不礼貌，听起来像是在发号施令而不是补充观点。",
+    "natural": "Sorry to jump in here, but I wanted to add a quick thought on that point.",
+    "chunks": [
+      "jump in here",
+      "add a quick thought",
+      "on that point"
+    ],
+    "connectedSpeech": "Use a rising intonation on 'Sorry to jump in here' to sound polite and collaborative.",
+    "listenText": "Sorry to jump in here, but I wanted to add a quick thought on that point.",
+    "title_cn": "在虚拟会议中礼貌插话",
+    "category_cn": "职场沟通场景",
+    "scenario_cn": "在快节奏的 Zoom 会议中插话发表观点，同时保持得体不失礼貌。",
+    "natural_cn": "不好意思打断一下，关于这一点我想简单补充一个想法。",
+    "chunks_cn": [
+      {
+        "en": "jump in here",
+        "en_cn": "插话进来",
+        "cn": "插话进来"
+      },
+      {
+        "en": "add a quick thought",
+        "en_cn": "简单补充一个想法",
+        "cn": "简单补充一个想法"
+      },
+      {
+        "en": "on that point",
+        "en_cn": "关于这一点",
+        "cn": "关于这一点"
+      }
+    ],
+    "connectedSpeech_cn": "在 'Sorry to jump in here' 使用上升语调，听起来礼貌且富有协作精神。"
   }
 ]
