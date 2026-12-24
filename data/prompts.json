@@ -9109,5 +9109,125 @@
       }
     ],
     "connectedSpeech_cn": "重读 'snowed under'，向考官瞬间展示地道习语的运用。"
+  },
+  {
+    "id": "p153",
+    "category": "Everyday Small Talk",
+    "title": "Making Plans for the New Year",
+    "level": "Intermediate",
+    "scenario": "Chatting with a neighbor or coworker about your upcoming plans for New Year's Eve.",
+    "textbook": "I will stay at home and watch TV with my family.",
+    "textbookCritique": "Grammatically correct, but sounds robotic and lacks the conversational flavor native speakers use for social plans.",
+    "textbookCritique_cn": "语法正确，但听起来很机械，缺乏母语者在谈论社交计划时常用的口语感。",
+    "natural": "I'm just planning to lay low and ring in the new year with a cozy night in.",
+    "chunks": [
+      "lay low",
+      "ring in the new year",
+      "cozy night in"
+    ],
+    "connectedSpeech": "Link 'ring in' together and reduce 'to' in 'to lay low' for natural rhythm.",
+    "listenText": "I'm just planning to lay low and ring in the new year with a cozy night in.",
+    "title_cn": "制定新年计划",
+    "category_cn": "日常闲聊",
+    "scenario_cn": "与邻居或同事闲聊你即将到来的跨年夜计划。",
+    "natural_cn": "我只打算低调一点，和家人在家过个温馨的夜晚来迎接新的一年。",
+    "chunks_cn": [
+      {
+        "en": "lay low",
+        "en_cn": "低调行事/放松休息",
+        "cn": "低调行事/放松休息"
+      },
+      {
+        "en": "ring in the new year",
+        "en_cn": "迎接新年/欢度跨年",
+        "cn": "迎接新年/欢度跨年"
+      },
+      {
+        "en": "cozy night in",
+        "en_cn": "舒适的宅家之夜",
+        "cn": "舒适的宅家之夜"
+      }
+    ],
+    "connectedSpeech_cn": "将 'ring in' 连读，弱化 'to lay low' 中的 'to'，以保持自然的节奏。"
+  },
+  {
+    "id": "p154",
+    "category": "Remote Job Interview Prompts",
+    "title": "Handling Tight Project Deadlines",
+    "level": "Advanced",
+    "scenario": "Answering an interviewer's question about how you handle pressure and strict deadlines in a remote environment.",
+    "textbook": "I work very hard to finish tasks on time when the deadline is close.",
+    "textbookCritique": "Uses overly simplistic vocabulary and lacks professional impact for a job interview setting.",
+    "textbookCritique_cn": "使用了过于简单的词汇，在求职面试场景中缺乏专业影响力。",
+    "natural": "I thrive under pressure and know how to prioritize competing priorities to deliver results.",
+    "chunks": [
+      "thrive under pressure",
+      "prioritize competing priorities",
+      "deliver results"
+    ],
+    "connectedSpeech": "Stress 'thrive' and 'results' to project confidence and capability.",
+    "listenText": "I thrive under pressure and know how to prioritize competing priorities to deliver results.",
+    "title_cn": "应对紧迫的项目截止日期",
+    "category_cn": "远程工作面试提示",
+    "scenario_cn": "回答面试官关于你在远程工作环境中如何应对压力和严格截止日期的问题。",
+    "natural_cn": "我在压力下能发挥得很好，并且懂得如何区分各项工作的轻重缓急以交付成果。",
+    "chunks_cn": [
+      {
+        "en": "thrive under pressure",
+        "en_cn": "在压力下蓬勃发展/抗压能力强",
+        "cn": "在压力下蓬勃发展/抗压能力强"
+      },
+      {
+        "en": "prioritize competing priorites",
+        "en_cn": "分清各项冲突任务的轻重缓急",
+        "cn": "分清各项冲突任务的轻重缓急"
+      },
+      {
+        "en": "deliver results",
+        "en_cn": "交付成果/产出成效",
+        "cn": "交付成果/产出成效"
+      }
+    ],
+    "connectedSpeech_cn": "重读 'thrive' 和 'results'，展现出自信与能力。"
+  },
+  {
+    "id": "p155",
+    "category": "Workplace Communication Scenarios",
+    "title": "Proposing a New Idea in a Virtual Meeting",
+    "level": "Intermediate",
+    "scenario": "Interjecting during a Zoom meeting to suggest a more efficient workflow.",
+    "textbook": "I have a new idea. I want to say we can change this process.",
+    "textbookCritique": "Too blunt and lacks the polite nuance needed for professional business communication.",
+    "textbookCritique_cn": "过于生硬，缺乏专业商务沟通所需的礼貌语调和委婉语气。",
+    "natural": "If I can jump in for a second, I'd like to put forward a fresh perspective on this.",
+    "chunks": [
+      "jump in for a second",
+      "put forward",
+      "fresh perspective"
+    ],
+    "connectedSpeech": "Blend 'jump in' together and use a rising intonation on 'second' to signal you are taking a polite turn.",
+    "listenText": "If I can jump in for a second, I'd like to put forward a fresh perspective on this.",
+    "title_cn": "在虚拟会议中提出新想法",
+    "category_cn": "职场沟通场景",
+    "scenario_cn": "在Zoom会议中插话，建议采用更高效的工作流程。",
+    "natural_cn": "如果我能打断一下，我想就此提出一个新的视角。",
+    "chunks_cn": [
+      {
+        "en": "jump in for a second",
+        "en_cn": "插话一会儿/打断一下",
+        "cn": "插话一会儿/打断一下"
+      },
+      {
+        "en": "put forward",
+        "en_cn": "提出/推荐",
+        "cn": "提出/推荐"
+      },
+      {
+        "en": "fresh perspective",
+        "en_cn": "新视角/新观点",
+        "cn": "新视角/新观点"
+      }
+    ],
+    "connectedSpeech_cn": "将 'jump in' 连读，并在 'second' 上使用升调，示意你在礼貌地请求发言。"
   }
 ]
