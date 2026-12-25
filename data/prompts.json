@@ -9229,5 +9229,125 @@
       }
     ],
     "connectedSpeech_cn": "将 'jump in' 连读，并在 'second' 上使用升调，示意你在礼貌地请求发言。"
+  },
+  {
+    "id": "p156",
+    "category": "Workplace Communication Scenarios",
+    "title": "Pushing Back on an Unrealistic Deadline",
+    "level": "Upper-Intermediate",
+    "scenario": "Politely explaining to a manager that a project timeline is too tight without sounding lazy.",
+    "textbook": "I cannot finish this work by Friday. It is too fast.",
+    "textbookCritique": "Too direct and confrontational; it lacks professional negotiation tactics.",
+    "textbookCritique_cn": "过于直接且具有对抗性，缺乏专业的谈判技巧。",
+    "natural": "Given our current bandwidth, hitting that Friday deadline is going to be a stretch unless we deprioritize something else.",
+    "chunks": [
+      "current bandwidth",
+      "going to be a stretch",
+      "deprioritize something else"
+    ],
+    "connectedSpeech": "Link 'bandwidth' and 'hitting' smoothly, and place a stress on 'stretch' to emphasize the difficulty.",
+    "listenText": "Given our current bandwidth, hitting that Friday deadline is going to be a stretch unless we deprioritize something else.",
+    "title_cn": "推迟不切实际的截止日期",
+    "category_cn": "职场沟通场景",
+    "scenario_cn": "礼貌地向经理解释项目时间表太紧，而不会显得偷懒。",
+    "natural_cn": "鉴于我们目前的带宽（工作负荷），除非我们把其他事情的优先级降低，否则赶上周五的截止日期会非常勉强。",
+    "chunks_cn": [
+      {
+        "en": "current bandwidth",
+        "en_cn": "目前的工作负荷/处理能力",
+        "cn": "目前的工作负荷/处理能力"
+      },
+      {
+        "en": "going to be a stretch",
+        "en_cn": "会很勉强/不容易做到",
+        "cn": "会很勉强/不容易做到"
+      },
+      {
+        "en": "deprioritize something else",
+        "en_cn": "降低其他事情的优先级",
+        "cn": "降低其他事情的优先级"
+      }
+    ],
+    "connectedSpeech_cn": "平稳连读 'bandwidth' 和 'hitting'，并在 'stretch' 上重读以强调困难程度。"
+  },
+  {
+    "id": "p157",
+    "category": "Remote Job Interview Prompts",
+    "title": "Answering 'Tell Me About a Time You Failed'",
+    "level": "Advanced",
+    "scenario": "Addressing a past professional mistake during a remote video interview with poise and accountability.",
+    "textbook": "I made a big mistake last year because I did not check the code.",
+    "textbookCritique": "Overly confessional and lacks strategic framing of the learning outcome.",
+    "textbookCritique_cn": "过于自我坦白，缺乏对学习成果的战略性包装。",
+    "natural": "That experience taught me a hard lesson in QA protocols, and I've since instituted a mandatory peer-review step that eliminated those errors entirely.",
+    "chunks": [
+      "hard lesson",
+      "instituted a mandatory peer-review step",
+      "eliminated those errors entirely"
+    ],
+    "connectedSpeech": "Drop the 't' in 'instituted' when linking to 'a', and glide naturally through 'peer-review step'.",
+    "listenText": "That experience taught me a hard lesson in QA protocols, and I've since instituted a mandatory peer-review step that eliminated those errors entirely.",
+    "title_cn": "回答“讲讲你的一次失败经历”",
+    "category_cn": "远程面试提示",
+    "scenario_cn": "在远程视频面试中，从容且负责任地谈论过去的职业失误。",
+    "natural_cn": "那次经历让我对质量保证协议有了深刻的教训，此后我建立了一个强制性的同行评审环节，彻底消除了这些错误。",
+    "chunks_cn": [
+      {
+        "en": "hard lesson",
+        "en_cn": "深刻的教训",
+        "cn": "深刻的教训"
+      },
+      {
+        "en": "instituted a mandatory peer-review step",
+        "en_cn": "建立强制性的同行评审环节",
+        "cn": "建立强制性的同行评审环节"
+      },
+      {
+        "en": "eliminated those errors entirely",
+        "en_cn": "彻底消除了这些错误",
+        "cn": "彻底消除了这些错误"
+      }
+    ],
+    "connectedSpeech_cn": "在将 'instituted' 与 'a' 连读时省略 't' 的爆破音，并在 'peer-review step' 处自然顺滑过渡。"
+  },
+  {
+    "id": "p158",
+    "category": "Everyday Small Talk Questions",
+    "title": "Asking About Weekend Plans Naturally",
+    "level": "Intermediate",
+    "scenario": "Starting a casual Friday conversation with a coworker or acquaintance.",
+    "textbook": "What are you doing on the weekend?",
+    "textbookCritique": "Grammatically correct, but sounds a bit rigid and textbook-like for modern conversational English.",
+    "textbookCritique_cn": "语法正确，但对于现代日常英语交流来说听起来有些生硬和教条。",
+    "natural": "Got anything fun lined up for the weekend?",
+    "chunks": [
+      "Got anything fun",
+      "lined up",
+      "for the weekend"
+    ],
+    "connectedSpeech": "Blend 'Got anything' into 'Got'nything' and link 'lined up' together with a friendly, upbeat intonation.",
+    "listenText": "Got anything fun lined up for the weekend?",
+    "title_cn": "自然地询问周末计划",
+    "category_cn": "日常闲聊问题",
+    "scenario_cn": "在周五与同事或熟人开启一场轻松的对话。",
+    "natural_cn": "这周末有什么好玩的安排吗？",
+    "chunks_cn": [
+      {
+        "en": "Got anything fun",
+        "en_cn": "有什么好玩的/有趣的安排",
+        "cn": "有什么好玩的/有趣的安排"
+      },
+      {
+        "en": "lined up",
+        "en_cn": "安排好的/筹划好的",
+        "cn": "安排好的/筹划好的"
+      },
+      {
+        "en": "for the weekend",
+        "en_cn": "在周末",
+        "cn": "在周末"
+      }
+    ],
+    "connectedSpeech_cn": "将 'Got anything' 连读成 'Got'nything'，并将 'lined up' 连在一起，语调要亲切、上扬。"
   }
 ]
