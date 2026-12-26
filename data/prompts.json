@@ -9349,5 +9349,125 @@
       }
     ],
     "connectedSpeech_cn": "将 'Got anything' 连读成 'Got'nything'，并将 'lined up' 连在一起，语调要亲切、上扬。"
+  },
+  {
+    "id": "p159",
+    "category": "Everyday Small Talk Questions",
+    "title": "Asking About Weekend Plans Naturally",
+    "level": "Intermediate",
+    "scenario": "Starting a casual Friday conversation with a coworker or acquaintance.",
+    "textbook": "What are you doing on the weekend?",
+    "textbookCritique": "Grammatically correct, but sounds a bit rigid and textbook-like for modern conversational English.",
+    "textbookCritique_cn": "语法正确，但对于现代日常英语交流来说听起来有些生硬和教条。",
+    "natural": "Got anything fun lined up for the weekend?",
+    "chunks": [
+      "Got anything fun",
+      "lined up",
+      "for the weekend"
+    ],
+    "connectedSpeech": "Blend 'Got anything' into 'Got'nything' and link 'lined up' together with a friendly, upbeat intonation.",
+    "listenText": "Got anything fun lined up for the weekend?",
+    "title_cn": "自然地询问周末计划",
+    "category_cn": "日常闲聊问题",
+    "scenario_cn": "在周五与同事或熟人开启一场轻松的对话。",
+    "natural_cn": "这周末有什么好玩的安排吗？",
+    "chunks_cn": [
+      {
+        "en": "Got anything fun",
+        "en_cn": "有什么好玩的/有趣的安排",
+        "cn": "有什么好玩的/有趣的安排"
+      },
+      {
+        "en": "lined up",
+        "en_cn": "安排好的/筹划好的",
+        "cn": "安排好的/筹划好的"
+      },
+      {
+        "en": "for the weekend",
+        "en_cn": "在周末",
+        "cn": "在周末"
+      }
+    ],
+    "connectedSpeech_cn": "将 'Got anything' 连读成 'Got'nything'，并将 'lined up' 连在一起，语调要亲切、上扬。"
+  },
+  {
+    "id": "p160",
+    "category": "Remote Job Interview Prompts",
+    "title": "Answering 'Tell Me About a Time You Overcame a Challenge'",
+    "level": "Upper-Intermediate",
+    "scenario": "Responding to a behavioral interview question in a remote job screening.",
+    "textbook": "I had a difficult problem and I solved it successfully.",
+    "textbookCritique": "Too vague and lacks the specific context or impact that modern hiring managers look for.",
+    "textbookCritique_cn": "过于空泛，缺乏现代招聘经理所看重的具体背景和成果。",
+    "natural": "We hit a major roadblock with the project timeline, so I stepped up to reassign tasks and we managed to beat the deadline.",
+    "chunks": [
+      "hit a major roadblock",
+      "stepped up",
+      "beat the deadline"
+    ],
+    "connectedSpeech": "Link 'hit a' into 'hira' and pause slightly after 'so I stepped up' to emphasize your proactive action.",
+    "listenText": "We hit a major roadblock with the project timeline, so I stepped up to reassign tasks and we managed to beat the deadline.",
+    "title_cn": "回答“讲讲你克服挑战的一次经历”",
+    "category_cn": "远程面试提示",
+    "scenario_cn": "在远程工作面试中回答行为面试问题。",
+    "natural_cn": "我们在项目时间表上遇到了重大阻碍，所以我主动站出来重新分配任务，最终我们设法提前完成了期限。",
+    "chunks_cn": [
+      {
+        "en": "hit a major roadblock",
+        "en_cn": "遇到重大阻碍/瓶颈",
+        "cn": "遇到重大阻碍/瓶颈"
+      },
+      {
+        "en": "stepped up",
+        "en_cn": "挺身而出/主动承担",
+        "cn": "挺身而出/主动承担"
+      },
+      {
+        "en": "beat the deadline",
+        "en_cn": "提前完成期限",
+        "cn": "提前完成期限"
+      }
+    ],
+    "connectedSpeech_cn": "将 'hit a' 连读为 'hira'，并在 'so I stepped up' 之后稍作停顿，以突出你的积极行动。"
+  },
+  {
+    "id": "p161",
+    "category": "Workplace Communication Scenarios",
+    "title": "Asking for Clarification Politely in a Meeting",
+    "level": "Intermediate",
+    "scenario": "Interrupting a fast-paced virtual meeting to make sure you understand a complex instruction.",
+    "textbook": "I do not understand what you said. Please repeat it.",
+    "textbookCritique": "Too blunt and demanding; it can make you sound confrontational or overly critical in a professional environment.",
+    "textbookCritique_cn": "过于生硬和命令式；在职场环境中容易显得具有对抗性或过于挑剔。",
+    "natural": "Just to make sure I'm on the same page, could you walk us through that last part one more time?",
+    "chunks": [
+      "on the same page",
+      "walk us through",
+      "one more time"
+    ],
+    "connectedSpeech": "Smoothly link 'walk us' into 'walk-us' and keep your voice rising gently at the end of the question.",
+    "listenText": "Just to make sure I'm on the same page, could you walk us through that last part one more time?",
+    "title_cn": "在会议中礼貌地请求澄清",
+    "category_cn": "职场沟通场景",
+    "scenario_cn": "在节奏快的线上会议中打断发言，以确保你理解了复杂的指令。",
+    "natural_cn": "为了确保我们的理解一致，能否请你把最后一部分再给我们过一遍？",
+    "chunks_cn": [
+      {
+        "en": "on the same page",
+        "en_cn": "达成共识/理解一致",
+        "cn": "达成共识/理解一致"
+      },
+      {
+        "en": "walk us through",
+        "en_cn": "详细讲解/带过一遍",
+        "cn": "详细讲解/带过一遍"
+      },
+      {
+        "en": "one more time",
+        "en_cn": "再一次",
+        "cn": "再一次"
+      }
+    ],
+    "connectedSpeech_cn": "平滑地将 'walk us' 连读为 'walk-us'，并在问题结尾处保持语调温和上扬。"
   }
 ]
