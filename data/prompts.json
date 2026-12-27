@@ -9469,5 +9469,125 @@
       }
     ],
     "connectedSpeech_cn": "平滑地将 'walk us' 连读为 'walk-us'，并在问题结尾处保持语调温和上扬。"
+  },
+  {
+    "id": "p162",
+    "category": "Everyday Small Talk Questions",
+    "title": "Answering What You Did Over the Weekend",
+    "level": "Pre-Intermediate",
+    "scenario": "A colleague asks about your weekend plans at the coffee machine on Monday morning.",
+    "textbook": "I stayed at home and watched TV. It was good.",
+    "textbookCritique": "Grammatically correct, but extremely dry and abrupt, making it difficult to keep the conversation going.",
+    "textbookCritique_cn": "语法正确，但过于干瘪生硬，很难让对话继续下去。",
+    "natural": "Oh, you know, I kept it pretty low-key—mostly just caught up on some sleep and binge-watched a new series.",
+    "chunks": [
+      "low-key",
+      "caught up on",
+      "binge-watched"
+    ],
+    "connectedSpeech": "Blend 'kept it' into 'kep-tit' and reduce 'and' to a quick 'n' sound.",
+    "listenText": "Oh, you know, I kept it pretty low-key—mostly just caught up on some sleep and binge-watched a new series.",
+    "title_cn": "回答周末怎么过",
+    "category_cn": "日常闲聊问题",
+    "scenario_cn": "周一早上在茶水间，同事问起你的周末生活。",
+    "natural_cn": "噢，你知道的，我过得很低调——主要就是补了会儿觉，然后疯狂追了一部新剧。",
+    "chunks_cn": [
+      {
+        "en": "low-key",
+        "en_cn": "低调的/清静的",
+        "cn": "低调的/清静的"
+      },
+      {
+        "en": "caught up on",
+        "en_cn": "把（耽误的觉/功课等）补回来",
+        "cn": "把（耽误的觉/功课等）补回来"
+      },
+      {
+        "en": "binge-watched",
+        "en_cn": "疯狂连看（电视剧）",
+        "cn": "疯狂连看（电视剧）"
+      }
+    ],
+    "connectedSpeech_cn": "将 'kept it' 连读为 'kep-tit'，并将 'and' 弱化为短促的 'n' 音。"
+  },
+  {
+    "id": "p163",
+    "category": "Remote Job Interview Prompts",
+    "title": "Describing a Past Challenge in an Interview",
+    "level": "Upper-Intermediate",
+    "scenario": "Answering the classic interview question: 'Tell me about a time when a project didn't go as planned.'",
+    "textbook": "The project failed because the client changed requirements. I fixed it by working overtime.",
+    "textbookCritique": "Sounds overly simplistic and overly focused on blame, missing the strategic framing expected in modern remote interviews.",
+    "textbookCritique_cn": "听起来过于简单且带有指责意味，缺乏现代远程面试中所期望的战略性框架。",
+    "natural": "We hit a bit of a roadblock when the client shifted priorities mid-stream, so we had to pivot quickly to realign our deliverables.",
+    "chunks": [
+      "hit a bit of a roadblock",
+      "mid-stream",
+      "pivot quickly"
+    ],
+    "connectedSpeech": "Link 'bit of a' into 'bi-d-uh-vuh' and stress 'pivot quickly' to emphasize problem-solving agility.",
+    "listenText": "We hit a bit of a roadblock when the client shifted priorities mid-stream, so we had to pivot quickly to realign our deliverables.",
+    "title_cn": "面试中描述过去的挑战",
+    "category_cn": "远程面试提示",
+    "scenario_cn": "回答经典面试问题：“告诉我一个项目进展不如预期的时候。”",
+    "natural_cn": "当客户在项目进行中突然调整优先级时，我们遇到了一些阻碍，因此我们不得不迅速调整方向，重新对齐交付物。",
+    "chunks_cn": [
+      {
+        "en": "hit a bit of a roadblock",
+        "en_cn": "遇到一些阻碍",
+        "cn": "遇到一些阻碍"
+      },
+      {
+        "en": "mid-stream",
+        "en_cn": "在进行中/半途",
+        "cn": "在进行中/半途"
+      },
+      {
+        "en": "pivot quickly",
+        "en_cn": "迅速转变方向",
+        "cn": "迅速转变方向"
+      }
+    ],
+    "connectedSpeech_cn": "将 'bit of a' 连读为 'bi-d-uh-vuh'，并重读 'pivot quickly' 以强调解决问题的敏捷度。"
+  },
+  {
+    "id": "p164",
+    "category": "IELTS/TOEFL Speaking Topics",
+    "title": "Talking About a Skill You Want to Learn",
+    "level": "Advanced",
+    "scenario": "Answering Part 2 of the IELTS Speaking test about a new practical skill you would like to pick up.",
+    "textbook": "I want to learn coding because it is useful for my future job.",
+    "textbookCritique": "Too basic for a high band score; uses repetitive vocabulary and lacks nuanced personal motivation.",
+    "textbookCritique_cn": "对于高分而言过于基础；词汇重复且缺乏细腻的个人动机。",
+    "natural": "I've been meaning to dive into coding for the longest time, mainly to future-proof my career in this AI-driven era.",
+    "chunks": [
+      "been meaning to",
+      "for the longest time",
+      "future-proof"
+    ],
+    "connectedSpeech": "Reduce 'been meaning to' to 'bin-meening-tuh' and put a slight pitch drop on 'AI-driven era' for professional weight.",
+    "listenText": "I've been meaning to dive into coding for the longest time, mainly to future-proof my career in this AI-driven era.",
+    "title_cn": "谈论你想学的一项技能",
+    "category_cn": "雅思/托福口语话题",
+    "scenario_cn": "回答雅思口语第二部分关于你想学习的一项新实用技能。",
+    "natural_cn": "我一直很想深入学习编程，主要是为了在这个人工智能驱动的时代让我的职业生涯具备前瞻性保障。",
+    "chunks_cn": [
+      {
+        "en": "been meaning to",
+        "en_cn": "一直打算做某事",
+        "cn": "一直打算做某事"
+      },
+      {
+        "en": "for the longest time",
+        "en_cn": "很长一段时间以来",
+        "cn": "很长一段时间以来"
+      },
+      {
+        "en": "future-proof",
+        "en_cn": "使具有防未来淘汰的能力/前瞻性保障",
+        "cn": "使具有防未来淘汰的能力/前瞻性保障"
+      }
+    ],
+    "connectedSpeech_cn": "将 'been meaning to' 弱化读作 'bin-meening-tuh'，并在 'AI-driven era' 处语调稍微下沉以增加专业分量。"
   }
 ]
