@@ -9589,5 +9589,125 @@
       }
     ],
     "connectedSpeech_cn": "将 'been meaning to' 弱化读作 'bin-meening-tuh'，并在 'AI-driven era' 处语调稍微下沉以增加专业分量。"
+  },
+  {
+    "id": "p165",
+    "category": "Remote Job Interview Prompts",
+    "title": "Handling the 'Tell Me About a Time You Failed' Question",
+    "level": "Advanced",
+    "scenario": "Answering a behavioral interview question over Zoom about a past project setback without sounding incompetent.",
+    "textbook": "I made a big mistake on a project last year, but I fixed it quickly.",
+    "textbookCritique": "Too blunt and lacks strategic framing; fails to highlight the analytical takeaway or growth mindset expected in modern remote interviews.",
+    "textbookCritique_cn": "过于生硬且缺乏战略性框架；无法突出现代远程面试中期望的分析收获或成长心态。",
+    "natural": "Back in Q3, I misjudged the deployment timeline for our migration project, which temporarily broke the staging environment. That mishap forced us to overhaul our QA checkpoints completely.",
+    "chunks": [
+      "misjudged",
+      "temporary broke",
+      "overhaul our QA checkpoints"
+    ],
+    "connectedSpeech": "Link 'misjudged the' as 'miz-judjd-the' and emphasize 'completely' with a clear upward inflection for resilience.",
+    "listenText": "Back in Q3, I misjudged the deployment timeline for our migration project, which temporarily broke the staging environment. That mishap forced us to overhaul our QA checkpoints completely.",
+    "title_cn": "应对“讲讲你曾经经历的一次失败”这个问题",
+    "category_cn": "远程工作面试提示",
+    "scenario_cn": "在Zoom上面试时，回答关于过去项目挫折的行为面试题，同时不显得自己能力不足。",
+    "natural_cn": "早在第三季度，我误判了我们迁移项目的部署时间线，这暂时破坏了测试环境。那次失误迫使我们彻底检查并更新了质量保证检查点。",
+    "chunks_cn": [
+      {
+        "en": "misjudged",
+        "en_cn": "误判",
+        "cn": "误判"
+      },
+      {
+        "en": "temporarily broke",
+        "en_cn": "暂时破坏",
+        "cn": "暂时破坏"
+      },
+      {
+        "en": "overhaul our QA checkpoints",
+        "en_cn": "彻底检查和更新质量保证检查点",
+        "cn": "彻底检查和更新质量保证检查点"
+      }
+    ],
+    "connectedSpeech_cn": "将 'misjudged the' 连读为 'miz-judjd-the'，并在 'completely' 处用清晰的上升语调来体现韧性。"
+  },
+  {
+    "id": "p166",
+    "category": "Everyday Small Talk Questions",
+    "title": "Catching Up After the Winter Holidays",
+    "level": "Intermediate",
+    "scenario": "Chatting with a coworker or neighbor on the first working day after New Year about how you spent the break.",
+    "textbook": "I stayed at home and watched TV during the holiday.",
+    "textbookCritique": "Dull and robotic; fails to use conversational idioms common in casual post-holiday chit-chat.",
+    "textbookCritique_cn": "枯燥且像机器人；没有使用日常节后闲聊中常见的会话习惯用语。",
+    "natural": "I honestly spent the whole break just kicking back, catching up on sleep, and completely unplugging from my inbox.",
+    "chunks": [
+      "kicking back",
+      "catching up on sleep",
+      "unplugging from my inbox"
+    ],
+    "connectedSpeech": "Blend 'kicking back' into 'kikin-back' and glide over 'unplugging from' smoothly.",
+    "listenText": "I honestly spent the whole break just kicking back, catching up on sleep, and completely unplugging from my inbox.",
+    "title_cn": "寒假/新年假期后的寒暄",
+    "category_cn": "日常闲聊问题",
+    "scenario_cn": "在新年后的第一个工作日与同事或邻居闲聊你是怎么度过假期的。",
+    "natural_cn": "说实话，我整个假期都在放松、补觉，并且彻底断开了邮箱连接（不工作）。",
+    "chunks_cn": [
+      {
+        "en": "kicking back",
+        "en_cn": "放松休息",
+        "cn": "放松休息"
+      },
+      {
+        "en": "catching up on sleep",
+        "en_cn": "补觉",
+        "cn": "补觉"
+      },
+      {
+        "en": "unplugging from my inbox",
+        "en_cn": "远离工作邮件/彻底放松",
+        "cn": "远离工作邮件/彻底放松"
+      }
+    ],
+    "connectedSpeech_cn": "将 'kicking back' 融合读作 'kikin-back'，并流畅地连读 'unplugging from'。"
+  },
+  {
+    "id": "p167",
+    "category": "Workplace Communication Scenarios",
+    "title": "Gently Pushing Back on an Unrealistic Deadline",
+    "level": "Advanced",
+    "scenario": "In a cross-functional Slack huddle or video call, explaining to a manager why a tighter turnaround time won't work.",
+    "textbook": "I cannot finish this task by Friday because it is too fast.",
+    "textbookCritique": "Too confrontational and lacks professional executive presence; sounds defensive rather than collaborative.",
+    "textbookCritique_cn": "对抗性太强，缺乏专业的管理层气场；听起来带有防御性而不是合作态度。",
+    "natural": "If we aim for a Friday rollout, we risk cutting corners on edge-case testing. Would it be feasible to push the deadline to Monday to ensure quality?",
+    "chunks": [
+      "aim for",
+      "cutting corners",
+      "feasible to push"
+    ],
+    "connectedSpeech": "Elide the 't' in 'cutting corners' to 'cuttin-corners' and soften your tone with falling-rising intonation on 'feasible'.",
+    "listenText": "If we aim for a Friday rollout, we risk cutting corners on edge-case testing. Would it be feasible to push the deadline to Monday to ensure quality?",
+    "title_cn": "巧妙拒绝不切实际的截止日期",
+    "category_cn": "职场沟通场景",
+    "scenario_cn": "在跨部门的Slack群通话或视频会议中，向经理解释为什么更紧迫的周转时间行不通。",
+    "natural_cn": "如果我们把目标定在周五上线，我们就有可能在极端情况测试上偷工减料。把截止日期推迟到周一以确保质量，这切实可行吗？",
+    "chunks_cn": [
+      {
+        "en": "aim for",
+        "en_cn": "把目标定在…",
+        "cn": "把目标定在…"
+      },
+      {
+        "en": "cutting corners",
+        "en_cn": "偷工减料/省事草率行事",
+        "cn": "偷工减料/省事草率行事"
+      },
+      {
+        "en": "feasible to push",
+        "en_cn": "推迟是切实可行的",
+        "cn": "推迟是切实可行的"
+      }
+    ],
+    "connectedSpeech_cn": "将 'cutting corners' 中的 't' 省略读作 'cuttin-corners'，并在 'feasible' 上用降升调来柔化语气。"
   }
 ]
