@@ -9709,5 +9709,125 @@
       }
     ],
     "connectedSpeech_cn": "将 'cutting corners' 中的 't' 省略读作 'cuttin-corners'，并在 'feasible' 上用降升调来柔化语气。"
+  },
+  {
+    "id": "p168",
+    "category": "Remote Job Interview Prompts",
+    "title": "Addressing a Employment Gap Professionally",
+    "level": "Intermediate",
+    "scenario": "During a virtual video interview when the hiring manager asks about a six-month break on your resume.",
+    "textbook": "I did not work for six months because I was resting.",
+    "textbookCritique": "Too blunt and lacks professional framing, making it sound unproductive to an interviewer.",
+    "textbookCritique_cn": "过于生硬且缺乏专业包装，会让面试官觉得这段时间毫无成效。",
+    "natural": "I took a purposeful sabbatical to care for an immediate family member and refreshed my technical skill set with a cloud certification.",
+    "chunks": [
+      "purposeful sabbatical",
+      "immediate family member",
+      "refreshed my technical skill set"
+    ],
+    "connectedSpeech": "Link the 'k' in 'took' to 'a' as 'took-a', and blend 'refreshed' smoothly into 'my'.",
+    "listenText": "I took a purposeful sabbatical to care for an immediate family member and refreshed my technical skill set with a cloud certification.",
+    "title_cn": "职业空窗期的专业回答",
+    "category_cn": "远程面试提示",
+    "scenario_cn": "在远程视频面试中，招聘经理问及简历上有六个月的空档期时。",
+    "natural_cn": "我请了一个有目的的假期来照顾直系亲属，并通过云认证更新了我的技术技能。",
+    "chunks_cn": [
+      {
+        "en": "purposeful sabbatical",
+        "en_cn": "有目的的休假/ sabbatical",
+        "cn": "有目的的休假/ sabbatical"
+      },
+      {
+        "en": "immediate family member",
+        "en_cn": "直系亲属",
+        "cn": "直系亲属"
+      },
+      {
+        "en": "refreshed my technical skill set",
+        "en_cn": "更新了我的技术技能组合",
+        "cn": "更新了我的技术技能组合"
+      }
+    ],
+    "connectedSpeech_cn": "将 'took' 中的 'k' 与 'a' 连读为 'took-a'，并将 'refreshed' 平滑地过渡到 'my'。"
+  },
+  {
+    "id": "p169",
+    "category": "Everyday Small Talk Questions",
+    "title": "Asking About Weekend Plans Casually",
+    "level": "Beginner",
+    "scenario": "Starting a casual chat by the office coffee machine or at the beginning of a team catch-up call.",
+    "textbook": "What are you going to do this weekend?",
+    "textbookCritique": "Grammatically correct, but sounds a bit like an interrogation rather than warm, friendly small talk.",
+    "textbookCritique_cn": "语法正确，但听起来有点像审讯，而不是热情、友好的日常闲聊。",
+    "natural": "Got any fun plans lined up for the weekend?",
+    "chunks": [
+      "Got any",
+      "fun plans",
+      "lined up"
+    ],
+    "connectedSpeech": "Elide the 't' in 'Got' and blend 'Got any' into a smooth phrase 'Gottany'.",
+    "listenText": "Got any fun plans lined up for the weekend?",
+    "title_cn": "随性询问周末计划",
+    "category_cn": "日常闲聊问题",
+    "scenario_cn": "在办公室咖啡机旁或团队例会开始时开启一段轻松的对话。",
+    "natural_cn": "这周末有什么好玩的安排吗？",
+    "chunks_cn": [
+      {
+        "en": "Got any",
+        "en_cn": "有什么…",
+        "cn": "有什么…"
+      },
+      {
+        "en": "fun plans",
+        "en_cn": "有趣的计划",
+        "cn": "有趣的计划"
+      },
+      {
+        "en": "lined up",
+        "en_cn": "安排好的/筹备中的",
+        "cn": "安排好的/筹备中的"
+      }
+    ],
+    "connectedSpeech_cn": "省略 'Got' 中的 't'，并将 'Got any' 连读成流畅的 'Gottany'。"
+  },
+  {
+    "id": "p170",
+    "category": "IELTS/TOEFL Speaking Topics",
+    "title": "Describing a Memorable Childhood Hobby",
+    "level": "Upper-Intermediate",
+    "scenario": "Answering an IELTS Speaking Part 2 cue card about a hobby you enjoyed when you were young.",
+    "textbook": "When I was a child, I liked reading books very much because it was interesting.",
+    "textbookCritique": "Overuses basic adjectives like 'very much' and 'interesting', restricting your vocabulary score to Band 6.",
+    "textbookCritique_cn": "过度使用像 'very much' 和 'interesting' 这样基础的形容词，会将词汇得分限制在6分。",
+    "natural": "Growing up, I was completely hooked on reading sci-fi novels, which really sparked my imagination.",
+    "chunks": [
+      "completely hooked on",
+      "sci-fi novels",
+      "sparked my imagination"
+    ],
+    "connectedSpeech": "Stress 'hooked' and 'sparked' while keeping the auxiliary words reduced and flowing naturally.",
+    "listenText": "Growing up, I was completely hooked on reading sci-fi novels, which really sparked my imagination.",
+    "title_cn": "描述难忘的童年爱好",
+    "category_cn": "雅思/托福口语话题",
+    "scenario_cn": "回答雅思口语第二部分关于你小时候喜欢的爱好的卡片题。",
+    "natural_cn": "在成长过程中，我完全迷上了读科幻小说，这真的激发了我的想象力。",
+    "chunks_cn": [
+      {
+        "en": "completely hooked on",
+        "en_cn": "完全迷上…",
+        "cn": "完全迷上…"
+      },
+      {
+        "en": "sci-fi novels",
+        "en_cn": "科幻小说",
+        "cn": "科幻小说"
+      },
+      {
+        "en": "sparked my imagination",
+        "en_cn": "激发了我的想象力",
+        "cn": "激发了我的想象力"
+      }
+    ],
+    "connectedSpeech_cn": "重读 'hooked' 和 'sparked'，同时将虚词弱读并自然连贯。"
   }
 ]
