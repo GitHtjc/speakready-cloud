@@ -8316,3 +8316,129 @@ SpeakReady bridges this gap with:
   }
 ]
 ```
+
+
+## 2026-12-30 (auto)
+```json
+[
+  {
+    "id": "p171",
+    "category": "Everyday Small Talk Questions",
+    "title": "Sharing Weekend Plans on a Monday Morning",
+    "level": "Intermediate",
+    "scenario": "A casual Monday morning watercooler chat with a colleague about how you spent your weekend.",
+    "textbook": "On the weekend, I stayed at home and watched TV because I was very tired.",
+    "textbookCritique": "Sounds robotic and lacks conversational flow, using overly literal translations.",
+    "textbookCritique_cn": "听起来机械且缺乏对话流畅感，使用了过于字面的翻译。",
+    "natural": "I mostly just laid low this weekend and caught up on some much-needed rest.",
+    "chunks": [
+      "laid low",
+      "caught up on",
+      "much-needed rest"
+    ],
+    "connectedSpeech": "Link 'laid low' smoothly and reduce 'on some' to sound like native speakers.",
+    "listenText": "I mostly just laid low this weekend and caught up on some much-needed rest.",
+    "title_cn": "周一早晨分享周末计划",
+    "category_cn": "日常闲聊问题",
+    "scenario_cn": "周一早上在茶水间与同事随性闲聊周末是如何度过的。",
+    "natural_cn": "这个周末我基本挺低调的，补了补急需的休息。",
+    "chunks_cn": [
+      {
+        "en": "laid low",
+        "en_cn": "低调呆着/深居简出",
+        "cn": "低调呆着/深居简出"
+      },
+      {
+        "en": "caught up on",
+        "en_cn": "补上/赶上",
+        "cn": "补上/赶上"
+      },
+      {
+        "en": "much-needed rest",
+        "en_cn": "急需的休息",
+        "cn": "急需的休息"
+      }
+    ],
+    "connectedSpeech_cn": "平滑连读 'laid low'，并将 'on some' 弱读，听起来更地道。"
+  },
+  {
+    "id": "p172",
+    "category": "Remote Job Interview Prompts",
+    "title": "Explaining Why You Left Your Last Job",
+    "level": "Advanced",
+    "scenario": "Answering a hiring manager's remote video interview question about your career transition.",
+    "textbook": "I left my last company because the salary was too low and I did not like my boss.",
+    "textbookCritique": "Too blunt and negative for a professional setting; it raises immediate red flags for recruiters.",
+    "textbookCritique_cn": "对于职场环境来说过于生硬且消极；这会立刻引起招聘人员的警惕。",
+    "natural": "I'm looking to pivot into a role that offers more alignment with my long-term career trajectory.",
+    "chunks": [
+      "pivot into a role",
+      "offers more alignment",
+      "career trajectory"
+    ],
+    "connectedSpeech": "Stress 'pivot' and 'alignment' while blending the transitional sounds seamlessly.",
+    "listenText": "I'm looking to pivot into a role that offers more alignment with my long-term career trajectory.",
+    "title_cn": "解释你为什么离开上一份工作",
+    "category_cn": "远程职位面试提示",
+    "scenario_cn": "在远程视频面试中回答招聘经理关于你职业转型的问题。",
+    "natural_cn": "我正寻求转型到一个能与我的长期职业发展轨迹更契合的岗位。",
+    "chunks_cn": [
+      {
+        "en": "pivot into a role",
+        "en_cn": "转型进入某个角色",
+        "cn": "转型进入某个角色"
+      },
+      {
+        "en": "offers more alignment",
+        "en_cn": "提供更多的一致性/契合度",
+        "cn": "提供更多的一致性/契合度"
+      },
+      {
+        "en": "career trajectory",
+        "en_cn": "职业发展轨迹",
+        "cn": "职业发展轨迹"
+      }
+    ],
+    "connectedSpeech_cn": "重读 'pivot' 和 'alignment'，同时无缝连接过渡音。"
+  },
+  {
+    "id": "p173",
+    "category": "Workplace Communication Scenarios",
+    "title": "Pushing Back on an Unrealistic Deadline",
+    "level": "Upper-Intermediate",
+    "scenario": "Responding to a project manager's Slack message demanding a feature update by tomorrow morning.",
+    "textbook": "I cannot finish this work by tomorrow because it is too fast and difficult.",
+    "textbookCritique": "Lacks professional tact and sounds defensive rather than collaborative.",
+    "textbookCritique_cn": "缺乏职业得体性，听起来更像是防备而非合作。",
+    "natural": "Given our current bandwidth, hitting that target by tomorrow would jeopardize the quality of the rollout.",
+    "chunks": [
+      "current bandwidth",
+      "hitting that target",
+      "jeopardize the quality"
+    ],
+    "connectedSpeech": "Emphasize 'bandwidth' and 'jeopardize' to project calm, professional authority.",
+    "listenText": "Given our current bandwidth, hitting that target by tomorrow would jeopardize the quality of the rollout.",
+    "title_cn": "推脱不切实际的截止日期",
+    "category_cn": "职场沟通场景",
+    "scenario_cn": "回复项目经理在Slack上要求明天早上交付功能更新的消息。",
+    "natural_cn": "鉴于我们目前的承受能力，明天达成这个目标会危及发布的质量。",
+    "chunks_cn": [
+      {
+        "en": "current bandwidth",
+        "en_cn": "当前的工作负荷/精力",
+        "cn": "当前的工作负荷/精力"
+      },
+      {
+        "en": "hitting that target",
+        "en_cn": "达成该目标",
+        "cn": "达成该目标"
+      },
+      {
+        "en": "jeopardize the quality",
+        "en_cn": "危及质量"
+      }
+    ],
+    "connectedSpeech_cn": "强调 'bandwidth' 和 'jeopardize'，以展现冷静、专业的威信。"
+  }
+]
+```
