@@ -9948,5 +9948,125 @@
       }
     ],
     "connectedSpeech_cn": "强调 'bandwidth' 和 'jeopardize'，以展现冷静、专业的威信。"
+  },
+  {
+    "id": "p174",
+    "category": "Workplace Communication Scenarios",
+    "title": "Disagreeing Politely in a Meeting",
+    "level": "Upper-Intermediate",
+    "scenario": "Voicing a different perspective when a colleague proposes an expensive marketing strategy during a team sync.",
+    "textbook": "I disagree with your idea because it costs too much money and won't work.",
+    "textbookCritique": "Too blunt and confrontational, which can damage professional relationships.",
+    "textbookCritique_cn": "语气过于生硬和具有对抗性，容易破坏职场人际关系。",
+    "natural": "While I see where you're coming from, I worry that approach might stretch our budget thin without guaranteeing ROI.",
+    "chunks": [
+      "see where you're coming from",
+      "stretch our budget thin",
+      "guaranteeing ROI"
+    ],
+    "connectedSpeech": "Link 'see where' and drop the 't' in 'that' before 'approach' for smooth pacing.",
+    "listenText": "While I see where you're coming from, I worry that approach might stretch our budget thin without guaranteeing ROI.",
+    "title_cn": "在会议中礼貌地表达异议",
+    "category_cn": "职场沟通场景",
+    "scenario_cn": "在团队同步会上，当同事提出昂贵的营销策略时，表达不同的看法。",
+    "natural_cn": "虽然我理解你的出发点，但我担心这种方法可能会让我们的预算吃紧，且无法保证投资回报率。",
+    "chunks_cn": [
+      {
+        "en": "see where you're coming from",
+        "en_cn": "理解你的出发点",
+        "cn": "理解你的出发点"
+      },
+      {
+        "en": "stretch our budget thin",
+        "en_cn": "让预算吃紧/捉襟见肘",
+        "cn": "让预算吃紧/捉襟见肘"
+      },
+      {
+        "en": "guaranteeing ROI",
+        "en_cn": "保证投资回报率",
+        "cn": "保证投资回报率"
+      }
+    ],
+    "connectedSpeech_cn": "连读 'see where'，并在 'that' 连向 'approach' 时弱化爆破音 't'。"
+  },
+  {
+    "id": "p175",
+    "category": "Remote Job Interview Prompts",
+    "title": "Answering 'Tell Me About a Time You Failed'",
+    "level": "Advanced",
+    "scenario": "Addressing a behavioral interview question about a missed product launch milestone.",
+    "textbook": "I failed once when my project was late because I didn't work hard enough.",
+    "textbookCritique": "Sounds self-defeating and lacks structural ownership of the outcome.",
+    "textbookCritique_cn": "听起来自我否定，且缺乏对结果的主导和反思。",
+    "natural": "Early in my tenure, I misjudged the complexity of a migration timeline, which taught me the importance of building in buffer time for unexpected roadblocks.",
+    "chunks": [
+      "misjudged the complexity",
+      "migration timeline",
+      "building in buffer time"
+    ],
+    "connectedSpeech": "Emphasize 'misjudged' and 'buffer time' to show self-awareness and growth.",
+    "listenText": "Early in my tenure, I misjudged the complexity of a migration timeline, which taught me the importance of building in buffer time for unexpected roadblocks.",
+    "title_cn": "回答“讲讲你的一次失败经历”",
+    "category_cn": "远程职位面试提示",
+    "scenario_cn": "应对关于错过产品发布里程碑的行为面试题。",
+    "natural_cn": "在我任职初期，我误判了迁移时间表的复杂性，这让我认识到了为意外阻碍预留缓冲时间的重要性。",
+    "chunks_cn": [
+      {
+        "en": "misjudged the complexity",
+        "en_cn": "误判了复杂性",
+        "cn": "误判了复杂性"
+      },
+      {
+        "en": "migration timeline",
+        "en_cn": "迁移时间表",
+        "cn": "迁移时间表"
+      },
+      {
+        "en": "building in buffer time",
+        "en_cn": "预留缓冲时间",
+        "cn": "预留缓冲时间"
+      }
+    ],
+    "connectedSpeech_cn": "强调 'misjudged' 和 'buffer time'，以展现自我觉察与成长。"
+  },
+  {
+    "id": "p176",
+    "category": "Everyday Small Talk Questions",
+    "title": "Asking About Weekend Plans",
+    "level": "Intermediate",
+    "scenario": "Chatting with a coworker by the coffee machine on a Friday afternoon.",
+    "textbook": "What are you going to do this weekend?",
+    "textbookCritique": "Grammatically correct, but a bit robotic and textbook-sounding.",
+    "textbookCritique_cn": "语法正确，但听起来有些生硬和机械。",
+    "natural": "Got any fun plans lined up for the weekend?",
+    "chunks": [
+      "Got any",
+      "lined up",
+      "for the weekend"
+    ],
+    "connectedSpeech": "Contract 'Have you got' to 'Got any' and blend 'lined up' together.",
+    "listenText": "Got any fun plans lined up for the weekend?",
+    "title_cn": "询问周末计划",
+    "category_cn": "日常闲聊问题",
+    "scenario_cn": "周五下午在咖啡机旁与同事闲聊。",
+    "natural_cn": "这周末有什么好玩的安排吗？",
+    "chunks_cn": [
+      {
+        "en": "Got any",
+        "en_cn": "有什么……吗",
+        "cn": "有什么……吗"
+      },
+      {
+        "en": "lined up",
+        "en_cn": "安排好的、筹备中的",
+        "cn": "安排好的、筹备中的"
+      },
+      {
+        "en": "for the weekend",
+        "en_cn": "为了周末",
+        "cn": "为了周末"
+      }
+    ],
+    "connectedSpeech_cn": "将 'Have you got' 缩略为 'Got any'，并将 'lined up' 连读在一起。"
   }
 ]
