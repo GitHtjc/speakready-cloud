@@ -10068,5 +10068,125 @@
       }
     ],
     "connectedSpeech_cn": "将 'Have you got' 缩略为 'Got any'，并将 'lined up' 连读在一起。"
+  },
+  {
+    "id": "p177",
+    "category": "Everyday Small Talk Questions",
+    "title": "Asking About Hobbies",
+    "level": "Intermediate",
+    "scenario": "Catching up with a new neighbor in the hallway.",
+    "textbook": "What do you like to do in your free time?",
+    "textbookCritique": "Too formal and interview-like for casual neighborhood chats.",
+    "textbookCritique_cn": "对于日常的邻里闲聊来说，过于正式且像面试。",
+    "natural": "What do you usually get up to when you're not working?",
+    "chunks": [
+      "get up to",
+      "when you're not working",
+      "usually"
+    ],
+    "connectedSpeech": "Reduce 'do you' to 'd'you' and link 'get up' as 'ge-tup'.",
+    "listenText": "What do you usually get up to when you're not working?",
+    "title_cn": "询问业余爱好",
+    "category_cn": "日常闲聊问题",
+    "scenario_cn": "在走廊里偶遇新邻居并寒暄。",
+    "natural_cn": "不工作的时候你一般都忙些什么呀？",
+    "chunks_cn": [
+      {
+        "en": "get up to",
+        "en_cn": "从事、忙于（某事）",
+        "cn": "从事、忙于（某事）"
+      },
+      {
+        "en": "when you're not working",
+        "en_cn": "当你不上班的时候",
+        "cn": "当你不上班的时候"
+      },
+      {
+        "en": "usually",
+        "en_cn": "通常",
+        "cn": "通常"
+      }
+    ],
+    "connectedSpeech_cn": "将 'do you' 弱读为 'd'you'，并将 'get up' 连读为 'ge-tup'。"
+  },
+  {
+    "id": "p178",
+    "category": "Remote Job Interview Prompts",
+    "title": "Explaining Why You Left Your Last Job",
+    "level": "Upper-Intermediate",
+    "scenario": "Answering a hiring manager's question during a video interview.",
+    "textbook": "I left my previous job because I wanted a higher salary.",
+    "textbookCritique": "Too blunt and transactional; lacks professional framing.",
+    "textbookCritique_cn": "过于直接且显得过于功利，缺乏职场包装。",
+    "natural": "I'm looking to take on new challenges that align better with my long-term career goals.",
+    "chunks": [
+      "take on",
+      "align better with",
+      "long-term career goals"
+    ],
+    "connectedSpeech": "Link 'take on' smoothly and stress 'new challenges'.",
+    "listenText": "I'm looking to take on new challenges that align better with my long-term career goals.",
+    "title_cn": "解释离职原因",
+    "category_cn": "远程求职面试提示",
+    "scenario_cn": "在视频面试中回答招聘经理的提问。",
+    "natural_cn": "我希望能迎接新的挑战，这些挑战能更好地契合我长期的职业规划。",
+    "chunks_cn": [
+      {
+        "en": "take on",
+        "en_cn": "承担、接受（新任务/挑战）",
+        "cn": "承担、接受（新任务/挑战）"
+      },
+      {
+        "en": "align better with",
+        "en_cn": "更好地与……保持一致/契合",
+        "cn": "更好地与……保持一致/契合"
+      },
+      {
+        "en": "long-term career goals",
+        "en_cn": "长期职业目标",
+        "cn": "长期职业目标"
+      }
+    ],
+    "connectedSpeech_cn": "流畅地连读 'take on'，并重读 'new challenges'。"
+  },
+  {
+    "id": "p179",
+    "category": "Workplace Communication Scenarios",
+    "title": "Proposing an Idea in a Meeting",
+    "level": "Advanced",
+    "scenario": "Sharing a new marketing strategy during a Zoom team sync.",
+    "textbook": "I have a new idea that I want to share with everyone.",
+    "textbookCritique": "A bit wordy and lacks the confident punch native speakers use.",
+    "textbookCritique_cn": "有些冗长，缺乏母语者常用的自信和干脆感。",
+    "natural": "I've been toying with an idea that might help us streamline this process.",
+    "chunks": [
+      "toying with an idea",
+      "might help us",
+      "streamline this process"
+    ],
+    "connectedSpeech": "Blend 'toying with' and link 'help us' to 'hel-pus'.",
+    "listenText": "I've been toying with an idea that might help us streamline this process.",
+    "title_cn": "在会议中提出新想法",
+    "category_cn": "职场沟通场景",
+    "scenario_cn": "在 Zoom 团队同步会上分享新的营销策略。",
+    "natural_cn": "我一直在琢磨一个想法，可能有助于我们简化这个流程。",
+    "chunks_cn": [
+      {
+        "en": "toying with an idea",
+        "en_cn": "琢磨一个想法、考虑一个点子",
+        "cn": "琢磨一个想法、考虑一个点子"
+      },
+      {
+        "en": "might help us",
+        "en_cn": "可能会帮助我们",
+        "cn": "可能会帮助我们"
+      },
+      {
+        "en": "streamline this process",
+        "en_cn": "简化这个流程",
+        "cn": "简化这个流程"
+      }
+    ],
+    "connectedSpeech_cn": "融合 'toying with' 的发音，并将 'help us' 连读为 'hel-pus'。"
   }
 ]
