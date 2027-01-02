@@ -8696,3 +8696,130 @@ SpeakReady bridges this gap with:
   }
 ]
 ```
+
+
+## 2027-01-02 (auto)
+```json
+[
+  {
+    "id": "p180",
+    "category": "Everyday Small Talk Questions",
+    "title": "Discussing Weekend Plans",
+    "level": "Intermediate",
+    "scenario": "Chatting with a colleague or acquaintance about what you are doing on Saturday and Sunday.",
+    "textbook": "What are you going to do this weekend?",
+    "textbookCritique": "Grammatically correct, but a bit textbook-like and rigid for casual conversation.",
+    "textbookCritique_cn": "语法正确，但在日常随意的聊天中显得有些死板和教条。",
+    "natural": "Got any fun plans lined up for the weekend?",
+    "chunks": [
+      "Got any",
+      "lined up",
+      "for the weekend"
+    ],
+    "connectedSpeech": "Drop the 'v' in 'Got' and smoothly blend 'lined up' into 'lined-up'.",
+    "listenText": "Got any fun plans lined up for the weekend?",
+    "title_cn": "讨论周末计划",
+    "category_cn": "日常闲聊问题",
+    "scenario_cn": "与同事或熟人聊聊周六和周日的安排。",
+    "natural_cn": "周末有什么好玩的安排吗？",
+    "chunks_cn": [
+      {
+        "en": "Got any",
+        "en_cn": "有什么……吗",
+        "cn": "有什么……吗"
+      },
+      {
+        "en": "lined up",
+        "en_cn": "安排好的、准备好的",
+        "cn": "安排好的、准备好的"
+      },
+      {
+        "en": "for the weekend",
+        "en_cn": "针对周末的",
+        "cn": "针对周末的"
+      }
+    ],
+    "connectedSpeech_cn": "弱读 'Got' 中的 'v' 音，并将 'lined up' 自然连读。"
+  },
+  {
+    "id": "p181",
+    "category": "Remote Job Interview Prompts",
+    "title": "Describing a Past Challenge",
+    "level": "Advanced",
+    "scenario": "Answering the classic interview question about how you handled a difficult project setback.",
+    "textbook": "I had a big problem in my last project and I solved it successfully.",
+    "textbookCritique": "Too vague and overly simplistic; fails to showcase high-level professional competence.",
+    "textbookCritique_cn": "过于空洞和简单，无法展现高级别的专业胜任力。",
+    "natural": "We hit a bit of a roadblock on that project, but we managed to pivot quickly.",
+    "chunks": [
+      "hit a bit of a roadblock",
+      "on that project",
+      "pivot quickly"
+    ],
+    "connectedSpeech": "Link 'hit a' to 'hit-a' and reduce 'of' to a schwa sound.",
+    "listenText": "We hit a bit of a roadblock on that project, but we managed to pivot quickly.",
+    "title_cn": "描述过去的挑战",
+    "category_cn": "远程求职面试提示",
+    "scenario_cn": "回答关于你是如何处理艰难项目挫折的经典面试问题。",
+    "natural_cn": "我们在那个项目上遇到了一点阻碍，但我们设法迅速调整了方向。",
+    "chunks_cn": [
+      {
+        "en": "hit a bit of a roadblock",
+        "en_cn": "遇到了一些阻碍/瓶颈",
+        "cn": "遇到了一些阻碍/瓶颈"
+      },
+      {
+        "en": "on that project",
+        "en_cn": "在那个项目上",
+        "cn": "在那个项目上"
+      },
+      {
+        "en": "pivot quickly",
+        "en_cn": "迅速转变策略",
+        "cn": "迅速转变策略"
+      }
+    ],
+    "connectedSpeech_cn": "将 'hit a' 连读为 'hit-a'，并将 'of' 弱读为中央元音。"
+  },
+  {
+    "id": "p182",
+    "category": "IELTS/TOEFL Speaking Topics",
+    "title": "Talking About a Memorable Journey",
+    "level": "Upper-Intermediate",
+    "scenario": "Describing an unforgettable trip or travel experience for an IELTS Part 2 cue card.",
+    "textbook": "I went to a nice place last year and I liked the scenery very much.",
+    "textbookCritique": "Lacks descriptive vocabulary and sounds like a memorized template.",
+    "textbookCritique_cn": "缺乏描述性词汇，听起来像背诵的模板。",
+    "natural": "I took a trip last year that completely blew me away with its breathtaking scenery.",
+    "chunks": [
+      "took a trip",
+      "completely blew me away",
+      "breathtaking scenery"
+    ],
+    "connectedSpeech": "Link 'took a' to 'too-ka' and blend 'blow me' into 'blow-me'.",
+    "listenText": "I took a trip last year that completely blew me away with its breathtaking scenery.",
+    "title_cn": "谈论难忘的旅程",
+    "category_cn": "雅思/托福口语话题",
+    "scenario_cn": "在雅思第二部分卡片中描述一次难忘的旅行或旅游经历。",
+    "natural_cn": "我去年去了一次旅行，那里的壮丽景色彻底震撼了我。",
+    "chunks_cn": [
+      {
+        "en": "took a trip",
+        "en_cn": "进行了一次旅行",
+        "cn": "进行了一次旅行"
+      },
+      {
+        "en": "completely blew me away",
+        "en_cn": "彻底震撼了我、让我惊叹",
+        "cn": "彻底震撼了我、让我惊叹"
+      },
+      {
+        "en": "breathtaking scenery",
+        "en_cn": "惊艳的风景、叹为观止的景色",
+        "cn": "惊艳的风景、叹为观止的景色"
+      }
+    ],
+    "connectedSpeech_cn": "将 'took a' 连读为 'too-ka'，并将 'blow me' 连读为 'blow-me'。"
+  }
+]
+```
